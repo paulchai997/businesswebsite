@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3f6f2"/>
+      <stop offset="1" stop-color="#c9ece5"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe8ff"/>
+      <stop offset="1" stop-color="#e9f8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="440" rx="24" fill="url(#wall)"/>
+  <rect y="360" width="520" height="80" fill="#b5ddd5"/>
+  <path d="M0 360h520" stroke="#94cbbf" stroke-width="3"/>
+
+  <!-- window -->
+  <rect x="320" y="60" width="150" height="130" rx="10" fill="#fff"/>
+  <rect x="330" y="70" width="130" height="110" rx="6" fill="url(#sky)"/>
+  <path d="M395 70v110M330 125h130" stroke="#fff" stroke-width="6"/>
+  <circle cx="360" cy="96" r="12" fill="#fde68a"/>
+  <path d="M330 168c30-24 60-24 90-8s30 12 40 8v12H330Z" fill="#86c99a"/>
+
+  <!-- clinic sign -->
+  <rect x="80" y="70" width="190" height="70" rx="16" fill="#fff"/>
+  <rect x="96" y="86" width="38" height="38" rx="10" fill="url(#teal)"/>
+  <path d="M110 93h10v8h8v10h-8v8h-10v-8h-8v-10h8Z" fill="#fff"/>
+  <rect x="146" y="92" width="100" height="10" rx="5" fill="#0f2422"/>
+  <rect x="146" y="110" width="70" height="7" rx="3.5" fill="#94cbbf"/>
+
+  <!-- reception desk -->
+  <rect x="70" y="250" width="250" height="20" rx="6" fill="#fff"/>
+  <rect x="80" y="270" width="230" height="110" rx="6" fill="url(#teal)"/>
+  <path d="M110 300h170" stroke="#fff" stroke-width="3" opacity=".35"/>
+  <!-- monitor on desk -->
+  <rect x="210" y="196" width="80" height="54" rx="6" fill="#0f2422"/>
+  <rect x="216" y="202" width="68" height="40" rx="3" fill="#5eead4" opacity=".7"/>
+  <path d="M222 226h14l4-8 6 14 4-6h22" stroke="#0f2422" stroke-width="2" fill="none" stroke-linejoin="round"/>
+  <!-- flower vase -->
+  <rect x="100" y="222" width="22" height="28" rx="6" fill="#fff"/>
+  <circle cx="104" cy="210" r="8" fill="#f59e0b"/>
+  <circle cx="118" cy="204" r="7" fill="#fb7185"/>
+  <path d="M106 222v-8M116 222v-12" stroke="#16a34a" stroke-width="2.5"/>
+
+  <!-- waiting chairs -->
+  <g>
+    <rect x="350" y="290" width="54" height="44" rx="10" fill="#0f766e"/>
+    <rect x="350" y="250" width="54" height="50" rx="12" fill="#14b8a6"/>
+    <rect x="356" y="334" width="6" height="46" fill="#4f6461"/>
+    <rect x="392" y="334" width="6" height="46" fill="#4f6461"/>
+    <rect x="412" y="290" width="54" height="44" rx="10" fill="#0f766e"/>
+    <rect x="412" y="250" width="54" height="50" rx="12" fill="#14b8a6"/>
+    <rect x="418" y="334" width="6" height="46" fill="#4f6461"/>
+    <rect x="454" y="334" width="6" height="46" fill="#4f6461"/>
+  </g>
+
+  <!-- plant -->
+  <g transform="translate(30 300)">
+    <path d="M10 60h30l-4 40H14Z" fill="#fff"/>
+    <path d="M25 60C20 30 4 10-10 4 2 24 12 42 25 60Z" fill="#16a34a"/>
+    <path d="M25 60c2-30 14-50 30-60-4 26-14 44-30 60Z" fill="#22c55e"/>
+  </g>
+</svg>

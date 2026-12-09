@@ -1,0 +1,49 @@
+/* ==========================================================================
+   BIASHARA — Clinic edition theme
+   Loaded after style.css. It only changes colours and fonts. Tweak these
+   values to restyle the clinic site; everything else comes from style.css.
+   ========================================================================== */
+:root {
+  --brand: #0f766e;          /* deep teal */
+  --brand-2: #14b8a6;        /* mint */
+  --accent: #f59e0b;         /* warm amber (stars, highlights) */
+  --brand-light: #5eead4;    /* brand shades used in dark mode */
+  --brand-2-light: #99f6e4;
+
+  --bg-alt: #f2f8f7;         /* clean mint-white */
+  --border: #dcebe8;
+  --muted: #4f6461;
+  --text: #0f2422;
+
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "Lexend", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --head-weight: 600;
+  --head-spacing: -.02em;
+  --radius: 18px;
+}
+
+[data-theme="dark"] {
+  --bg: #08130f;
+  --bg-alt: #0c1b17;
+  --surface: #11231f;
+  --text: #e6f4f1;
+  --muted: #9bb8b2;
+  --border: #1f3a35;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #08130f;
+    --bg-alt: #0c1b17;
+    --surface: #11231f;
+    --text: #e6f4f1;
+    --muted: #9bb8b2;
+    --border: #1f3a35;
+  }
+}
+
+.brand { font-family: var(--font-head); font-weight: 500; }
+.brand strong { font-weight: 700; }
+.stats dd, .price .amount, .badge-card strong, .step-num { font-family: var(--font-head); font-weight: 600; }
+.site-footer { background: #071512; }
+.footer-bottom { border-top-color: #17302b; }
+.site-footer .socials a { border-color: #1f3a35; }

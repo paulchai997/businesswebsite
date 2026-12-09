@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460">
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="soft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ccfbf1"/>
+      <stop offset="1" stop-color="#99f6e4"/>
+    </linearGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M100 100C170 20 330 20 430 80s130 170 80 260-190 120-300 90S20 320 30 230 50 160 100 100Z" fill="url(#soft)" opacity=".55"/>
+  <circle cx="470" cy="90" r="30" fill="#f59e0b" opacity=".85"/>
+  <g fill="#14b8a6" opacity=".5">
+    <path d="M60 300h10v-10h8v10h10v8H78v10h-8v-10H60Z"/>
+    <path d="M440 380h8v-8h6v8h8v6h-8v8h-6v-8h-8Z"/>
+  </g>
+
+  <!-- main card: health dashboard -->
+  <rect x="120" y="80" width="300" height="300" rx="26" fill="#fff"/>
+  <rect x="120" y="80" width="300" height="300" rx="26" fill="none" stroke="#dcebe8" stroke-width="2"/>
+  <circle cx="160" cy="122" r="18" fill="url(#teal)"/>
+  <path d="M155 122h10M160 117v10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="188" y="110" width="110" height="10" rx="5" fill="#0f2422"/>
+  <rect x="188" y="128" width="70" height="7" rx="3.5" fill="#c4dad6"/>
+  <!-- heartbeat panel -->
+  <rect x="142" y="160" width="256" height="100" rx="16" fill="#f2f8f7"/>
+  <path d="M152 214h48l10-22 16 44 14-58 14 52 10-16h102" stroke="url(#teal)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="156" y="184" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#4f6461">72 bpm</text>
+  <!-- stat tiles -->
+  <rect x="142" y="276" width="120" height="80" rx="16" fill="#ecfdf5"/>
+  <circle cx="168" cy="302" r="12" fill="#16a34a"/>
+  <path d="m162 302 4 4 8-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="158" y="324" width="80" height="8" rx="4" fill="#0f2422"/>
+  <rect x="158" y="338" width="52" height="6" rx="3" fill="#a7c4be"/>
+  <rect x="278" y="276" width="120" height="80" rx="16" fill="#fff7ed"/>
+  <circle cx="304" cy="302" r="12" fill="#f59e0b"/>
+  <rect x="298" y="298" width="12" height="8" rx="2" fill="#fff"/>
+  <rect x="294" y="324" width="80" height="8" rx="4" fill="#0f2422"/>
+  <rect x="294" y="338" width="52" height="6" rx="3" fill="#e7c9a1"/>
+
+  <!-- stethoscope -->
+  <g fill="none" stroke="#0f2422" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M446 112v44a22 22 0 0 0 44 0v-44"/>
+    <path d="M468 178v34c0 50-50 46-50 96"/>
+  </g>
+  <circle cx="446" cy="108" r="7" fill="#0f2422"/>
+  <circle cx="490" cy="108" r="7" fill="#0f2422"/>
+  <g transform="translate(418 330)">
+    <circle r="26" fill="#0f2422"/>
+    <circle r="17" fill="url(#teal)"/>
+    <circle r="7" fill="#fff" opacity=".5"/>
+  </g>
+
+  <!-- capsules -->
+  <g transform="translate(96 372) rotate(-35)">
+    <rect width="64" height="26" rx="13" fill="#fff" stroke="#dcebe8" stroke-width="2"/>
+    <path d="M32 0h19a13 13 0 0 1 0 26H32Z" fill="#14b8a6"/>
+  </g>
+  <g transform="translate(56 150) rotate(25)">
+    <rect width="52" height="22" rx="11" fill="#fff" stroke="#dcebe8" stroke-width="2"/>
+    <path d="M26 0h15a11 11 0 0 1 0 22H26Z" fill="#f59e0b"/>
+  </g>
+</svg>

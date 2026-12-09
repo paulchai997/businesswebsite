@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.3.0 — 2026-12
+- New **Clinic & Medical edition**: emergency notice bar, doctors with
+  availability, tabbed fee list, health-check packages, insurance & payment
+  chips, opening hours, appointment form with consent and privacy note,
+  clinic theme and illustrations
+- New reusable components: notice bar, chips, availability label,
+  checkbox field
+- Checkbox fields are left out of WhatsApp messages
+- Packaging script builds a Clinic ZIP and adds it to the bundle
+
 ## 2.2.0 — 2026-12
 - New **Restaurant & Café edition**: signature dish cards, tabbed menu with
   dietary tags, events & catering packages, opening hours with today

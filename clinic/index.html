@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       BIASHARA — Clinic edition
+       Edit the values below first: title, description, URLs.
+       Full guide: docs/documentation.html
+       ============================================================ -->
+  <title>Afya Family Clinic — Doctors, Lab &amp; Pharmacy in Kisumu</title>
+  <meta name="description" content="Family doctors, children's health, laboratory, dental and pharmacy services in Milimani, Kisumu. Book an appointment online. SHA and insurance accepted.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="canonical" href="https://www.example.co.ke/">
+
+  <!-- Social sharing (WhatsApp, Facebook, X previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Afya Family Clinic — Care for the whole family">
+  <meta property="og:description" content="Doctors, lab, dental and pharmacy under one roof in Kisumu. Book online.">
+  <meta property="og:url" content="https://www.example.co.ke/">
+  <meta property="og:image" content="https://www.example.co.ke/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../assets/img/clinic/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (optional — remove these 3 lines to use system fonts only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/theme-clinic.css">
+
+  <!-- Applies the saved light/dark theme before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Structured data: helps Google show your clinic's details -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Afya Family Clinic",
+    "description": "Family medicine, children's health, laboratory, dental and pharmacy.",
+    "medicalSpecialty": ["PrimaryCare", "Pediatric", "Dentistry", "Gynecologic"],
+    "url": "https://www.example.co.ke/",
+    "telephone": "+254700000000",
+    "email": "hello@example.co.ke",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Example Medical Plaza, Oginga Odinga Street",
+      "addressLocality": "Milimani, Kisumu",
+      "addressCountry": "KE"
+    },
+    "openingHours": ["Mo-Fr 07:30-20:00", "Sa 08:00-17:00", "Su 09:00-14:00"]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Icon sprite (icons adapted from Lucide, ISC licence). Use: <svg class="i"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-stethoscope" viewBox="0 0 24 24"><path d="M11 2v2M5 2v2M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></symbol>
+    <symbol id="i-baby" viewBox="0 0 24 24"><path d="M9 12h.01M15 12h.01M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></symbol>
+    <symbol id="i-heartpulse" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2M8.5 2h7M14.5 16h-5"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7ZM8.5 8.5l7 7"/></symbol>
+    <symbol id="i-syringe" viewBox="0 0 24 24"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path d="m16 13 5.22 3.48a.5.5 0 0 0 .78-.42V7.94a.5.5 0 0 0-.76-.43L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-x-social" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Emergency notice — keep this. Change the numbers if you are outside Kenya. -->
+<div class="notice-bar" role="note">
+  <svg class="i" aria-hidden="true"><use href="#i-alert"/></svg>
+  Medical emergency? Call <a href="tel:999">999</a> or <a href="tel:112">112</a>, or go to the nearest hospital emergency department.
+</div>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Afya Family Clinic — home">
+      <img src="../assets/img/clinic/logo.svg" alt="" width="38" height="38">
+      <span>Afya <strong>Clinic</strong></span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#fees">Fees</a></li>
+        <li><a href="#insurance">Insurance</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#book">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="i i-sun"><use href="#i-sun"/></svg>
+        <svg class="i i-moon"><use href="#i-moon"/></svg>
+      </button>
+      <a href="#book" class="btn btn-primary btn-sm hide-sm">Book appointment</a>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-nav-toggle>
+        <svg class="i i-open"><use href="#i-menu"/></svg>
+        <svg class="i i-close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> Doctors available today · Milimani, Kisumu</p>
+        <h1>Caring for your family, <span class="text-gradient">every step of the way.</span></h1>
+        <p class="lead">Friendly doctors, an on-site laboratory, dental care and a pharmacy, all under one roof. Short waiting times and clear explanations, every visit.</p>
+        <div class="hero-cta">
+          <a href="#book" class="btn btn-primary btn-lg">Book an appointment <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a href="#services" class="btn btn-ghost btn-lg">Our services</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg class="i"><use href="#i-check"/></svg> SHA &amp; insurance accepted</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Walk-ins welcome</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Video consultations</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <img src="../assets/img/clinic/hero.svg" alt="" width="560" height="460">
+        <div class="float-card fc-1">
+          <span class="fc-icon"><svg class="i"><use href="#i-star"/></svg></span>
+          <div><strong>4.9 / 5</strong><small>from 1,200+ patients</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <span class="fc-icon fc-green"><svg class="i"><use href="#i-clipboard"/></svg></span>
+          <div><strong>Lab results ready</strong><small>Usually within 2 hours</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="container">
+      <dl class="stats reveal">
+        <div><dt>Patients cared for</dt><dd data-count="25000" data-suffix="+">25,000+</dd></div>
+        <div><dt>Doctors &amp; specialists</dt><dd data-count="12">12</dd></div>
+        <div><dt>Years serving Kisumu</dt><dd data-count="15">15</dd></div>
+        <div><dt>Average wait time</dt><dd data-count="20" data-suffix=" min">20 min</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ======================= SERVICES ======================= -->
+  <section class="section" id="services">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Our services</p>
+        <h2>Complete care for every age</h2>
+        <p>From a child's first vaccine to managing long-term conditions, our team is here for your whole family.</p>
+      </header>
+
+      <div class="cards-grid">
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-stethoscope"/></svg></span>
+          <h3>General consultation</h3>
+          <p>Check-ups, illness and injury, chronic conditions like diabetes and blood pressure, and referrals when you need a specialist.</p>
+          <a href="#book" class="link-arrow">Book a visit <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-baby"/></svg></span>
+          <h3>Children's health</h3>
+          <p>Well-baby clinics, growth monitoring, childhood vaccinations and gentle care for sick children by our paediatrician.</p>
+          <a href="#book" class="link-arrow">Book a visit <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-heartpulse"/></svg></span>
+          <h3>Women's health</h3>
+          <p>Antenatal care, family planning, cervical cancer screening and consultations with our gynaecologist.</p>
+          <a href="#book" class="link-arrow">Book a visit <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-flask"/></svg></span>
+          <h3>Laboratory</h3>
+          <p>Blood tests, malaria, typhoid, HbA1c, lipid profile and more, with most results the same day, often within 2 hours.</p>
+          <a href="#fees" class="link-arrow">See test prices <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-smile"/></svg></span>
+          <h3>Dental care</h3>
+          <p>Check-ups, cleaning, fillings, extractions and teeth whitening in a calm, modern dental suite.</p>
+          <a href="#fees" class="link-arrow">See dental fees <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-pill"/></svg></span>
+          <h3>Pharmacy</h3>
+          <p>A fully stocked pharmacy on site. Collect your prescription on the way out, or order refills on WhatsApp.</p>
+          <a href="#book" class="link-arrow">Order a refill <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT ======================= -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="../assets/img/clinic/about.svg" alt="" width="520" height="440">
+        <div class="badge-card">
+          <strong>15</strong>
+          <span>years caring<br>for Kisumu</span>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="eyebrow">About us</p>
+        <h2>Healthcare that feels personal</h2>
+        <p>Afya Family Clinic was founded by two local doctors who wanted their neighbours to get good care without long queues or confusing bills. Today our team of doctors, nurses, lab technologists and pharmacists sees patients of every age, and we still take time to listen.</p>
+
+        <ul class="check-list">
+          <li><svg class="i"><use href="#i-shield"/></svg> Licensed facility with qualified, registered practitioners</li>
+          <li><svg class="i"><use href="#i-clipboard"/></svg> Your records are private and kept securely</li>
+          <li><svg class="i"><use href="#i-video"/></svg> Follow-up visits by video call, from home</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= DOCTORS ======================= -->
+  <section class="section" id="doctors">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Our doctors</p>
+        <h2>Meet the team</h2>
+        <p>Experienced, friendly and registered practitioners. Choose your doctor when you book.</p>
+      </header>
+      <!-- To use photos instead of initials, replace a
+           <span class="avatar" ...>GO</span> with
+           <img class="avatar" src="../assets/img/team/grace.jpg" alt="Dr. Grace Otieno" width="112" height="112"> -->
+
+      <div class="team-grid">
+        <article class="member reveal">
+          <span class="avatar" style="--hue:175" aria-hidden="true">GO</span>
+          <h3>Dr. Grace Otieno</h3>
+          <p class="role">Family Physician · Medical Director</p>
+          <p class="availability"><svg class="i"><use href="#i-calendar"/></svg> Mon – Fri</p>
+          <div class="socials">
+            <a href="#" aria-label="Dr. Grace Otieno on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:200" aria-hidden="true">JM</span>
+          <h3>Dr. James Mutua</h3>
+          <p class="role">Paediatrician</p>
+          <p class="availability"><svg class="i"><use href="#i-calendar"/></svg> Mon, Wed, Sat</p>
+          <div class="socials">
+            <a href="#" aria-label="Dr. James Mutua on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:320" aria-hidden="true">AA</span>
+          <h3>Dr. Aisha Abdi</h3>
+          <p class="role">Obstetrician &amp; Gynaecologist</p>
+          <p class="availability"><svg class="i"><use href="#i-calendar"/></svg> Tue, Thu</p>
+          <div class="socials">
+            <a href="#" aria-label="Dr. Aisha Abdi on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:40" aria-hidden="true">PW</span>
+          <h3>Dr. Peter Wekesa</h3>
+          <p class="role">Dentist</p>
+          <p class="availability"><svg class="i"><use href="#i-calendar"/></svg> Mon – Sat</p>
+          <div class="socials">
+            <a href="#" aria-label="Dr. Peter Wekesa on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= HOW IT WORKS ======================= -->
+  <section class="section section-alt" id="process">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Your visit</p>
+        <h2>Simple from start to finish</h2>
+      </header>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">1</span>
+          <h3>Book or walk in</h3>
+          <p>Book online, call or WhatsApp us. Walk-ins are seen in order of arrival and urgency.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">2</span>
+          <h3>See your doctor</h3>
+          <p>A thorough consultation, with lab tests on site if you need them. Results are usually ready the same day.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">3</span>
+          <h3>Treatment &amp; follow-up</h3>
+          <p>Collect medicine at our pharmacy and get a reminder for your follow-up, in person or by video.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ======================= FEES ======================= -->
+  <section class="section" id="fees">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Fees</p>
+        <h2>Clear prices, no surprises</h2>
+        <p>Cash prices shown. If you're covered by SHA or private insurance, we'll confirm what's covered before your visit.</p>
+      </header>
+
+      <div class="tabs reveal" role="tablist" aria-label="Fee categories">
+        <button type="button" role="tab" id="tab-consult" aria-controls="panel-consult" aria-selected="true">Consultations</button>
+        <button type="button" role="tab" id="tab-lab" aria-controls="panel-lab" aria-selected="false" tabindex="-1">Laboratory</button>
+        <button type="button" role="tab" id="tab-dental" aria-controls="panel-dental" aria-selected="false" tabindex="-1">Dental</button>
+        <button type="button" role="tab" id="tab-vaccines" aria-controls="panel-vaccines" aria-selected="false" tabindex="-1">Vaccines</button>
+      </div>
+
+      <div class="price-menu reveal">
+        <div role="tabpanel" id="panel-consult" aria-labelledby="tab-consult">
+          <div class="menu-row"><div class="menu-name"><h3>General consultation</h3><p>With a family physician</p></div><span class="menu-price">KES 1,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Specialist consultation</h3><p>Paediatrics, gynaecology</p></div><span class="menu-price">KES 3,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Video consultation</h3><p>Follow-ups and minor illness, from home</p></div><span class="menu-price">KES 1,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Review visit</h3><p>Within 7 days of your first visit</p></div><span class="menu-price">KES 500</span></div>
+        </div>
+        <div role="tabpanel" id="panel-lab" aria-labelledby="tab-lab" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Full blood count</h3><p>Results in about 1 hour</p></div><span class="menu-price">KES 800</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Malaria test</h3><p>Rapid test and microscopy</p></div><span class="menu-price">KES 400</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>HbA1c (diabetes)</h3><p>3-month blood sugar average</p></div><span class="menu-price">KES 1,800</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Lipid profile</h3><p>Cholesterol and triglycerides</p></div><span class="menu-price">KES 2,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Urinalysis</h3><p>Results in about 30 minutes</p></div><span class="menu-price">KES 350</span></div>
+        </div>
+        <div role="tabpanel" id="panel-dental" aria-labelledby="tab-dental" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Dental check-up</h3><p>Examination and advice</p></div><span class="menu-price">KES 1,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Scaling &amp; polishing</h3><p>Professional cleaning</p></div><span class="menu-price">KES 3,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Filling</h3><p>Tooth-coloured composite, per tooth</p></div><span class="menu-price"><small>from</small>KES 3,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Simple extraction</h3><p>Under local anaesthetic</p></div><span class="menu-price">KES 2,500</span></div>
+        </div>
+        <div role="tabpanel" id="panel-vaccines" aria-labelledby="tab-vaccines" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Childhood immunisation schedule</h3><p>Routine vaccines as per the national schedule</p></div><span class="menu-price"><small>ask us</small></span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Flu vaccine</h3><p>Annual, adults and children</p></div><span class="menu-price">KES 2,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Hepatitis B (per dose)</h3><p>3-dose course</p></div><span class="menu-price">KES 1,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Typhoid vaccine</h3><p>Recommended before travel</p></div><span class="menu-price">KES 2,800</span></div>
+        </div>
+        <p class="menu-note">Prices are a guide and may change. Your doctor will explain any tests or treatment before you agree to them.</p>
+      </div>
+
+      <!-- Health check packages: reuse the pricing cards -->
+      <header class="sub-head reveal">
+        <h2>Health check packages</h2>
+        <p>Catch problems early with a yearly check-up. Corporate rates available.</p>
+      </header>
+      <div class="pricing-grid">
+        <article class="price-card reveal">
+          <h3>Essential</h3>
+          <p class="price-desc">A good yearly baseline for adults.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount">4,500</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Doctor's examination</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Blood pressure &amp; BMI</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Full blood count &amp; blood sugar</li>
+            <li class="off"><svg class="i"><use href="#i-x"/></svg> Cholesterol &amp; kidney tests</li>
+          </ul>
+          <a href="#book" class="btn btn-ghost btn-block" data-plan="Essential health check" data-plan-word="package">Book Essential</a>
+        </article>
+        <article class="price-card featured reveal">
+          <span class="ribbon">Recommended</span>
+          <h3>Comprehensive</h3>
+          <p class="price-desc">For adults over 35 or with a family history.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount">9,500</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Everything in Essential</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Cholesterol, kidney &amp; liver tests</li>
+            <li><svg class="i"><use href="#i-check"/></svg> HbA1c &amp; urinalysis</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Results review with your doctor</li>
+          </ul>
+          <a href="#book" class="btn btn-primary btn-block" data-plan="Comprehensive health check" data-plan-word="package">Book Comprehensive</a>
+        </article>
+        <article class="price-card reveal">
+          <h3>Women's wellness</h3>
+          <p class="price-desc">Screening and advice tailored for women.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount">7,500</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Gynaecologist consultation</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Cervical cancer screening</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Breast examination</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Blood count &amp; blood sugar</li>
+          </ul>
+          <a href="#book" class="btn btn-ghost btn-block" data-plan="Women's wellness" data-plan-word="package">Book Wellness</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= INSURANCE & PAYMENT ======================= -->
+  <!-- List only the schemes you actually accept. Don't use insurers' logos or
+       names without their permission. -->
+  <section class="section section-alt" id="insurance">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Insurance &amp; payment</p>
+        <h2>Pay the way that works for you</h2>
+        <p>We accept SHA and most private and corporate medical covers. Call us to confirm your scheme before your visit.</p>
+      </header>
+      <div class="chips reveal">
+        <span class="chip"><svg class="i"><use href="#i-shield"/></svg> SHA</span>
+        <span class="chip"><svg class="i"><use href="#i-shield"/></svg> Private insurance</span>
+        <span class="chip"><svg class="i"><use href="#i-users"/></svg> Corporate schemes</span>
+        <span class="chip"><svg class="i"><use href="#i-phone"/></svg> M&#8209;Pesa</span>
+        <span class="chip"><svg class="i"><use href="#i-card"/></svg> Visa &amp; Mastercard</span>
+        <span class="chip"><svg class="i"><use href="#i-check"/></svg> Cash</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CTA BAND ======================= -->
+  <section class="cta-band" style="padding-top:4rem">
+    <div class="container cta-inner reveal">
+      <div>
+        <h2>Not feeling well?</h2>
+        <p>Same-day appointments are usually available. Call or WhatsApp to check.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="tel:+254700000000" class="btn btn-light btn-lg"><svg class="i"><use href="#i-phone"/></svg> Call the clinic</a>
+        <a href="https://wa.me/254700000000?text=Hi%20Afya%20Clinic%2C%20I%27d%20like%20to%20book%20an%20appointment" class="btn btn-outline-light btn-lg" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg> WhatsApp us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TESTIMONIALS ======================= -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Patient stories</p>
+        <h2>What our patients say</h2>
+      </header>
+
+      <div class="cards-grid cards-3">
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“Dr. Mutua is wonderful with my kids. He takes time to explain everything and my son actually looks forward to his check-ups.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:190" aria-hidden="true">RO</span><span><strong>Rose O.</strong><small>Mother of two</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“I was in and out in under an hour, with lab results included. The staff were kind and the billing was clear.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:160" aria-hidden="true">BK</span><span><strong>Bernard K.</strong><small>Patient</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“The video follow-up saved me a trip across town. It's so convenient for my blood pressure reviews.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:30" aria-hidden="true">MA</span><span><strong>Mary A.</strong><small>Patient</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FAQ ======================= -->
+  <section class="section section-alt" id="faq">
+    <div class="container faq-wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Common questions</h2>
+      </header>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>Do I need an appointment?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Walk-ins are welcome during opening hours and are seen by order of arrival and urgency. Booking ahead guarantees your time slot and lets you choose your doctor.</p>
+        </details>
+        <details>
+          <summary>Do you accept SHA and insurance?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Yes. We accept SHA and most private and corporate medical schemes. Bring your ID and insurance card, and call ahead if you're unsure whether your scheme covers a service.</p>
+        </details>
+        <details>
+          <summary>How do I get my lab results?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Most results are ready the same day. Your doctor will go through them with you in person, by phone or by video call. We never send results to anyone but you without your consent.</p>
+        </details>
+        <details>
+          <summary>How do video consultations work?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Book a video visit and we'll send you a secure link. They work well for follow-ups, prescription renewals and minor illness. If the doctor needs to examine you, we'll book you an in-person visit.</p>
+        </details>
+        <details>
+          <summary>What should I do in an emergency?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>For chest pain, difficulty breathing, severe bleeding, signs of stroke or any life-threatening problem, call 999 or 112 immediately or go straight to the nearest hospital emergency department. Don't use the booking form for emergencies.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= BOOK / CONTACT ======================= -->
+  <section class="section" id="book">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Book an appointment</p>
+        <h2>We're here to help</h2>
+        <p>Request an appointment below and our reception team will confirm by phone or WhatsApp, usually within 30 minutes during opening hours.</p>
+
+        <ul class="info-list">
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-pin"/></svg></span><div><strong>Visit us</strong><span>Ground Floor, Example Medical Plaza, Oginga Odinga St, Kisumu</span></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-phone"/></svg></span><div><strong>Reception</strong><a href="tel:+254700000000">+254 700 000 000</a></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-mail"/></svg></span><div><strong>Email</strong><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></div></li>
+        </ul>
+
+        <!-- Opening hours. data-day lists the weekdays each row covers (0 = Sunday … 6 = Saturday); today's row is highlighted automatically. -->
+        <dl class="hours" data-hours>
+          <div data-day="1,2,3,4,5"><dt>Monday – Friday</dt><dd>07:30 – 20:00</dd></div>
+          <div data-day="6"><dt>Saturday</dt><dd>08:00 – 17:00</dd></div>
+          <div data-day="0"><dt>Sunday &amp; public holidays</dt><dd>09:00 – 14:00</dd></div>
+        </dl>
+      </div>
+
+      <!--
+        APPOINTMENT FORM
+        Option A: create a free form at https://formspree.io and replace
+        YOUR_FORM_ID below. Requests arrive in your email.
+        Option B: leave it as is — the form opens WhatsApp with the request
+        pre-filled, sent to the number in data-whatsapp.
+        Privacy: this form deliberately does not ask for symptoms or medical
+        history. Collect those in person, not through a website or WhatsApp.
+      -->
+      <form class="contact-form card reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-contact-form data-whatsapp="254700000000" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Patient's full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="07XX XXX XXX" pattern="[0-9+\s]{9,15}">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="service">Department</label>
+            <select id="service" name="department">
+              <option>General consultation</option>
+              <option>Children's health</option>
+              <option>Women's health</option>
+              <option>Dental</option>
+              <option>Laboratory tests</option>
+              <option>Vaccination</option>
+              <option>Health check package</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="visit">Visit type</label>
+            <select id="visit" name="visit">
+              <option>In person</option>
+              <option>Video consultation</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="date">Preferred date</label>
+            <input id="date" name="date" type="date" required data-min-today>
+          </div>
+          <div class="field">
+            <label for="time">Preferred time</label>
+            <select id="time" name="time">
+              <option>Morning (7:30–12:00)</option>
+              <option>Afternoon (12:00–16:00)</option>
+              <option>Evening (16:00–20:00)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="doctor">Doctor <span class="optional">(optional)</span></label>
+            <select id="doctor" name="doctor">
+              <option value="">First available</option>
+              <option>Dr. Grace Otieno</option>
+              <option>Dr. James Mutua</option>
+              <option>Dr. Aisha Abdi</option>
+              <option>Dr. Peter Wekesa</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="payment">Payment</label>
+            <select id="payment" name="payment">
+              <option>SHA</option>
+              <option>Private insurance</option>
+              <option>Cash / M-Pesa</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Anything we should know? <span class="optional">(optional)</span></label>
+          <textarea id="message" name="message" rows="2" placeholder="E.g. first visit, need wheelchair access…"></textarea>
+        </div>
+        <p class="form-note">Please don't share symptoms or medical details here. Your doctor will discuss them with you in private.</p>
+        <div class="field field-check">
+          <input id="consent" name="consent" type="checkbox" required>
+          <label for="consent">I agree to be contacted about this appointment by phone, SMS or WhatsApp.</label>
+        </div>
+        <!-- Spam honeypot: keep hidden -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Request appointment <svg class="i"><use href="#i-calendar"/></svg></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand">
+        <img src="../assets/img/clinic/logo.svg" alt="" width="38" height="38">
+        <span>Afya <strong>Clinic</strong></span>
+      </a>
+      <p>Family doctors, laboratory, dental care and pharmacy in Milimani, Kisumu.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+        <a href="#" aria-label="X"><svg class="i"><use href="#i-x-social"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">General consultation</a></li>
+        <li><a href="#services">Children's health</a></li>
+        <li><a href="#services">Laboratory</a></li>
+        <li><a href="#services">Dental &amp; pharmacy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Patients</h4>
+      <ul>
+        <li><a href="#doctors">Our doctors</a></li>
+        <li><a href="#fees">Fees</a></li>
+        <li><a href="#insurance">Insurance</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+        <li><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></li>
+        <li>Emergency: <a href="tel:999">999</a> / <a href="tel:112">112</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year>2026</span> Afya Family Clinic. All rights reserved.</p>
+    <p>Template by <a href="https://paulchai.co.ke" target="_blank" rel="noopener">Paul Chai</a></p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button — change the number (country code, no +) -->
+<a class="whatsapp-fab" href="https://wa.me/254700000000?text=Hi%20Afya%20Clinic%2C%20I%27d%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener" aria-label="WhatsApp the clinic">
+  <svg class="i"><use href="#i-chat"/></svg>
+</a>
+
+<button class="to-top" type="button" aria-label="Back to top" data-to-top>
+  <svg class="i"><use href="#i-up"/></svg>
+</button>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -191,7 +191,7 @@
         // Builds the message from every filled-in field, using its label
         var lines = ['Hello! My name is ' + data.get('name') + ' (' + data.get('phone') + ').'];
         form.querySelectorAll('input[name], select[name], textarea[name]').forEach(function (f) {
-          if (['name', 'phone', 'message', '_gotcha'].indexOf(f.name) !== -1 || !f.value) return;
+          if (['name', 'phone', 'message', '_gotcha'].indexOf(f.name) !== -1 || !f.value || f.type === 'checkbox') return;
           var label = form.querySelector('label[for="' + f.id + '"]');
           var key = label ? label.childNodes[0].textContent.trim() : f.name;
           lines.push(key + ': ' + f.value);
