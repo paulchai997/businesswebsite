@@ -5,12 +5,13 @@
 #   dist/biashara-restaurant-v<version>.zip   Restaurant & cafe edition
 #   dist/biashara-clinic-v<version>.zip       Clinic & medical edition
 #   dist/biashara-realestate-v<version>.zip   Real estate edition
+#   dist/biashara-hotel-v<version>.zip        Hotel & lodge edition
 #   dist/biashara-bundle-v<version>.zip       All editions together
-# Usage: scripts/package.sh [version]   (default 2.4.0)
+# Usage: scripts/package.sh [version]   (default 2.5.0)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-VERSION="${1:-2.4.0}"
+VERSION="${1:-2.5.0}"
 DOCS=(docs README.md LICENSE.txt CHANGELOG.md)
 mkdir -p dist
 
@@ -45,9 +46,10 @@ themed salon
 themed restaurant
 themed clinic
 themed realestate
+themed hotel
 
 # --- Bundle: every edition, same layout as this repository ---------------
 N="biashara-bundle-v${VERSION}"; O="dist/$N"; rm -rf "$O"
 mkdir -p "$O"
-cp -r index.html 404.html assets salon restaurant clinic realestate "${DOCS[@]}" "$O/"
+cp -r index.html 404.html assets salon restaurant clinic realestate hotel "${DOCS[@]}" "$O/"
 zipit "$N"

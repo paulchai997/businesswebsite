@@ -35,7 +35,7 @@
 <header><div>
   <h1>Biashara: documentation</h1>
   <p>Everything you need to turn this template into your own website. No coding experience needed.</p>
-  <p style="margin-top:.5rem">Covers all editions: <strong>Business</strong> (IT and services demo), <strong>Salon &amp; Beauty</strong>, <strong>Restaurant &amp; Café</strong>, <strong>Clinic &amp; Medical</strong> and <strong>Real Estate</strong>.</p>
+  <p style="margin-top:.5rem">Covers all editions: <strong>Business</strong> (IT and services demo), <strong>Salon &amp; Beauty</strong>, <strong>Restaurant &amp; Café</strong>, <strong>Clinic &amp; Medical</strong>, <strong>Real Estate</strong> and <strong>Hotel &amp; Lodge</strong>.</p>
 </div></header>
 
 <div class="wrap">
@@ -55,7 +55,8 @@
     <a href="#restaurant">13. Restaurant edition extras</a>
     <a href="#clinic">14. Clinic edition extras</a>
     <a href="#realestate">15. Real estate edition extras</a>
-    <a href="#faq">16. Help &amp; support</a>
+    <a href="#hotel">16. Hotel edition extras</a>
+    <a href="#faq">17. Help &amp; support</a>
   </nav>
 
   <main>
@@ -76,6 +77,7 @@
       <tr><td><code>assets/css/theme-restaurant.css</code></td><td><em>Restaurant edition only.</em> Same idea, with the restaurant's colours and fonts.</td></tr>
       <tr><td><code>assets/css/theme-clinic.css</code></td><td><em>Clinic edition only.</em> The clinic's colours and fonts.</td></tr>
       <tr><td><code>assets/css/theme-realestate.css</code></td><td><em>Real estate edition only.</em> The agency's colours and fonts.</td></tr>
+      <tr><td><code>assets/css/theme-hotel.css</code></td><td><em>Hotel edition only.</em> The hotel's colours and fonts.</td></tr>
       <tr><td><code>assets/js/main.js</code></td><td>Interactive features. You usually don't need to touch this.</td></tr>
       <tr><td><code>assets/img/</code></td><td>Logo, favicon and illustrations.</td></tr>
     </table>
@@ -84,13 +86,13 @@
     <p>Use your editor's <strong>Find &amp; Replace</strong> (<code>Ctrl + H</code> on Windows or <code>Cmd + Option + F</code> on Mac) across <code>index.html</code> and <code>404.html</code>:</p>
     <table>
       <tr><th>Find</th><th>Replace with</th></tr>
-      <tr><td><code>Kilele Tech</code>, <code>Kilele</code> / <code>Tech</code> (Business)<br><code>Zuri Beauty Lounge</code>, <code>Zuri</code> / <code>Beauty</code> (Salon)<br><code>Pilipili Kitchen</code>, <code>Pilipili</code> / <code>Kitchen</code> (Restaurant)<br><code>Afya Family Clinic</code>, <code>Afya</code> / <code>Clinic</code> (Clinic)<br><code>Makazi Homes</code>, <code>Makazi</code> / <code>Homes</code> (Real estate)</td><td>Your business name</td></tr>
+      <tr><td><code>Kilele Tech</code>, <code>Kilele</code> / <code>Tech</code> (Business)<br><code>Zuri Beauty Lounge</code>, <code>Zuri</code> / <code>Beauty</code> (Salon)<br><code>Pilipili Kitchen</code>, <code>Pilipili</code> / <code>Kitchen</code> (Restaurant)<br><code>Afya Family Clinic</code>, <code>Afya</code> / <code>Clinic</code> (Clinic)<br><code>Makazi Homes</code>, <code>Makazi</code> / <code>Homes</code> (Real estate)<br><code>Tulivu Beach Resort</code>, <code>Tulivu</code> / <code>Beach</code> (Hotel)</td><td>Your business name</td></tr>
       <tr><td><code>254700000000</code></td><td>Your WhatsApp number: country code with no <code>+</code> or spaces, e.g. <code>254712345678</code></td></tr>
       <tr><td><code>+254 700 000 000</code></td><td>Your phone number as people should see it</td></tr>
       <tr><td><code>+254700000000</code></td><td>Your phone number for the "call" links</td></tr>
       <tr><td><code>hello@example.co.ke</code></td><td>Your email address</td></tr>
       <tr><td><code>https://www.example.co.ke/</code></td><td>Your website address</td></tr>
-      <tr><td><code>Moi Avenue</code>, <code>Mombasa</code>, <code>Example House</code> (Business)<br><code>Waiyaki Way</code>, <code>Westlands</code>, <code>Nairobi</code>, <code>Example Mall</code> (Salon)<br><code>Links Road</code>, <code>Nyali</code>, <code>Example Plaza</code> (Restaurant)<br><code>Oginga Odinga St</code>, <code>Milimani</code>, <code>Kisumu</code>, <code>Example Medical Plaza</code> (Clinic)<br><code>Argwings Kodhek Rd</code>, <code>Kilimani</code>, <code>Example Towers</code> (Real estate)</td><td>Your location</td></tr>
+      <tr><td><code>Moi Avenue</code>, <code>Mombasa</code>, <code>Example House</code> (Business)<br><code>Waiyaki Way</code>, <code>Westlands</code>, <code>Nairobi</code>, <code>Example Mall</code> (Salon)<br><code>Links Road</code>, <code>Nyali</code>, <code>Example Plaza</code> (Restaurant)<br><code>Oginga Odinga St</code>, <code>Milimani</code>, <code>Kisumu</code>, <code>Example Medical Plaza</code> (Clinic)<br><code>Argwings Kodhek Rd</code>, <code>Kilimani</code>, <code>Example Towers</code> (Real estate)<br><code>Diani Beach Road</code>, <code>Diani</code>, <code>Kwale County</code> (Hotel)</td><td>Your location</td></tr>
     </table>
     <ul class="checklist">
       <li>☐ Replace the logo (section 5)</li>
@@ -114,7 +116,7 @@
     <p>Change <code>--w:95%</code> and the percentage label above it.</p>
 
     <h2 id="colors">4. Colours &amp; fonts</h2>
-    <p>Open <code>assets/css/style.css</code> (Business), <code>assets/css/theme-salon.css</code> (Salon) <code>assets/css/theme-restaurant.css</code> (Restaurant) <code>assets/css/theme-clinic.css</code> (Clinic) or <code>assets/css/theme-realestate.css</code> (Real estate). The first lines control the whole look:</p>
+    <p>Open <code>assets/css/style.css</code> (Business), <code>assets/css/theme-salon.css</code> (Salon) <code>assets/css/theme-restaurant.css</code> (Restaurant) <code>assets/css/theme-clinic.css</code> (Clinic) <code>assets/css/theme-realestate.css</code> (Real estate) or <code>assets/css/theme-hotel.css</code> (Hotel). The first lines control the whole look:</p>
     <pre><code>:root {
   --brand: #1546d6;    /* main colour: buttons, links, headings accents */
   --brand-2: #0ea5e9;  /* second colour: used in gradients */
@@ -136,7 +138,7 @@
     <p>Dark colours are in the <code>[data-theme="dark"]</code> block. To remove dark mode completely, delete the <code>&lt;button ... data-theme-toggle&gt;</code> in <code>index.html</code>. Then change the line <code>if (!t) t = window.matchMedia(...)</code> in the <code>&lt;head&gt;</code> to <code>t = 'light';</code>.</p>
 
     <h2 id="logo">5. Logo &amp; images</h2>
-    <p>Replace <code>assets/img/logo.svg</code> and <code>assets/img/favicon.svg</code> (Salon and Restaurant: the same files inside <code>assets/img/salon/</code>, <code>assets/img/restaurant/</code>, <code>assets/img/clinic/</code> or <code>assets/img/realestate/</code>) with your own logo, keeping the same file names. A PNG works too: change the <code>src</code> to <code>logo.png</code>.</p>
+    <p>Replace <code>assets/img/logo.svg</code> and <code>assets/img/favicon.svg</code> (Salon and Restaurant: the same files inside <code>assets/img/salon/</code>, <code>assets/img/restaurant/</code>, <code>assets/img/clinic/</code>, <code>assets/img/realestate/</code> or <code>assets/img/hotel/</code>) with your own logo, keeping the same file names. A PNG works too: change the <code>src</code> to <code>logo.png</code>.</p>
     <p>The logo text sits next to the icon in the header and footer:</p>
     <pre><code>&lt;span&gt;Kilele&lt;strong&gt;Tech&lt;/strong&gt;&lt;/span&gt;</code></pre>
     <p>If your logo image already contains the name, delete that <code>&lt;span&gt;</code> and give the <code>&lt;img&gt;</code> a wider <code>width</code>.</p>
@@ -180,7 +182,7 @@
     <h2 id="icons">9. Icons</h2>
     <p>Icons are defined once at the top of <code>index.html</code> and used like this:</p>
     <pre><code>&lt;svg class="i"&gt;&lt;use href="#i-wrench"/&gt;&lt;/svg&gt;</code></pre>
-    <p>Business edition: <code>wrench, database, shield, monitor, wifi, cloud, check, arrow, phone, mail, pin, clock, chat, truck, star, plus, up, menu, x, sun, moon, facebook, instagram, linkedin, x-social</code>.<br>Salon edition adds: <code>scissors, sparkles, droplet, hand, palette, flower, heart, calendar, tiktok</code>.<br>Restaurant edition adds: <code>utensils, flame, fish, soup, coffee, leaf, cake, glass, bag, truck, users, calendar, tiktok</code>.<br>Clinic edition adds: <code>stethoscope, baby, heartpulse, flask, smile, pill, syringe, video, alert, clipboard, shield, card, users, calendar</code>.<br>Real estate edition adds: <code>home, building, bed, bath, area, key, trend, search, map, calculator, globe, shield, clipboard, users, calendar</code>.</p>
+    <p>Business edition: <code>wrench, database, shield, monitor, wifi, cloud, check, arrow, phone, mail, pin, clock, chat, truck, star, plus, up, menu, x, sun, moon, facebook, instagram, linkedin, x-social</code>.<br>Salon edition adds: <code>scissors, sparkles, droplet, hand, palette, flower, heart, calendar, tiktok</code>.<br>Restaurant edition adds: <code>utensils, flame, fish, soup, coffee, leaf, cake, glass, bag, truck, users, calendar, tiktok</code>.<br>Clinic edition adds: <code>stethoscope, baby, heartpulse, flask, smile, pill, syringe, video, alert, clipboard, shield, card, users, calendar</code>.<br>Real estate edition adds: <code>home, building, bed, bath, area, key, trend, search, map, calculator, globe, shield, clipboard, users, calendar</code>.<br>Hotel edition adds: <code>waves, umbrella, plane, sailboat, palm, sunset, car, briefcase, gift, bolt, bed, area, baby, leaf, utensils, coffee, sparkles, heart, users, calendar</code>.</p>
     <p>To add more, find an icon on <a href="https://lucide.dev/icons">lucide.dev/icons</a> and copy its SVG. Then add a new <code>&lt;symbol id="i-yourname" viewBox="0 0 24 24"&gt;…paths…&lt;/symbol&gt;</code> inside the <code>&lt;defs&gt;</code>.</p>
 
     <h2 id="seo">10. SEO &amp; Google</h2>
@@ -307,7 +309,27 @@
     <p>The calculator works out a standard monthly repayment from price, deposit, interest rate and term. Change the default values with the <code>value</code> on each input, and the slider ranges with <code>min</code>, <code>max</code> and <code>step</code>. Keep the "estimate only" note, and update the default interest rate to what lenders in your market currently offer.</p>
     <p class="tip">Only describe yourself as registered or licensed if you are (in Kenya, with the Estate Agents Registration Board). Only list properties you're authorised to market, and replace all demo listings, prices and client stories with real ones before publishing.</p>
 
-    <h2 id="faq">16. Help &amp; support</h2>
+    <h2 id="hotel">16. Hotel edition extras</h2>
+    <p>The Hotel edition is built for hotels, lodges, guesthouses, Airbnbs and campsites. It adds an availability search, a resident / non-resident rate switch and a booking form that works out the number of nights and an estimated total. Booking requests arrive by WhatsApp or email; no payment is taken on the site.</p>
+
+    <h3>Offer bar</h3>
+    <p>The green bar at the very top (<code>class="notice-bar"</code>) is for your current offer. Edit the text, or delete the whole <code>&lt;div&gt;</code> when you have no offer running.</p>
+
+    <h3>Rooms and rates</h3>
+    <p>Each room is an <code>&lt;article class="card dish-card"&gt;</code>. Copy one to add a room. Its price has two versions, and the switch above the rooms swaps between them:</p>
+    <pre><code>&lt;span data-resident="KES 18,000" data-nonresident="USD 160"&gt;KES 18,000&lt;/span&gt;</code></pre>
+    <p>The visible text should match the resident value. The packages in the Offers section work the same way, and both switches stay in sync. If you only have one rate, delete the two <code>billing-toggle</code> blocks and the <code>data-resident</code> / <code>data-nonresident</code> attributes. The labels and the toggle can be anything: use <code>data-billing="weekday"</code> and <code>data-billing="weekend"</code> with <code>data-weekday</code> and <code>data-weekend</code> prices, for example.</p>
+
+    <h3>Booking form and stay estimate</h3>
+    <p>The availability box in the hero copies its dates and guests into the booking form (<code>data-copy-to="#book-form"</code>) and scrolls there. Check-out automatically moves to the day after check-in. In the booking form, each room <code>&lt;option&gt;</code> carries its nightly rate:</p>
+    <pre><code>&lt;option data-rate-resident="18000" data-rate-nonresident="160"&gt;Ocean View Room&lt;/option&gt;</code></pre>
+    <p>The form then shows, for example, "3 nights × KES 18,000 = KES 54,000", following the rate switch, and includes it in the WhatsApp message as "Estimated total". Keep the option text identical to the room's <code>data-plan-option</code> so the Book buttons pick the right room. Options without a rate (packages, events) show no estimate. Change currencies with <code>data-currency-resident</code> and <code>data-currency-nonresident</code> on the form, or use a single <code>data-rate</code> if you have one rate.</p>
+
+    <h3>Experiences, policies and reviews</h3>
+    <p>Experiences use the same tabbed list as the restaurant menu: copy a <code>menu-row</code> to add one. Check-in and check-out times appear in the hours box, the FAQ and the structured data at the top of the page (<code>checkinTime</code>, <code>checkoutTime</code>), so update all three.</p>
+    <p class="tip">Only show ratings and reviews from real guests, and keep the rating in the hero, the stats and the reviews consistent. State clearly what's included in each rate (meals, taxes) and your deposit and cancellation terms. Before you publish, check that your hotel licence and any tourism registration your county or the Tourism Regulatory Authority requires are in place.</p>
+
+    <h2 id="faq">17. Help &amp; support</h2>
     <p><strong>My changes don't show.</strong> Save the file, then hard-refresh the browser with <code>Ctrl + F5</code> (or <code>Cmd + Shift + R</code> on Mac).</p>
     <p><strong>The layout broke after an edit.</strong> You probably deleted a closing tag such as <code>&lt;/div&gt;</code>. Undo with <code>Ctrl + Z</code>, or compare with the original file.</p>
     <p><strong>Can I use this for a client?</strong> Yes. Check <code>LICENSE.txt</code> for which licence covers which use.</p>

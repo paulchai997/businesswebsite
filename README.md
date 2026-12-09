@@ -2,7 +2,7 @@
 
 A modern, fast, one-page website template for small businesses, with prices in KES, WhatsApp contact and M-Pesa built in.
 
-It comes in five editions:
+It comes in six editions:
 
 | Edition | Demo | Extras |
 |---|---|---|
@@ -11,6 +11,7 @@ It comes in five editions:
 | **Restaurant & Café** | Fictional Swahili seafood and grill restaurant | Signature dish cards, tabbed menu with dietary tags, events & catering, opening hours, table reservations |
 | **Clinic & Medical** | Fictional family clinic with lab, dental and pharmacy | Emergency notice bar, doctors with availability, fee list, health-check packages, insurance chips, privacy-conscious appointment form |
 | **Real Estate** | Fictional Nairobi property agency | Property search & filters, listing cards with beds/baths/size, clickable neighbourhoods, mortgage calculator |
+| **Hotel & Lodge** | Fictional beach resort in Diani | Availability search, room cards with resident/non-resident rates, booking form with a nights and total estimate, experiences, packages |
 
 Swap the text, colours and logo to fit any service business: clinic, law firm, cleaning company, barbershop or agency.
 
@@ -29,6 +30,7 @@ Swap the text, colours and logo to fit any service business: clinic, law firm, c
 - Dish cards, tabbed menu with dietary tags, live "open today" hours and table reservations (Restaurant)
 - Emergency notice bar, doctor availability, insurance chips and an appointment form with consent (Clinic)
 - Property search, buy/rent/location/type filters, listing cards and a mortgage calculator (Real Estate)
+- Availability search, resident/non-resident rate switch and a booking form that estimates the stay (Hotel)
 - Sections: hero, stats, services, about (with skill bars), 3-step process, call-to-action band, pricing, team, testimonials, FAQ, contact, footer
 - SEO ready: meta tags, social-sharing previews and Google `LocalBusiness` structured data
 - Accessible: semantic HTML, keyboard friendly, skip link, respects "reduced motion"
@@ -46,13 +48,14 @@ assets/css/theme-salon.css       Salon colours and fonts (Salon edition)
 assets/css/theme-restaurant.css  Restaurant colours and fonts (Restaurant edition)
 assets/css/theme-clinic.css      Clinic colours and fonts (Clinic edition)
 assets/css/theme-realestate.css  Real estate colours and fonts (Real Estate edition)
+assets/css/theme-hotel.css       Hotel colours and fonts (Hotel edition)
 assets/js/main.js        Menu, dark mode, animations, pricing toggle, form
 assets/img/              Logo, favicon and illustrations (SVG)
 docs/documentation.html  Step-by-step customisation guide. Start here
 LICENSE.txt              Licence terms
 ```
 
-In the source repository, the salon, restaurant, clinic and real estate pages live in `salon/`, `restaurant/`, `clinic/` and `realestate/`. `scripts/package.sh` builds a separate ZIP for each edition, plus a bundle of all five.
+In the source repository, the salon, restaurant, clinic, real estate and hotel pages live in `salon/`, `restaurant/`, `clinic/`, `realestate/` and `hotel/`. `scripts/package.sh` builds a separate ZIP for each edition, plus a bundle of all six.
 
 ## Quick start
 
@@ -67,4 +70,4 @@ Email or WhatsApp through [paulchai.co.ke](https://paulchai.co.ke).
 ## Credits
 
 - Icons adapted from [Lucide](https://lucide.dev) (ISC Licence)
-- Fonts: [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) , [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Lexend](https://fonts.google.com/specimen/Lexend), [Outfit](https://fonts.google.com/specimen/Outfit) and [DM Serif Display](https://fonts.google.com/specimen/DM+Serif+Display) (SIL Open Font Licence)
+- Fonts: [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) , [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [Lexend](https://fonts.google.com/specimen/Lexend), [Outfit](https://fonts.google.com/specimen/Outfit), [Fraunces](https://fonts.google.com/specimen/Fraunces) and [DM Serif Display](https://fonts.google.com/specimen/DM+Serif+Display) (SIL Open Font Licence)

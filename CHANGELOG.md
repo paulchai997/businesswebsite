@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.5.0 — 2026-12
+- New **Hotel & Lodge edition**: offer bar, availability search, room cards
+  with resident / non-resident rates, amenities, gallery, tabbed
+  experiences, packages, reviews, FAQ, booking form, hotel theme and
+  illustrations
+- New reusable components: stay calculator (data-stay) that works out
+  nights and an estimated total, and quick forms that copy into another
+  form (data-copy-to)
+- The price toggle now works with any pair of labels (not only monthly /
+  yearly), and several toggles on one page stay in sync
+- Pre-fill buttons now update anything listening to the selected option
+- Hidden form fields can set their WhatsApp label with data-label
+- Price toggles fit on small phones
+- Packaging script builds a Hotel ZIP and adds it to the bundle
+
 ## 2.4.0 — 2026-12
 - New **Real Estate edition**: hero property search, buy/rent/location/type
   filters with an empty state, listing cards with beds/baths/size, clickable

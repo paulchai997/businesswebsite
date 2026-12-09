@@ -1,0 +1,53 @@
+/* ==========================================================================
+   BIASHARA — Hotel edition theme
+   Loaded after style.css. It only changes colours and fonts. Tweak these
+   values to restyle the hotel site; everything else comes from style.css.
+   ========================================================================== */
+:root {
+  --brand: #1d4b3a;          /* palm green */
+  --brand-2: #2b8a67;        /* lagoon green */
+  --accent: #e58b35;         /* sunset orange */
+  --brand-light: #8fd4b4;    /* brand shades used in dark mode */
+  --brand-2-light: #f3b673;
+
+  --bg-alt: #f7f4ee;         /* warm sand */
+  --border: #e7e1d6;
+  --muted: #5f655f;
+  --text: #17201b;
+
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "Fraunces", Georgia, "Times New Roman", serif;
+  --head-weight: 600;
+  --head-spacing: -.01em;
+  --radius: 18px;
+}
+
+[data-theme="dark"] {
+  --bg: #0c110e;
+  --bg-alt: #111814;
+  --surface: #18211c;
+  --text: #edf2ee;
+  --muted: #a3ada6;
+  --border: #26332c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c110e;
+    --bg-alt: #111814;
+    --surface: #18211c;
+    --text: #edf2ee;
+    --muted: #a3ada6;
+    --border: #26332c;
+  }
+}
+
+/* Sunset accent for the second word of the logo */
+.brand { font-family: var(--font-head); font-weight: 500; }
+.brand strong { font-weight: 700; color: var(--accent) !important; }
+.text-gradient { background-image: linear-gradient(90deg, #e58b35, #cf5a33); }
+[data-theme="dark"] .text-gradient { background-image: linear-gradient(90deg, var(--brand-light), var(--brand-2-light)); }
+.stats dd, .price .amount, .badge-card strong, .step-num, .dish-price { font-family: var(--font-head); font-weight: 600; }
+.badge-card { background: var(--accent); color: #2a1503; }
+.site-footer { background: #0a100d; }
+.footer-bottom { border-top-color: #1c2721; }
+.site-footer .socials a { border-color: #26332c; }

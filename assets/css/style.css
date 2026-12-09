@@ -369,6 +369,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
   border: 0; background: transparent; padding: .55rem 1.2rem; border-radius: 999px;
   font-weight: 700; color: var(--muted); cursor: pointer; display: flex; align-items: center; gap: .5rem;
 }
+@media (max-width: 480px) {
+  .billing-toggle { width: auto; max-width: 100%; }
+  .billing-toggle button { flex: 1; justify-content: center; text-align: center; padding: .55rem .8rem; font-size: .88rem; }
+}
 .billing-toggle button.active { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
 .save { font-size: .72rem; background: color-mix(in srgb, var(--success) 15%, transparent); color: var(--success); padding: .15rem .5rem; border-radius: 999px; }
 
@@ -667,6 +671,21 @@ a.gallery-item:focus-visible { outline-offset: 4px; }
 .search-fields .field { margin: 0; }
 .search-fields .btn { height: 50px; }
 @media (max-width: 620px) { .search-fields { grid-template-columns: 1fr; } }
+/* Hotel: availability card (2 columns, button on its own row) and stay estimate */
+.search-fields.stay-fields { grid-template-columns: 1fr 1fr; }
+.search-fields.stay-fields .btn { grid-column: 1 / -1; }
+@media (max-width: 340px) { .search-fields.stay-fields { grid-template-columns: 1fr; } }
+.stay-summary {
+  display: flex; gap: .85rem; align-items: flex-start; margin: 0 0 1.1rem; padding: .9rem 1rem;
+  border-radius: calc(var(--radius) - 4px); border: 1px solid color-mix(in srgb, var(--brand) 25%, transparent);
+  background: color-mix(in srgb, var(--brand) 8%, var(--surface));
+}
+.stay-summary[hidden] { display: none; }
+.stay-summary .i { width: 22px; height: 22px; color: var(--brand); flex: none; margin-top: .1rem; }
+[data-theme="dark"] .stay-summary .i { color: var(--brand-light); }
+.stay-summary strong { display: block; font-size: 1.05rem; }
+.stay-summary small { color: var(--muted); }
+.rate-note { text-align: center; color: var(--muted); font-size: .88rem; margin: 2rem 0 0; }
 
 /* Listing filter bar + empty state */
 .filter-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem; margin: -1rem auto 2.5rem; }

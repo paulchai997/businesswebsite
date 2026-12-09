@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9a8"/>
+      <stop offset=".55" stop-color="#ffeedd"/>
+      <stop offset="1" stop-color="#e6f5ef"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fb59a"/>
+      <stop offset="1" stop-color="#1f7f6a"/>
+    </linearGradient>
+    <linearGradient id="pool" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fe3d6"/>
+      <stop offset="1" stop-color="#36b3b0"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6b25e"/>
+      <stop offset="1" stop-color="#e58b35"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="40" y="40" width="480" height="370" rx="36"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect x="40" y="40" width="480" height="370" fill="url(#sky)"/>
+    <!-- sun setting over the ocean -->
+    <circle cx="300" cy="196" r="46" fill="url(#sun)"/>
+    <path d="M120 96c12-8 26-8 34 0 9-5 21-2 23 7h-70c0-4 5-7 13-7Z" fill="#fff" opacity=".85"/>
+    <path d="M380 80c9-7 21-7 28 0 7-4 16 0 18 5h-54c0-3 4-5 8-5Z" fill="#fff" opacity=".75"/>
+    <!-- birds -->
+    <path d="M200 120q6-6 12 0q6-6 12 0M236 104q5-5 10 0q5-5 10 0" stroke="#1d4b3a" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6"/>
+    <!-- ocean -->
+    <rect x="40" y="208" width="480" height="90" fill="url(#sea)"/>
+    <path d="M256 222h88M270 236h60M284 250h32" stroke="#ffd9a8" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+    <path d="M70 270c14 0 14-6 28-6s14 6 28 6M400 262c14 0 14-6 28-6s14 6 28 6" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".5"/>
+    <!-- dhow -->
+    <path d="M412 214h52l-8 12h-38Z" fill="#6b4a2b"/>
+    <path d="M436 214v-52l-26 46Z" fill="#fff6ea"/>
+    <path d="M436 162v52" stroke="#6b4a2b" stroke-width="2.5"/>
+    <!-- sand -->
+    <path d="M40 300c80-14 160-14 240-4s160 10 240-4v118H40Z" fill="#f2dfbf"/>
+    <!-- pool deck -->
+    <path d="M40 336h480v74H40Z" fill="#fbf6ee"/>
+    <rect x="160" y="350" width="300" height="46" rx="10" fill="url(#pool)"/>
+    <path d="M190 366c10 0 10-4 20-4s10 4 20 4M300 380c10 0 10-4 20-4s10 4 20 4M380 364c10 0 10-4 20-4s10 4 20 4" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".8"/>
+    <!-- loungers -->
+    <g fill="#1d4b3a">
+      <path d="M70 352h56l10-14h8l-12 18H70Z"/>
+      <rect x="74" y="356" width="4" height="10" rx="2"/><rect x="116" y="356" width="4" height="10" rx="2"/>
+    </g>
+    <!-- umbrella -->
+    <path d="M58 316a40 22 0 0 1 80 0Z" fill="#e58b35"/>
+    <path d="M78 316a20 22 0 0 1 40 0" fill="#f6b25e"/>
+    <path d="M98 316v34" stroke="#6b4a2b" stroke-width="3"/>
+  </g>
+
+  <!-- palm trees -->
+  <g>
+    <path d="M478 410c-6-60-4-120 14-176" stroke="#7a5532" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M492 236c-30-24-70-20-92 6 28-10 54-8 76 4Z" fill="#2b8a67"/>
+    <path d="M492 236c10-32 44-48 76-40-26 6-48 22-62 46Z" fill="#1d4b3a"/>
+    <path d="M492 236c-20-34-14-62 8-82-6 26-4 52 4 80Z" fill="#2b8a67"/>
+    <path d="M492 236c34-8 62 8 72 36-22-18-46-26-70-28Z" fill="#3fa27c"/>
+    <path d="M492 236c-34 4-56 26-60 52 14-22 34-38 58-46Z" fill="#1d4b3a"/>
+    <circle cx="490" cy="242" r="6" fill="#7a5532"/><circle cx="500" cy="244" r="5" fill="#6b4a2b"/>
+  </g>
+  <g>
+    <path d="M60 410c4-44 0-84-14-120" stroke="#7a5532" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M46 292c22-20 54-18 72 2-22-8-44-6-62 4Z" fill="#2b8a67"/>
+    <path d="M46 292c-6-26 8-46 30-56-12 20-16 38-12 58Z" fill="#1d4b3a"/>
+    <path d="M46 292c-24-4-42 10-48 30 14-16 30-24 46-24Z" fill="#3fa27c"/>
+  </g>
+</svg>

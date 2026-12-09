@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       BIASHARA — Hotel edition
+       Edit the values below first: title, description, URLs.
+       Full guide: docs/documentation.html
+       ============================================================ -->
+  <title>Tulivu Beach Resort — Beachfront Hotel in Diani, Kenya</title>
+  <meta name="description" content="A relaxed beachfront resort on Diani Beach with ocean-view rooms, an infinity pool, spa, dhow trips and resident rates. Book direct for the best price.">
+  <meta name="theme-color" content="#1d4b3a">
+  <link rel="canonical" href="https://www.example.co.ke/">
+
+  <!-- Social sharing (WhatsApp, Facebook, X, LinkedIn previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tulivu Beach Resort — Slow down in Diani">
+  <meta property="og:description" content="Ocean-view rooms, an infinity pool and sunsets on the dhow. Book direct for the best rate.">
+  <meta property="og:url" content="https://www.example.co.ke/">
+  <meta property="og:image" content="https://www.example.co.ke/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../assets/img/hotel/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (optional — remove these 3 lines to use system fonts only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/theme-hotel.css">
+
+  <!-- Applies the saved light/dark theme before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Structured data: helps Google show your hotel's details -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Hotel",
+    "name": "Tulivu Beach Resort",
+    "description": "Beachfront resort in Diani with ocean-view rooms, pool, spa and restaurant.",
+    "url": "https://www.example.co.ke/",
+    "telephone": "+254700000000",
+    "email": "hello@example.co.ke",
+    "priceRange": "KES 12,500 – 26,000 per night",
+    "checkinTime": "14:00",
+    "checkoutTime": "10:00",
+    "petsAllowed": false,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Example Plot, Diani Beach Road",
+      "addressLocality": "Diani",
+      "addressRegion": "Kwale County",
+      "addressCountry": "KE"
+    },
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Swimming pool", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Spa", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Free parking", "value": true }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Icon sprite (icons adapted from Lucide, ISC licence). Use: <svg class="i"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-x-social" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
+    <symbol id="i-area" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4M21 2l-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-baby" viewBox="0 0 24 24"><path d="M9 12h.01M15 12h.01M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2M14 2v2M6 2v2M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></symbol>
+    <symbol id="i-fish" viewBox="0 0 24 24"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/><path d="M18 12v.5M16 17.93a9.77 9.77 0 0 1 0-11.86M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/></symbol>
+    <symbol id="i-flower" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><path d="M12 9.5A3.5 3.5 0 1 1 15.5 6 3.5 3.5 0 1 1 18 12a3.5 3.5 0 1 1-2.5 6A3.5 3.5 0 1 1 12 14.5 3.5 3.5 0 1 1 8.5 18 3.5 3.5 0 1 1 6 12a3.5 3.5 0 1 1 2.5-6A3.5 3.5 0 1 1 12 9.5Z"/></symbol>
+    <symbol id="i-glass" viewBox="0 0 24 24"><path d="M8 22h8M7 10h10M12 15v7M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.13-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.13a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.13 1.58a.5.5 0 0 1 0 .96L15.5 14.06a2 2 0 0 0-1.44 1.44l-1.58 6.13a.5.5 0 0 1-.96 0z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01M2 8.82a15 15 0 0 1 20 0M5 12.86a10 10 0 0 1 14 0M8.5 16.43a5 5 0 0 1 7 0"/></symbol>
+    <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
+    <symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M22 12a10.06 10.06 0 0 0-20 0Z"/><path d="M12 12v8a2 2 0 0 0 4 0M12 2v1"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+    <symbol id="i-sailboat" viewBox="0 0 24 24"><path d="M22 18H2a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4Z"/><path d="M21 14 10 2 3 14h18ZM10 2v16"/></symbol>
+    <symbol id="i-palm" viewBox="0 0 24 24"><path d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4"/><path d="M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3"/><path d="M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35"/><path d="M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14"/></symbol>
+    <symbol id="i-sunset" viewBox="0 0 24 24"><path d="M12 10V2M4.93 10.93l1.41 1.41M2 18h2M20 18h2M19.07 10.93l-1.41 1.41M22 22H2M16 6l-4 4-4-4M16 18a4 4 0 0 0-8 0"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Offer bar: change or delete this line -->
+<div class="notice-bar" role="note">
+  <svg class="i" aria-hidden="true"><use href="#i-gift"/></svg>
+  Book direct: stay 4 nights, pay for 3. <a href="#offers">See offers</a>
+</div>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Tulivu Beach Resort — home">
+      <img src="../assets/img/hotel/logo.svg" alt="" width="38" height="38">
+      <span>Tulivu <strong>Beach</strong></span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#book">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="i i-sun"><use href="#i-sun"/></svg>
+        <svg class="i i-moon"><use href="#i-moon"/></svg>
+      </button>
+      <a href="#book" class="btn btn-primary btn-sm hide-sm">Book now</a>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-nav-toggle>
+        <svg class="i i-open"><use href="#i-menu"/></svg>
+        <svg class="i i-close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================= HERO + AVAILABILITY ======================= -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> Beachfront on Diani's white sands</p>
+        <h1>Slow mornings, <span class="text-gradient">ocean views, nothing to rush.</span></h1>
+        <p class="lead">A small, friendly resort on Kenya's south coast. Wake up to the sea, swim in the infinity pool and end the day on a sunset dhow.</p>
+
+        <!-- Availability: copies these dates into the booking form below (data-copy-to). -->
+        <form class="search-card" data-copy-to="#book-form" data-stay aria-label="Check availability">
+          <div class="search-fields stay-fields">
+            <div class="field">
+              <label for="q-checkin">Check-in</label>
+              <input id="q-checkin" name="checkin" type="date" data-min-today required>
+            </div>
+            <div class="field">
+              <label for="q-checkout">Check-out</label>
+              <input id="q-checkout" name="checkout" type="date" data-min-today required>
+            </div>
+            <div class="field">
+              <label for="q-adults">Adults</label>
+              <select id="q-adults" name="adults">
+                <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="q-children">Children</label>
+              <select id="q-children" name="children">
+                <option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary"><svg class="i"><use href="#i-calendar"/></svg> Check availability</button>
+          </div>
+        </form>
+
+        <ul class="hero-points">
+          <li><svg class="i"><use href="#i-check"/></svg> Best rate when you book direct</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Free airport pick-up</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Pay by M&#8209;Pesa or card</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <img src="../assets/img/hotel/hero.svg" alt="" width="560" height="460">
+        <div class="float-card fc-1">
+          <span class="fc-icon"><svg class="i"><use href="#i-star"/></svg></span>
+          <div><strong>4.8 / 5</strong><small>from 1,900+ guest reviews</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <span class="fc-icon fc-green"><svg class="i"><use href="#i-umbrella"/></svg></span>
+          <div><strong>50 steps</strong><small>from your room to the beach</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="container">
+      <dl class="stats reveal">
+        <div><dt>Rooms &amp; cottages</dt><dd data-count="42">42</dd></div>
+        <div><dt>Guest rating</dt><dd data-count="4.8" data-decimals="1">4.8</dd></div>
+        <div><dt>Metres of private beach</dt><dd data-count="180">180</dd></div>
+        <div><dt>Years welcoming guests</dt><dd data-count="15">15</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ======================= ROOMS ======================= -->
+  <!-- Each price has data-resident and data-nonresident text; the toggle swaps them.
+       Replace the <svg> inside .dish-media with a photo:
+         <div class="dish-media"><img src="../assets/img/rooms/ocean-view.jpg" alt="…">…</div> -->
+  <section class="section section-alt" id="rooms">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Rooms &amp; suites</p>
+        <h2>Find your room by the sea</h2>
+        <p>Every room has air conditioning, a rain shower, fast Wi-Fi and breakfast for two included.</p>
+      </header>
+
+      <div class="billing-toggle reveal" role="group" aria-label="Show rates for">
+        <button type="button" class="active" data-billing="resident" aria-pressed="true">Kenyan &amp; EAC residents</button>
+        <button type="button" data-billing="nonresident" aria-pressed="false">Non-residents</button>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card dish-card reveal">
+          <div class="dish-media" style="--h:120"><span class="dish-badge">Best value</span><svg class="i"><use href="#i-leaf"/></svg></div>
+          <div class="dish-body">
+            <h3>Garden Room</h3>
+            <p>Ground-floor room among the frangipani, a short stroll from the pool and beach.</p>
+            <div class="specs"><span><svg class="i"><use href="#i-users"/></svg> 2 guests</span><span><svg class="i"><use href="#i-bed"/></svg> Queen bed</span><span><svg class="i"><use href="#i-area"/></svg> 28 m²</span></div>
+            <div class="dish-foot"><span class="dish-price"><span data-resident="KES 12,500" data-nonresident="USD 110">KES 12,500</span> <small>/ night</small></span><a href="#book" class="link-arrow" data-plan="Garden Room" data-plan-word="" data-plan-option="Garden Room">Book <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal">
+          <div class="dish-media" style="--h:170"><span class="dish-badge">Most booked</span><svg class="i"><use href="#i-waves"/></svg></div>
+          <div class="dish-body">
+            <h3>Ocean View Room</h3>
+            <p>Upper-floor room with a private balcony looking straight out over the Indian Ocean.</p>
+            <div class="specs"><span><svg class="i"><use href="#i-users"/></svg> 2 guests</span><span><svg class="i"><use href="#i-bed"/></svg> King bed</span><span><svg class="i"><use href="#i-area"/></svg> 34 m²</span></div>
+            <div class="dish-foot"><span class="dish-price"><span data-resident="KES 18,000" data-nonresident="USD 160">KES 18,000</span> <small>/ night</small></span><a href="#book" class="link-arrow" data-plan="Ocean View Room" data-plan-word="" data-plan-option="Ocean View Room">Book <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal">
+          <div class="dish-media" style="--h:28"><span class="dish-badge">Families</span><svg class="i"><use href="#i-users"/></svg></div>
+          <div class="dish-body">
+            <h3>Family Suite</h3>
+            <p>Two connected rooms with a lounge, sea-facing terrace and space for the kids to spread out.</p>
+            <div class="specs"><span><svg class="i"><use href="#i-users"/></svg> 4 guests</span><span><svg class="i"><use href="#i-bed"/></svg> King + 2 single</span><span><svg class="i"><use href="#i-area"/></svg> 55 m²</span></div>
+            <div class="dish-foot"><span class="dish-price"><span data-resident="KES 26,000" data-nonresident="USD 230">KES 26,000</span> <small>/ night</small></span><a href="#book" class="link-arrow" data-plan="Family Suite" data-plan-word="" data-plan-option="Family Suite">Book <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+      </div>
+      <p class="rate-note">Rates are per room per night for two people, bed &amp; breakfast, including taxes. Residents show a Kenyan or EAC ID or residence permit at check-in.</p>
+    </div>
+  </section>
+
+  <!-- ======================= AMENITIES ======================= -->
+  <section class="section" id="amenities">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">At the resort</p>
+        <h2>Everything for an easy stay</h2>
+        <p>Spend the whole week here, or use us as a base to explore the coast.</p>
+      </header>
+
+      <div class="cards-grid">
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-waves"/></svg></span>
+          <h3>Infinity pool</h3>
+          <p>A 25-metre pool that seems to run into the ocean, with a shallow end for children and loungers in the shade.</p>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-umbrella"/></svg></span>
+          <h3>Private beach</h3>
+          <p>Beach loungers, umbrellas and towels, plus a beach team who keeps an eye on swimmers during the day.</p>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-leaf"/></svg></span>
+          <h3>Spa &amp; massage</h3>
+          <p>Massages, body scrubs and couples' treatments in our open-air spa under the baobab trees.</p>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-utensils"/></svg></span>
+          <h3>Restaurant &amp; beach bar</h3>
+          <p>Fresh seafood, Swahili dishes and wood-fired pizza, with cocktails at the beach bar every evening.</p>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-plane"/></svg></span>
+          <h3>Free airport pick-up</h3>
+          <p>We'll collect you from Ukunda airstrip. Transfers from Mombasa airport and the SGR station are also available.</p>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-baby"/></svg></span>
+          <h3>Kids' club</h3>
+          <p>Supervised games, crafts and sandcastle contests from 9am to 5pm, so the grown-ups can relax too.</p>
+        </article>
+      </div>
+
+      <div class="chips reveal" style="margin-top:2.5rem">
+        <span class="chip"><svg class="i"><use href="#i-wifi"/></svg> Free Wi-Fi</span>
+        <span class="chip"><svg class="i"><use href="#i-car"/></svg> Free parking</span>
+        <span class="chip"><svg class="i"><use href="#i-clock"/></svg> 24-hour reception</span>
+        <span class="chip"><svg class="i"><use href="#i-bolt"/></svg> Backup power</span>
+        <span class="chip"><svg class="i"><use href="#i-coffee"/></svg> Breakfast included</span>
+        <span class="chip"><svg class="i"><use href="#i-shield"/></svg> 24-hour security</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= GALLERY ======================= -->
+  <!-- Replace each tile with a photo:
+       <figure class="gallery-item"><img src="../assets/img/gallery/pool.jpg" alt="The infinity pool"><figcaption>…</figcaption></figure> -->
+  <section class="section section-alt" id="gallery">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2>A look around</h2>
+      </header>
+
+      <div class="gallery reveal">
+        <figure class="gallery-item tall" style="--h:165"><svg class="i"><use href="#i-waves"/></svg><figcaption>The infinity pool<small>Open 7am to 8pm</small></figcaption></figure>
+        <figure class="gallery-item" style="--h:25"><svg class="i"><use href="#i-sunset"/></svg><figcaption>Sundowners<small>At the beach bar</small></figcaption></figure>
+        <figure class="gallery-item" style="--h:135"><svg class="i"><use href="#i-palm"/></svg><figcaption>Tropical gardens<small>Three acres of palms</small></figcaption></figure>
+        <figure class="gallery-item wide" style="--h:190"><svg class="i"><use href="#i-sailboat"/></svg><figcaption>Dhow trips<small>Daily from our beach</small></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= EXPERIENCES ======================= -->
+  <section class="section" id="experiences">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Experiences</p>
+        <h2>Things to do on the coast</h2>
+        <p>Book at reception or add them to your booking request. Prices are per person.</p>
+      </header>
+
+      <div class="tabs reveal" role="tablist" aria-label="Experience categories">
+        <button type="button" role="tab" id="tab-water" aria-controls="panel-water" aria-selected="true">On the water</button>
+        <button type="button" role="tab" id="tab-land" aria-controls="panel-land" aria-selected="false" tabindex="-1">On land</button>
+        <button type="button" role="tab" id="tab-wellness" aria-controls="panel-wellness" aria-selected="false" tabindex="-1">Spa &amp; wellness</button>
+      </div>
+
+      <div class="price-menu reveal">
+        <div role="tabpanel" id="panel-water" aria-labelledby="tab-water">
+          <div class="menu-row"><div class="menu-name"><h3>Marine park snorkelling day</h3><p>Dhow trip to the reef, snorkelling with dolphins nearby, seafood lunch on the island</p></div><span class="menu-price">KES 7,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Sunset dhow cruise</h3><p>Two hours on a traditional sailing dhow with drinks and bitings</p></div><span class="menu-price">KES 4,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Glass-bottom boat</h3><p>One hour over the coral garden, great for children</p></div><span class="menu-price">KES 2,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Kitesurfing lesson</h3><p>Two hours with a certified instructor, all equipment included</p></div><span class="menu-price">KES 9,000</span></div>
+        </div>
+        <div role="tabpanel" id="panel-land" aria-labelledby="tab-land" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Shimba Hills day safari</h3><p>Sable antelope, elephants and a waterfall walk, with lunch</p></div><span class="menu-price">KES 9,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Colobus monkey forest walk</h3><p>A guided walk through the coastal forest with a local conservationist</p></div><span class="menu-price">KES 1,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Swahili cooking class</h3><p>Cook biryani, coconut fish and mandazi with our chef, then eat it</p></div><span class="menu-price">KES 3,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Mombasa Old Town tour</h3><p>Fort Jesus, the spice market and the old harbour, with transport</p></div><span class="menu-price">KES 6,500</span></div>
+        </div>
+        <div role="tabpanel" id="panel-wellness" aria-labelledby="tab-wellness" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Swedish massage (60 min)</h3><p>Full-body massage with coconut oil</p></div><span class="menu-price">KES 5,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Couples' massage (60 min)</h3><p>Side by side in the open-air spa suite</p></div><span class="menu-price">KES 9,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Coconut &amp; sea-salt scrub</h3><p>45 minutes, perfect after a day in the sun</p></div><span class="menu-price">KES 4,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Sunrise beach yoga</h3><p>Daily at 6:30am, all levels welcome</p></div><span class="menu-price">Free for guests</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= OFFERS ======================= -->
+  <section class="section section-alt" id="offers">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Offers &amp; packages</p>
+        <h2>More holiday for your money</h2>
+        <p>Book a package directly with us for extras you won't find on booking sites.</p>
+      </header>
+
+      <div class="billing-toggle reveal" role="group" aria-label="Show prices for">
+        <button type="button" class="active" data-billing="resident" aria-pressed="true">Kenyan &amp; EAC residents</button>
+        <button type="button" data-billing="nonresident" aria-pressed="false">Non-residents</button>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="price-card reveal">
+          <h3>Weekend escape</h3>
+          <p class="price-desc">Two nights to switch off, Friday to Sunday.</p>
+          <p class="price"><span class="cur" data-resident="KES" data-nonresident="USD">KES</span> <span class="amount" data-resident="42,000" data-nonresident="380">42,000</span> <span class="per">/ 2 nights</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Ocean View Room for two</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Breakfast and dinner daily</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Late check-out until 2pm</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Free airport pick-up</li>
+          </ul>
+          <a href="#book" class="btn btn-ghost btn-block" data-plan="Weekend escape" data-plan-word="package" data-plan-option="Package or special offer">Book this offer</a>
+        </article>
+        <article class="price-card featured reveal">
+          <span class="ribbon">Most romantic</span>
+          <h3>Honeymoon</h3>
+          <p class="price-desc">Three nights of barefoot luxury for two.</p>
+          <p class="price"><span class="cur" data-resident="KES" data-nonresident="USD">KES</span> <span class="amount" data-resident="98,000" data-nonresident="880">98,000</span> <span class="per">/ 3 nights</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Ocean View Room, all meals included</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Couples' massage</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Private sunset dhow cruise</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Candlelit dinner on the beach</li>
+          </ul>
+          <a href="#book" class="btn btn-primary btn-block" data-plan="Honeymoon" data-plan-word="package" data-plan-option="Package or special offer">Book this offer</a>
+        </article>
+        <article class="price-card reveal">
+          <h3>Retreats &amp; conferences</h3>
+          <p class="price-desc">Team meetings with a sea breeze.</p>
+          <p class="price"><span class="cur" data-resident="KES" data-nonresident="USD">KES</span> <span class="amount" data-resident="4,500" data-nonresident="40">4,500</span> <span class="per">/ person / day</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Hall for up to 80 people</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Projector, sound and Wi-Fi</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Two teas and a buffet lunch</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Group room rates on request</li>
+          </ul>
+          <a href="#book" class="btn btn-ghost btn-block" data-plan="Retreat &amp; conference" data-plan-word="package" data-plan-option="Event, wedding or conference">Request a quote</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT ======================= -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="../assets/img/hotel/about.svg" alt="" width="520" height="440">
+        <div class="badge-card">
+          <strong>15</strong>
+          <span>years of coastal<br>hospitality</span>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="eyebrow">Our story</p>
+        <h2>"Tulivu" means calm</h2>
+        <p>We started in 2011 with six cottages and a kitchen run by our founder's mother. Today we have 42 rooms, but the idea is the same: warm Swahili hospitality, food made from what the fishermen bring in that morning, and staff who remember your name.</p>
+
+        <ul class="check-list">
+          <li><svg class="i"><use href="#i-users"/></svg> Most of our team come from the villages around Diani</li>
+          <li><svg class="i"><use href="#i-sun"/></svg> Solar hot water and no single-use plastic bottles</li>
+          <li><svg class="i"><use href="#i-heart"/></svg> Turtle-friendly beach lighting in nesting season</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CTA BAND ======================= -->
+  <section class="cta-band" style="padding-top:4rem">
+    <div class="container cta-inner reveal">
+      <div>
+        <h2>Planning a wedding or celebration?</h2>
+        <p>Beach ceremonies for up to 150 guests, with catering, décor and rooms for the whole family.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#book" class="btn btn-light btn-lg" data-plan="wedding and events" data-plan-word="packages" data-plan-option="Event, wedding or conference"><svg class="i"><use href="#i-sparkles"/></svg> Plan your event</a>
+        <a href="https://wa.me/254700000000?text=Hi%20Tulivu%20Beach%2C%20I%27d%20like%20to%20plan%20an%20event" class="btn btn-outline-light btn-lg" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg> WhatsApp us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= REVIEWS ======================= -->
+  <section class="section section-alt" id="reviews">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Guest reviews</p>
+        <h2>Why guests keep coming back</h2>
+      </header>
+
+      <div class="cards-grid cards-3">
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“We've been coming every December for six years. The kids run straight to the kids' club and the staff greet them by name. It feels like a second home.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:150" aria-hidden="true">WM</span><span><strong>Wanjiru M.</strong><small>Family holiday, Nairobi</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“The honeymoon package was perfect. Dinner on the beach under the stars, and that sunset dhow trip is something we'll never forget.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:20" aria-hidden="true">BA</span><span><strong>Brian &amp; Aisha</strong><small>Honeymooners, Mombasa</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“We held our annual team retreat here. Smooth from start to finish, great Wi-Fi, and the team still talks about the seafood buffet.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:205" aria-hidden="true">PK</span><span><strong>Peter K.</strong><small>HR Manager, Nairobi</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FAQ ======================= -->
+  <section class="section" id="faq">
+    <div class="container faq-wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Good to know before you arrive</h2>
+      </header>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>What are the check-in and check-out times?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Check-in is from 2pm and check-out is by 10am. Arriving early? Leave your bags at reception and head to the pool. Late check-out is free when available, so just ask.</p>
+        </details>
+        <details>
+          <summary>How do I get there?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Fly to Ukunda airstrip (10 minutes away, free pick-up) or to Mombasa. From Mombasa airport or the SGR terminus it's about 1.5 hours by road via the Likoni ferry or the Dongo Kundu bypass. We can arrange transfers.</p>
+        </details>
+        <details>
+          <summary>How do I pay, and what is the cancellation policy?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>We confirm your booking with a 30% deposit by M-Pesa, card or bank transfer, and you pay the balance on arrival. Cancel free of charge up to 14 days before arrival. Package and peak-season terms may differ; we'll explain them before you pay.</p>
+        </details>
+        <details>
+          <summary>Who qualifies for resident rates?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Citizens and residents of Kenya and the East African Community. Please bring your ID, passport or residence permit to check-in.</p>
+        </details>
+        <details>
+          <summary>Are children welcome?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Very! Children under 4 stay free and children aged 4 to 11 sharing with parents pay 50% of the adult meal rate. Cots and high chairs are free.</p>
+        </details>
+        <details>
+          <summary>Can I visit for the day without staying?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Yes. Our day pass includes pool and beach access, a lunch voucher and towels. Call ahead on weekends and public holidays.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= BOOKING ======================= -->
+  <section class="section section-alt" id="book">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Book direct</p>
+        <h2>Request your stay</h2>
+        <p>Send us your dates and we'll confirm availability and your best rate, usually within two hours.</p>
+
+        <ul class="info-list">
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-pin"/></svg></span><div><strong>Find us</strong><span>Diani Beach Road, Diani, Kwale County</span></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-phone"/></svg></span><div><strong>Reservations (call or WhatsApp)</strong><a href="tel:+254700000000">+254 700 000 000</a></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-mail"/></svg></span><div><strong>Email</strong><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></div></li>
+        </ul>
+
+        <dl class="hours">
+          <div><dt>Check-in</dt><dd>From 14:00</dd></div>
+          <div><dt>Check-out</dt><dd>By 10:00</dd></div>
+          <div><dt>Reception</dt><dd>24 hours</dd></div>
+          <div><dt>Restaurant</dt><dd>07:00 – 22:30</dd></div>
+        </dl>
+      </div>
+
+      <!--
+        BOOKING FORM
+        Option A: create a free form at https://formspree.io and replace
+        YOUR_FORM_ID below. Booking requests arrive in your email.
+        Option B: leave it as is — the form opens WhatsApp with the request
+        pre-filled, sent to the number in data-whatsapp.
+        data-stay works out the nights and an estimated total from the room's
+        data-rate-resident / data-rate-nonresident (per night).
+      -->
+      <form class="contact-form card reveal" id="book-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-contact-form data-whatsapp="254700000000" data-stay data-currency-resident="KES" data-currency-nonresident="USD" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="07XX XXX XXX" pattern="[0-9+\s]{9,15}">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="optional">(optional)</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="checkin">Check-in</label>
+            <input id="checkin" name="checkin" type="date" data-min-today required>
+          </div>
+          <div class="field">
+            <label for="checkout">Check-out</label>
+            <input id="checkout" name="checkout" type="date" data-min-today required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="adults">Adults</label>
+            <select id="adults" name="adults">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="children">Children</label>
+            <select id="children" name="children">
+              <option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="service">Room</label>
+          <select id="service" name="room">
+            <option data-rate-resident="12500" data-rate-nonresident="110">Garden Room</option>
+            <option data-rate-resident="18000" data-rate-nonresident="160" selected>Ocean View Room</option>
+            <option data-rate-resident="26000" data-rate-nonresident="230">Family Suite</option>
+            <option>Package or special offer</option>
+            <option>Event, wedding or conference</option>
+            <option>Not sure, please advise</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Special requests <span class="optional">(optional)</span></label>
+          <textarea id="message" name="message" rows="3" placeholder="Arrival time, airport pick-up, dietary needs, a birthday surprise…"></textarea>
+        </div>
+
+        <div class="stay-summary" data-stay-summary hidden aria-live="polite">
+          <svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>
+          <div><strong data-stay-text></strong><small>Estimated total, bed &amp; breakfast. We'll confirm availability and the final price.</small></div>
+        </div>
+        <input type="hidden" name="estimate" data-stay-field data-label="Estimated total">
+
+        <!-- Spam honeypot: keep hidden -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Request booking <svg class="i"><use href="#i-arrow"/></svg></button>
+        <p class="form-note" style="margin:.9rem 0 0;text-align:center">No payment is taken here. We'll reply with availability and payment options.</p>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand">
+        <img src="../assets/img/hotel/logo.svg" alt="" width="38" height="38">
+        <span>Tulivu <strong>Beach</strong></span>
+      </a>
+      <p>A relaxed beachfront resort on Diani Beach, Kenya's south coast.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+        <a href="#" aria-label="X"><svg class="i"><use href="#i-x-social"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Stay</h4>
+      <ul>
+        <li><a href="#rooms">Rooms &amp; suites</a></li>
+        <li><a href="#offers">Offers &amp; packages</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#book">Book direct</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Resort</h4>
+      <ul>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">Our story</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+        <li><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></li>
+        <li>Diani, Kwale County</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year>2026</span> Tulivu Beach Resort. All rights reserved.</p>
+    <p>Template by <a href="https://paulchai.co.ke" target="_blank" rel="noopener">Paul Chai</a></p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button — change the number (country code, no +) -->
+<a class="whatsapp-fab" href="https://wa.me/254700000000?text=Hi%20Tulivu%20Beach%2C%20I%27d%20like%20to%20book%20a%20stay" target="_blank" rel="noopener" aria-label="WhatsApp reservations">
+  <svg class="i"><use href="#i-chat"/></svg>
+</a>
+
+<button class="to-top" type="button" aria-label="Back to top" data-to-top>
+  <svg class="i"><use href="#i-up"/></svg>
+</button>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -28,8 +28,9 @@ By purchasing, downloading or using this template you agree to these terms.
 
 5. THIRD-PARTY ASSETS
    - Icons are adapted from Lucide (https://lucide.dev), ISC Licence.
-   - The Plus Jakarta Sans, Playfair Display, DM Serif Display, Lexend and
-     Outfit fonts are served by Google Fonts under the SIL Open Font Licence.
+   - The Plus Jakarta Sans, Playfair Display, DM Serif Display, Lexend,
+     Outfit and Fraunces fonts are served by Google Fonts under the SIL Open
+     Font Licence.
    - All illustrations, the demo logo and all demo text are original to
      this template. Demo names, reviews, numbers and contact details are
      fictional placeholders and must be replaced with your own before

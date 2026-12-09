@@ -114,19 +114,23 @@
     revealEls.forEach(function (el) { el.classList.add('in'); });
   }
 
-  /* ---------- Pricing: monthly / yearly toggle ---------- */
+  /* ---------- Price toggle (monthly / yearly, resident / non-resident…) ----------
+     Each button's data-billing="x" swaps in the data-x text of every price. */
   var billingBtns = document.querySelectorAll('[data-billing]');
+  var periods = Array.prototype.map.call(billingBtns, function (b) { return b.getAttribute('data-billing'); });
   billingBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
       var period = btn.getAttribute('data-billing');
       billingBtns.forEach(function (b) {
-        var on = b === btn;
+        var on = b.getAttribute('data-billing') === period; // keeps several toggles in sync
         b.classList.toggle('active', on);
         b.setAttribute('aria-pressed', String(on));
       });
-      document.querySelectorAll('[data-monthly]').forEach(function (el) {
-        el.textContent = el.getAttribute('data-' + period);
+      document.querySelectorAll(periods.map(function (p) { return '[data-' + p + ']'; }).join(',')).forEach(function (el) {
+        var t = el.getAttribute('data-' + period);
+        if (t !== null) el.textContent = t;
       });
+      document.dispatchEvent(new CustomEvent('billingchange', { detail: period }));
     });
   });
 
@@ -146,6 +150,7 @@
           if (hit) select.value = o.value;
           return hit;
         });
+        select.dispatchEvent(new Event('change', { bubbles: true }));
       }
       // Fill the message if it's empty or still holds an earlier pre-filled text
       if (msg && (!msg.value || msg.value === msg.getAttribute('data-prefilled'))) {
@@ -202,7 +207,7 @@
         form.querySelectorAll('input[name], select[name], textarea[name]').forEach(function (f) {
           if (['name', 'phone', 'message', '_gotcha'].indexOf(f.name) !== -1 || !f.value || f.type === 'checkbox') return;
           var label = form.querySelector('label[for="' + f.id + '"]');
-          var key = label ? label.childNodes[0].textContent.trim() : f.name;
+          var key = f.getAttribute('data-label') || (label ? label.childNodes[0].textContent.trim() : f.name);
           lines.push(key + ': ' + f.value);
         });
         if (data.get('message')) lines.push('', data.get('message'));
@@ -355,6 +360,70 @@
       set('years-n', years + ' years');
     }
     calc.addEventListener('input', update);
+    update();
+  });
+
+  /* ---------- Quick search → booking form (e.g. hotel availability) ----------
+     <form data-copy-to="#book-form"> copies each named field into the
+     field of the same name in the target form, then scrolls there. */
+  document.querySelectorAll('[data-copy-to]').forEach(function (src) {
+    src.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var target = document.querySelector(src.getAttribute('data-copy-to'));
+      if (!target) return;
+      Array.prototype.forEach.call(src.elements, function (el) {
+        var dest = el.name && target.elements[el.name];
+        if (!dest || !el.value) return;
+        dest.value = el.value;
+        dest.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+      var section = target.closest('section') || target;
+      section.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+      var first = target.querySelector('input:not([type=hidden]):not(.hp)');
+      if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, reduceMotion ? 0 : 600);
+    });
+  });
+
+  /* ---------- Stay calculator (hotel booking) ----------
+     Inside [data-stay]: inputs named checkin / checkout, a select named room
+     whose options carry data-rate (per night) or data-rate-<toggle>, e.g.
+     data-rate-resident="12500" data-rate-nonresident="150". The container's
+     data-currency-<toggle> sets the currency (default KES). Writes the
+     summary to [data-stay-summary] and to an input with data-stay-field. */
+  document.querySelectorAll('[data-stay]').forEach(function (box) {
+    var period = (document.querySelector('[data-billing].active') || { getAttribute: function () { return ''; } }).getAttribute('data-billing');
+    var q = function (n) { return box.querySelector('[name="' + n + '"]'); };
+    var cin = q('checkin'), cout = q('checkout'), room = q('room');
+    var out = box.querySelector('[data-stay-summary]');
+    var field = box.querySelector('[data-stay-field]');
+    function iso(d) { return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
+    function update() {
+      if (cin && cout && cin.value) {
+        var next = new Date(cin.value + 'T00:00'); next.setDate(next.getDate() + 1);
+        cout.min = iso(next);
+        if (!cout.value || cout.value <= cin.value) cout.value = iso(next);
+      }
+      var nights = cin && cout && cin.value && cout.value
+        ? Math.round((new Date(cout.value + 'T00:00') - new Date(cin.value + 'T00:00')) / 864e5) : 0;
+      var opt = room && room.options[room.selectedIndex];
+      var rate = opt ? parseFloat(opt.getAttribute('data-rate-' + period) || opt.getAttribute('data-rate')) : NaN;
+      var cur = box.getAttribute('data-currency-' + period) || box.getAttribute('data-currency') || 'KES';
+      var text = '';
+      if (nights > 0 && rate) {
+        text = nights + (nights === 1 ? ' night' : ' nights') + ' × ' + cur + ' ' + rate.toLocaleString('en-US') +
+          ' = ' + cur + ' ' + (nights * rate).toLocaleString('en-US');
+      }
+      if (out) {
+        out.hidden = !text;
+        var t = out.querySelector('[data-stay-text]') || out;
+        t.textContent = text;
+      }
+      if (field) field.value = text;
+    }
+    box.addEventListener('change', update);
+    box.addEventListener('input', update);
+    document.addEventListener('billingchange', function (e) { period = e.detail; update(); });
+    box.addEventListener('reset', function () { setTimeout(update, 0); });
     update();
   });
 
