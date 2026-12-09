@@ -255,6 +255,12 @@
     el.min = d.toISOString().slice(0, 10);
   });
 
+  /* ---------- Opening hours: highlight today ---------- */
+  document.querySelectorAll('[data-hours] [data-day]').forEach(function (row) {
+    var days = row.getAttribute('data-day').split(',').map(Number); // 0 = Sunday
+    if (days.indexOf(new Date().getDay()) !== -1) row.classList.add('today');
+  });
+
   /* ---------- Footer year ---------- */
   document.querySelectorAll('[data-year]').forEach(function (el) {
     el.textContent = new Date().getFullYear();

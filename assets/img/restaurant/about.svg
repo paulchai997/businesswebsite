@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e3cc"/>
+      <stop offset="1" stop-color="#eccfae"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd39a"/>
+      <stop offset=".55" stop-color="#f6a35e"/>
+      <stop offset=".56" stop-color="#2f8f9d"/>
+      <stop offset="1" stop-color="#1f6f7c"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9a5a2e"/>
+      <stop offset="1" stop-color="#6f3c1b"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="440" rx="24" fill="url(#wall)"/>
+  <rect y="360" width="520" height="80" fill="#c98b56"/>
+  <path d="M0 360h520" stroke="#a8703f" stroke-width="3"/>
+
+  <!-- arched window with ocean sunset -->
+  <path d="M150 300V150a110 110 0 0 1 220 0v150Z" fill="#fff"/>
+  <path d="M162 292V152a98 98 0 0 1 196 0v140Z" fill="url(#sky)"/>
+  <circle cx="260" cy="200" r="30" fill="#fff1c9" opacity=".9"/>
+  <path d="M162 222h196" stroke="#fff" stroke-width="2" opacity=".5"/>
+  <path d="M190 246c20 4 40-4 60 0M262 262c24 4 48-4 72 0" stroke="#bfe6ea" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+  <path d="M260 54v238M162 190h196" stroke="#fff" stroke-width="6"/>
+  <!-- dhow sail -->
+  <path d="M320 238l-30 0 30-44Z" fill="#fff8ec"/><path d="M286 240h40l-6 8h-28Z" fill="#5b3a22"/>
+
+  <!-- pendant lamps -->
+  <g fill="#2b1f18">
+    <path d="M110 0v60" stroke="#2b1f18" stroke-width="2"/><path d="M88 84a22 22 0 0 1 44 0Z"/>
+    <path d="M410 0v60" stroke="#2b1f18" stroke-width="2"/><path d="M388 84a22 22 0 0 1 44 0Z"/>
+  </g>
+  <ellipse cx="110" cy="86" rx="24" ry="5" fill="#ffd27a" opacity=".9"/>
+  <ellipse cx="410" cy="86" rx="24" ry="5" fill="#ffd27a" opacity=".9"/>
+
+  <!-- table -->
+  <rect x="140" y="300" width="240" height="14" rx="5" fill="url(#wood)"/>
+  <rect x="170" y="314" width="10" height="70" fill="#6f3c1b"/>
+  <rect x="340" y="314" width="10" height="70" fill="#6f3c1b"/>
+  <!-- tablecloth runner + plates + glasses -->
+  <rect x="235" y="296" width="50" height="6" rx="2" fill="#b23c17"/>
+  <ellipse cx="200" cy="296" rx="28" ry="6" fill="#fff"/>
+  <ellipse cx="320" cy="296" rx="28" ry="6" fill="#fff"/>
+  <path d="M250 270h10l-2 26h-6Z" fill="#fff" opacity=".85"/>
+  <path d="M262 274h8l-1 22h-6Z" fill="#e8892c" opacity=".85"/>
+  <circle cx="260" cy="282" r="0"/>
+  <path d="M255 286c-6-14 2-22 8-26" stroke="#3f7a4a" stroke-width="2" fill="none"/>
+
+  <!-- chairs -->
+  <g fill="#3a2a20">
+    <rect x="96" y="250" width="12" height="134" rx="4"/>
+    <rect x="96" y="320" width="60" height="10" rx="4"/>
+    <rect x="146" y="330" width="8" height="54" rx="3"/>
+    <rect x="412" y="250" width="12" height="134" rx="4"/>
+    <rect x="364" y="320" width="60" height="10" rx="4"/>
+    <rect x="366" y="330" width="8" height="54" rx="3"/>
+  </g>
+
+  <!-- palm plant -->
+  <g transform="translate(470 300)">
+    <path d="M-16 60h32l-5 40h-22Z" fill="#b23c17"/>
+    <g fill="#3f7a4a">
+      <path d="M0 60C-4 20-30-10-56-14 -34 4-16 30 0 60Z"/>
+      <path d="M0 60C4 16 24-16 44-26 32 0 18 30 0 60Z"/>
+      <path d="M0 60C-2 26 2-6 10-40 16-8 10 30 0 60Z" fill="#5c9a60"/>
+    </g>
+  </g>
+  <!-- framed menu board -->
+  <rect x="34" y="130" width="70" height="96" rx="6" fill="#2b1f18"/>
+  <g fill="#f6e3cc" opacity=".85">
+    <rect x="46" y="146" width="46" height="5" rx="2.5"/>
+    <rect x="46" y="162" width="34" height="4" rx="2"/><rect x="46" y="174" width="40" height="4" rx="2"/>
+    <rect x="46" y="186" width="30" height="4" rx="2"/><rect x="46" y="198" width="38" height="4" rx="2"/>
+  </g>
+</svg>

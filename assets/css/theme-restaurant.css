@@ -1,0 +1,51 @@
+/* ==========================================================================
+   BIASHARA — Restaurant edition theme
+   Loaded after style.css. It only changes colours and fonts. Tweak these
+   values to restyle the restaurant site; everything else comes from style.css.
+   ========================================================================== */
+:root {
+  --brand: #b23c17;          /* terracotta / chilli */
+  --brand-2: #e8892c;        /* saffron */
+  --accent: #e2a72e;         /* turmeric gold */
+  --brand-light: #f59a6b;    /* brand shades used in dark mode */
+  --brand-2-light: #f7c66b;
+
+  --bg-alt: #fbf6ef;         /* warm cream */
+  --border: #eee3d4;
+  --muted: #6b5d50;
+  --text: #221a14;
+
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --head-weight: 400;
+  --head-spacing: 0;
+  --radius: 14px;
+}
+
+[data-theme="dark"] {
+  --bg: #13100d;
+  --bg-alt: #1b1612;
+  --surface: #231c17;
+  --text: #f6ede4;
+  --muted: #bcab9a;
+  --border: #3a2e25;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #13100d;
+    --bg-alt: #1b1612;
+    --surface: #231c17;
+    --text: #f6ede4;
+    --muted: #bcab9a;
+    --border: #3a2e25;
+  }
+}
+
+h1 em, h2 em { font-style: italic; }
+.brand { font-family: var(--font-head); font-size: 1.45rem; font-weight: 400; }
+.brand strong { font-weight: 400; }
+.stats dd, .price .amount, .badge-card strong { font-family: var(--font-head); font-weight: 400; }
+.menu-row h3, .dish-body h3 { font-family: var(--font-head); font-weight: 400; font-size: 1.2rem; letter-spacing: 0; }
+.site-footer { background: #17110d; }
+.footer-bottom { border-top-color: #2e241c; }
+.site-footer .socials a { border-color: #3a2e25; }

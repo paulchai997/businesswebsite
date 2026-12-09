@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b23c17"/>
+      <stop offset="1" stop-color="#e8892c"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="14" fill="url(#g)"/>
+  <!-- chilli pepper -->
+  <path d="M30.5 13.5c-1-2.2-.4-4 1.5-5" stroke="#3f7a4a" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M27 15c4-2 8 0 8 4 0 9-9 16-20 18-2 .3-2.4-1.6-.8-2.4C21 31 24 26 24 20c0-2.2 1-4 3-5Z" fill="#fff"/>
+  <path d="M27.5 17.5c2-1 4 0 4.5 1.5" stroke="#f9d3be" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.0 — 2026-12
+- New **Restaurant & Café edition**: signature dish cards, tabbed menu with
+  dietary tags, events & catering packages, opening hours with today
+  highlighted, table reservation form, restaurant theme and illustrations
+- New reusable components: dish cards, tags, opening-hours list
+- Packaging script builds Business, Salon, Restaurant and Bundle ZIPs
+
 ## 2.1.0 — 2026-12
 - New **Salon & Beauty edition**: gallery, tabbed price list, bridal packages,
   appointment booking form (date, time, stylist), salon theme and illustrations

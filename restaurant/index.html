@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       BIASHARA — Restaurant edition
+       Edit the values below first: title, description, URLs.
+       Full guide: docs/documentation.html
+       ============================================================ -->
+  <title>Pilipili Kitchen — Swahili Food &amp; Grill in Nyali, Mombasa</title>
+  <meta name="description" content="Coastal Swahili dishes, fresh seafood and charcoal grills in Nyali, Mombasa. Reserve a table, order takeaway on WhatsApp or book us for your event.">
+  <meta name="theme-color" content="#b23c17">
+  <link rel="canonical" href="https://www.example.co.ke/">
+
+  <!-- Social sharing (WhatsApp, Facebook, Instagram, X previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pilipili Kitchen — Swahili Food &amp; Grill">
+  <meta property="og:description" content="Coastal flavours, fresh seafood and charcoal grills in Nyali. Reserve your table today.">
+  <meta property="og:url" content="https://www.example.co.ke/">
+  <meta property="og:image" content="https://www.example.co.ke/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../assets/img/restaurant/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (optional — remove these 3 lines to use system fonts only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/theme-restaurant.css">
+
+  <!-- Applies the saved light/dark theme before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Structured data: helps Google show your restaurant's details -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Pilipili Kitchen",
+    "description": "Coastal Swahili food, seafood and charcoal grill.",
+    "servesCuisine": ["Swahili", "Seafood", "Grill"],
+    "acceptsReservations": "True",
+    "url": "https://www.example.co.ke/",
+    "menu": "https://www.example.co.ke/#menu",
+    "telephone": "+254700000000",
+    "email": "hello@example.co.ke",
+    "priceRange": "KES 600 – 3,500",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Links Road",
+      "addressLocality": "Nyali, Mombasa",
+      "addressCountry": "KE"
+    },
+    "openingHours": ["Mo-Th 11:00-22:00", "Fr-Sa 11:00-23:30", "Su 10:00-22:00"]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Icon sprite (icons adapted from Lucide, ISC licence). Use: <svg class="i"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="i-fish" viewBox="0 0 24 24"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/><path d="M18 12v.5M16 17.93a9.77 9.77 0 0 1 0-11.86M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/></symbol>
+    <symbol id="i-soup" viewBox="0 0 24 24"><path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z"/><path d="M7 21h10M19.5 12 22 6M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2M14 2v2M6 2v2M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <symbol id="i-cake" viewBox="0 0 24 24"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1M2 21h20M7 8v3M12 8v3M17 8v3M7 4h.01M12 4h.01M17 4h.01"/></symbol>
+    <symbol id="i-glass" viewBox="0 0 24 24"><path d="M8 22h8M7 10h10M12 15v7M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M16 3c.4 2.6 2 4.3 5 4.5v3.2c-1.9 0-3.6-.6-5-1.6V15a6 6 0 1 1-6-6v3.3a2.8 2.8 0 1 0 2.8 2.7V3Z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Pilipili Kitchen — home">
+      <img src="../assets/img/restaurant/logo.svg" alt="" width="38" height="38">
+      <span>Pilipili <strong>Kitchen</strong></span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#specials">Specials</a></li>
+        <li><a href="#about">Our story</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#reserve">Visit</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="i i-sun"><use href="#i-sun"/></svg>
+        <svg class="i i-moon"><use href="#i-moon"/></svg>
+      </button>
+      <a href="#reserve" class="btn btn-primary btn-sm hide-sm">Reserve a table</a>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-nav-toggle>
+        <svg class="i i-open"><use href="#i-menu"/></svg>
+        <svg class="i i-close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> Open today until 22:00 · Nyali</p>
+        <h1>Coastal flavours, <em class="text-gradient">cooked with love.</em></h1>
+        <p class="lead">Swahili classics, fresh-from-the-ocean seafood and charcoal grills, served on a breezy terrace. Bring the family, bring your appetite.</p>
+        <div class="hero-cta">
+          <a href="#reserve" class="btn btn-primary btn-lg">Reserve a table <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a href="#menu" class="btn btn-ghost btn-lg">View the menu</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg class="i"><use href="#i-check"/></svg> Dine-in &amp; terrace</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Takeaway &amp; delivery</li>
+          <li><svg class="i"><use href="#i-check"/></svg> M&#8209;Pesa accepted</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <img src="../assets/img/restaurant/hero.svg" alt="" width="560" height="460">
+        <div class="float-card fc-1">
+          <span class="fc-icon"><svg class="i"><use href="#i-star"/></svg></span>
+          <div><strong>4.8 / 5</strong><small>from 2,000+ diners</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <span class="fc-icon fc-green"><svg class="i"><use href="#i-check"/></svg></span>
+          <div><strong>Table for 4 confirmed</strong><small>Friday · 19:30 · Terrace</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="container">
+      <dl class="stats reveal">
+        <div><dt>Plates served</dt><dd data-count="150000" data-suffix="+">150,000+</dd></div>
+        <div><dt>Years cooking</dt><dd data-count="10">10</dd></div>
+        <div><dt>Dishes on the menu</dt><dd data-count="45">45</dd></div>
+        <div><dt>Guest rating</dt><dd data-count="4.8" data-decimals="1" data-suffix="★">4.8★</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ======================= SIGNATURE DISHES ======================= -->
+  <!-- Replace each <svg> inside .dish-media with a photo:
+       <div class="dish-media"><img src="../assets/img/dishes/fish.jpg" alt="Grilled red snapper"></div> -->
+  <section class="section" id="specials">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Chef's favourites</p>
+        <h2>Signature <em>dishes</em></h2>
+        <p>The plates our regulars come back for, made fresh every day from local ingredients.</p>
+      </header>
+
+      <div class="cards-grid">
+        <article class="card dish-card reveal">
+          <div class="dish-media" style="--h:18"><span class="dish-badge">Best seller</span><svg class="i"><use href="#i-fish"/></svg></div>
+          <div class="dish-body">
+            <h3>Samaki wa kupaka <span class="tags"><span class="tag tag-hot">Spicy</span><span class="tag">GF</span></span></h3>
+            <p>Whole charcoal-grilled red snapper in a rich tamarind and coconut sauce, with coconut rice.</p>
+            <div class="dish-foot"><span class="dish-price">KES 1,850</span><a href="#reserve" class="link-arrow">Reserve <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal">
+          <div class="dish-media" style="--h:28"><span class="dish-badge">Chef's pick</span><svg class="i"><use href="#i-soup"/></svg></div>
+          <div class="dish-body">
+            <h3>Prawn biryani <span class="tags"><span class="tag">GF</span></span></h3>
+            <p>Fragrant spiced rice layered with tiger prawns, fried onions and kachumbari on the side.</p>
+            <div class="dish-foot"><span class="dish-price">KES 1,600</span><a href="#reserve" class="link-arrow">Reserve <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal">
+          <div class="dish-media" style="--h:135"><span class="dish-badge">Vegetarian</span><svg class="i"><use href="#i-leaf"/></svg></div>
+          <div class="dish-body">
+            <h3>Mbaazi &amp; mahamri <span class="tags"><span class="tag tag-veg">V</span></span></h3>
+            <p>Pigeon peas slow-cooked in coconut milk with warm, cardamom-scented mahamri. A coastal classic.</p>
+            <div class="dish-foot"><span class="dish-price">KES 650</span><a href="#reserve" class="link-arrow">Reserve <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT ======================= -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="../assets/img/restaurant/about.svg" alt="" width="520" height="440">
+        <div class="badge-card">
+          <strong>10</strong>
+          <span>years of family<br>recipes</span>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="eyebrow">Our story</p>
+        <h2>Grandma's recipes, <em>by the ocean</em></h2>
+        <p>Pilipili Kitchen began as a small food stall serving our grandmother's pilau to fishermen on the beach. Ten years later we cook the same recipes in a bigger kitchen, with fish bought each morning from the local landing site and spices ground in-house.</p>
+
+        <ul class="check-list">
+          <li><svg class="i"><use href="#i-fish"/></svg> Fresh catch from local fishermen, every morning</li>
+          <li><svg class="i"><use href="#i-flame"/></svg> Real charcoal grill, no shortcuts</li>
+          <li><svg class="i"><use href="#i-users"/></svg> Family-friendly, with a kids' menu and play corner</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= MENU ======================= -->
+  <section class="section" id="menu">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Our menu</p>
+        <h2>Something for <em>every craving</em></h2>
+        <p><span class="tag tag-veg">V</span> vegetarian &nbsp; <span class="tag tag-hot">Spicy</span> has a kick &nbsp; <span class="tag">GF</span> gluten-free</p>
+      </header>
+
+      <div class="tabs reveal" role="tablist" aria-label="Menu categories">
+        <button type="button" role="tab" id="tab-starters" aria-controls="panel-starters" aria-selected="true">Starters</button>
+        <button type="button" role="tab" id="tab-mains" aria-controls="panel-mains" aria-selected="false" tabindex="-1">Mains</button>
+        <button type="button" role="tab" id="tab-grill" aria-controls="panel-grill" aria-selected="false" tabindex="-1">From the grill</button>
+        <button type="button" role="tab" id="tab-drinks" aria-controls="panel-drinks" aria-selected="false" tabindex="-1">Drinks</button>
+        <button type="button" role="tab" id="tab-desserts" aria-controls="panel-desserts" aria-selected="false" tabindex="-1">Desserts</button>
+      </div>
+
+      <div class="price-menu reveal">
+        <div role="tabpanel" id="panel-starters" aria-labelledby="tab-starters">
+          <div class="menu-row"><div class="menu-name"><h3>Beef samosas (3 pcs) <span class="tags"><span class="tag tag-hot">Spicy</span></span></h3><p>Crispy pastry, spiced minced beef, tamarind dip</p></div><span class="menu-price">KES 450</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Viazi karai <span class="tags"><span class="tag tag-veg">V</span><span class="tag">GF</span></span></h3><p>Potatoes in turmeric-chickpea batter with coconut chutney</p></div><span class="menu-price">KES 400</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Calamari rings</h3><p>Lightly fried, lemon-garlic mayo</p></div><span class="menu-price">KES 850</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Mishkaki skewers <span class="tags"><span class="tag">GF</span></span></h3><p>Marinated beef skewers off the charcoal grill</p></div><span class="menu-price">KES 600</span></div>
+        </div>
+        <div role="tabpanel" id="panel-mains" aria-labelledby="tab-mains" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Chicken pilau <span class="tags"><span class="tag">GF</span></span></h3><p>Spiced rice with tender chicken, served with kachumbari</p></div><span class="menu-price">KES 950</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Coconut fish curry <span class="tags"><span class="tag">GF</span></span></h3><p>Kingfish in coconut and tomato curry, rice or chapati</p></div><span class="menu-price">KES 1,350</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Prawn biryani <span class="tags"><span class="tag">GF</span></span></h3><p>Tiger prawns layered in fragrant basmati</p></div><span class="menu-price">KES 1,600</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Vegetable coconut curry <span class="tags"><span class="tag tag-veg">V</span><span class="tag">GF</span></span></h3><p>Seasonal vegetables, coconut rice</p></div><span class="menu-price">KES 750</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Kids' chicken &amp; chips</h3><p>Smaller portion, juice included</p></div><span class="menu-price">KES 550</span></div>
+        </div>
+        <div role="tabpanel" id="panel-grill" aria-labelledby="tab-grill" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Whole grilled snapper <span class="tags"><span class="tag tag-hot">Spicy</span><span class="tag">GF</span></span></h3><p>Samaki wa kupaka style, with coconut rice</p></div><span class="menu-price">KES 1,850</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Half chicken, peri-peri <span class="tags"><span class="tag tag-hot">Spicy</span></span></h3><p>Charcoal-grilled, with chips or ugali</p></div><span class="menu-price">KES 1,200</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Nyama choma platter (1 kg) <span class="tags"><span class="tag">GF</span></span></h3><p>Goat or beef, kachumbari, ugali, serves 2–3</p></div><span class="menu-price">KES 2,400</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Seafood platter for two</h3><p>Lobster tail, prawns, calamari, fish and two sides</p></div><span class="menu-price">KES 4,800</span></div>
+        </div>
+        <div role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Fresh passion or mango juice</h3><p>Pressed to order</p></div><span class="menu-price">KES 300</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Dawa mocktail</h3><p>Lime, honey, ginger and crushed ice</p></div><span class="menu-price">KES 400</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Spiced chai</h3><p>Ginger, cardamom and cinnamon</p></div><span class="menu-price">KES 200</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Madafu</h3><p>Fresh coconut water, straight from the nut</p></div><span class="menu-price">KES 250</span></div>
+        </div>
+        <div role="tabpanel" id="panel-desserts" aria-labelledby="tab-desserts" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Kaimati with honey <span class="tags"><span class="tag tag-veg">V</span></span></h3><p>Sweet Swahili dumplings, warm and crispy</p></div><span class="menu-price">KES 350</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Coconut ice cream <span class="tags"><span class="tag tag-veg">V</span><span class="tag">GF</span></span></h3><p>Two scoops, toasted coconut</p></div><span class="menu-price">KES 400</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Mango &amp; passion cheesecake <span class="tags"><span class="tag tag-veg">V</span></span></h3><p>Baked in-house daily</p></div><span class="menu-price">KES 550</span></div>
+        </div>
+        <p class="menu-note">Prices include VAT. Please tell your server about any allergies before ordering.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CTA BAND: TAKEAWAY ======================= -->
+  <section class="cta-band">
+    <div class="container cta-inner reveal">
+      <div>
+        <h2>Hungry at home?</h2>
+        <p>Order takeaway or delivery on WhatsApp. Ready in about 30 minutes.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="https://wa.me/254700000000?text=Hi%20Pilipili%2C%20I%27d%20like%20to%20order%3A%20" class="btn btn-light btn-lg" target="_blank" rel="noopener"><svg class="i"><use href="#i-bag"/></svg> Order on WhatsApp</a>
+        <a href="tel:+254700000000" class="btn btn-outline-light btn-lg"><svg class="i"><use href="#i-phone"/></svg> Call to order</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= GALLERY ======================= -->
+  <!-- Replace each tile's <svg> with a photo:
+       <figure class="gallery-item"><img src="../assets/img/gallery/terrace.jpg" alt="Our terrace at sunset"><figcaption>…</figcaption></figure>
+       Add class "tall" or "wide" to make a tile bigger. -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Gallery</p>
+        <h2>A taste of <em>Pilipili</em></h2>
+        <p>Follow us on Instagram for daily specials and sunset views.</p>
+      </header>
+
+      <div class="gallery reveal">
+        <figure class="gallery-item wide" style="--h:20"><svg class="i"><use href="#i-utensils"/></svg><figcaption>Terrace at sunset<small>Seats 60 guests</small></figcaption></figure>
+        <figure class="gallery-item tall" style="--h:5"><svg class="i"><use href="#i-flame"/></svg><figcaption>The charcoal grill<small>Lit from 11:00 daily</small></figcaption></figure>
+        <figure class="gallery-item" style="--h:190"><svg class="i"><use href="#i-fish"/></svg><figcaption>Today's catch<small>Fresh every morning</small></figcaption></figure>
+        <figure class="gallery-item" style="--h:330"><svg class="i"><use href="#i-glass"/></svg><figcaption>Fresh juices &amp; mocktails</figcaption></figure>
+        <figure class="gallery-item wide" style="--h:350"><svg class="i"><use href="#i-cake"/></svg><figcaption>Birthday celebrations<small>We'll bring the cake</small></figcaption></figure>
+        <figure class="gallery-item" style="--h:22"><svg class="i"><use href="#i-coffee"/></svg><figcaption>Sunday breakfast<small>From 10:00</small></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= EVENTS & CATERING ======================= -->
+  <section class="section section-alt" id="events">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Events &amp; catering</p>
+        <h2>Celebrate <em>with us</em></h2>
+        <p>Birthdays, office parties, weddings and harusi. We'll host you here or bring the feast to you.</p>
+      </header>
+
+      <div class="pricing-grid">
+        <article class="price-card reveal">
+          <h3>Celebration table</h3>
+          <p class="price-desc">Birthdays and get-togethers, 8–20 guests.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount">1,800</span> <span class="per">/ guest</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Reserved terrace table</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Starter, main &amp; soft drink</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Free celebration cake</li>
+            <li class="off"><svg class="i"><use href="#i-x"/></svg> Private area</li>
+          </ul>
+          <a href="#reserve" class="btn btn-ghost btn-block" data-plan="Celebration table" data-plan-word="package">Book this</a>
+        </article>
+        <article class="price-card featured reveal">
+          <span class="ribbon">Most booked</span>
+          <h3>Private dining</h3>
+          <p class="price-desc">Exclusive use of our upstairs lounge, up to 40 guests.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount">3,200</span> <span class="per">/ guest</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Private lounge &amp; sound system</li>
+            <li><svg class="i"><use href="#i-check"/></svg> 3-course set menu or buffet</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Mocktail on arrival</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Dedicated host</li>
+          </ul>
+          <a href="#reserve" class="btn btn-primary btn-block" data-plan="Private dining" data-plan-word="package">Book this</a>
+        </article>
+        <article class="price-card reveal">
+          <h3>Outside catering</h3>
+          <p class="price-desc">Weddings, corporate events and harusi, 50–500 guests.</p>
+          <p class="price"><span class="cur">from KES</span> <span class="amount">1,200</span> <span class="per">/ guest</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Custom Swahili or grill menu</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Chefs &amp; serving staff</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Tasting session for big events</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Delivery &amp; setup</li>
+          </ul>
+          <a href="#reserve" class="btn btn-ghost btn-block" data-plan="Outside catering" data-plan-word="package">Get a quote</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TESTIMONIALS ======================= -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Reviews</p>
+        <h2>What our <em>guests</em> say</h2>
+      </header>
+
+      <div class="cards-grid cards-3">
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“The samaki wa kupaka is the best I've had outside my mother's kitchen. Sunset on the terrace was the perfect bonus.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:20" aria-hidden="true">HA</span><span><strong>Halima A.</strong><small>Local regular</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“They catered our office end-of-year party for 120 people. Food was hot, on time and everyone asked who the caterer was.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:200" aria-hidden="true">DK</span><span><strong>David K.</strong><small>HR manager</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“Came on holiday and ended up eating here four times. The staff remembered our names and the kids loved the play corner.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:140" aria-hidden="true">SM</span><span><strong>Sarah M.</strong><small>Visiting from Nairobi</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FAQ ======================= -->
+  <section class="section section-alt" id="faq">
+    <div class="container faq-wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Before you <em>visit</em></h2>
+      </header>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>Do I need a reservation?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Walk-ins are always welcome. For Friday and Saturday evenings, and for terrace seating at sunset, we recommend booking a day ahead.</p>
+        </details>
+        <details>
+          <summary>Do you deliver?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Yes. Order on WhatsApp or by phone and we deliver within 7 km of the restaurant. Delivery is free for orders over KES 2,500.</p>
+        </details>
+        <details>
+          <summary>Do you have vegetarian and halal options?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>All our meat is halal. Vegetarian dishes are marked <span class="tag tag-veg">V</span> on the menu, and the kitchen is happy to adapt most dishes.</p>
+        </details>
+        <details>
+          <summary>Is there parking?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Yes, free secure parking for guests, with an attendant from 11:00 until closing.</p>
+        </details>
+        <details>
+          <summary>Can I bring my own cake?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Of course. There's no cakeage fee. Let us know when you book and we'll keep it chilled and bring it out with candles.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= VISIT & RESERVE ======================= -->
+  <section class="section" id="reserve">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Visit us</p>
+        <h2>Reserve <em>your table</em></h2>
+        <p>Book below and we'll confirm on WhatsApp within 30 minutes. For groups over 12, see Events &amp; catering.</p>
+
+        <ul class="info-list">
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-pin"/></svg></span><div><strong>Find us</strong><span>Links Road, Nyali, Mombasa (opposite Example Plaza)</span></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-phone"/></svg></span><div><strong>Call or WhatsApp</strong><a href="tel:+254700000000">+254 700 000 000</a></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-truck"/></svg></span><div><strong>Delivery</strong><span>Within 7 km · free over KES 2,500</span></div></li>
+        </ul>
+
+        <!-- Opening hours. data-day lists the weekdays each row covers (0 = Sunday … 6 = Saturday); today's row is highlighted automatically. -->
+        <dl class="hours" data-hours>
+          <div data-day="1,2,3,4"><dt>Monday – Thursday</dt><dd>11:00 – 22:00</dd></div>
+          <div data-day="5,6"><dt>Friday – Saturday</dt><dd>11:00 – 23:30</dd></div>
+          <div data-day="0"><dt>Sunday (breakfast from 10:00)</dt><dd>10:00 – 22:00</dd></div>
+        </dl>
+      </div>
+
+      <!--
+        RESERVATION FORM
+        Option A: create a free form at https://formspree.io and replace
+        YOUR_FORM_ID below. Reservations arrive in your email.
+        Option B: leave it as is — the form opens WhatsApp with the booking
+        details pre-filled, sent to the number in data-whatsapp.
+      -->
+      <form class="contact-form card reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-contact-form data-whatsapp="254700000000" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="07XX XXX XXX" pattern="[0-9+\s]{9,15}">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required data-min-today>
+          </div>
+          <div class="field">
+            <label for="time">Time</label>
+            <select id="time" name="time">
+              <option>12:00</option><option>13:00</option><option>14:00</option>
+              <option>18:00</option><option>18:30</option><option selected>19:00</option>
+              <option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7–12</option><option>13+ (event)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="seating">Seating</label>
+            <select id="seating" name="seating">
+              <option>Terrace (sea view)</option>
+              <option>Indoor</option>
+              <option>No preference</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="service">Occasion <span class="optional">(optional)</span></label>
+          <select id="service" name="occasion">
+            <option value="">Just dinner</option>
+            <option>Birthday</option>
+            <option>Anniversary / date night</option>
+            <option>Business meal</option>
+            <option>Event package</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Notes <span class="optional">(optional)</span></label>
+          <textarea id="message" name="message" rows="3" placeholder="Allergies, high chair, birthday cake…"></textarea>
+        </div>
+        <!-- Spam honeypot: keep hidden -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Request reservation <svg class="i"><use href="#i-calendar"/></svg></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand">
+        <img src="../assets/img/restaurant/logo.svg" alt="" width="38" height="38">
+        <span>Pilipili <strong>Kitchen</strong></span>
+      </a>
+      <p>Coastal Swahili food, fresh seafood and charcoal grills in Nyali, Mombasa. Karibu sana!</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg class="i"><use href="#i-tiktok"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Eat</h4>
+      <ul>
+        <li><a href="#menu">Full menu</a></li>
+        <li><a href="#specials">Signature dishes</a></li>
+        <li><a href="https://wa.me/254700000000" target="_blank" rel="noopener">Order takeaway</a></li>
+        <li><a href="#reserve">Reserve a table</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Restaurant</h4>
+      <ul>
+        <li><a href="#about">Our story</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#events">Events &amp; catering</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Opening hours</h4>
+      <ul>
+        <li>Mon–Thu: 11:00–22:00</li>
+        <li>Fri–Sat: 11:00–23:30</li>
+        <li>Sunday: 10:00–22:00</li>
+        <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year>2026</span> Pilipili Kitchen. All rights reserved.</p>
+    <p>Template by <a href="https://paulchai.co.ke" target="_blank" rel="noopener">Paul Chai</a></p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button — change the number (country code, no +) -->
+<a class="whatsapp-fab" href="https://wa.me/254700000000?text=Hi%20Pilipili%2C%20I%27d%20like%20to%20order%3A%20" target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+  <svg class="i"><use href="#i-chat"/></svg>
+</a>
+
+<button class="to-top" type="button" aria-label="Back to top" data-to-top>
+  <svg class="i"><use href="#i-up"/></svg>
+</button>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
