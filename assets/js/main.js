@@ -83,13 +83,16 @@
   function countUp(el) {
     var target = parseFloat(el.getAttribute('data-count'));
     var suffix = el.getAttribute('data-suffix') || '';
+    var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
     if (isNaN(target) || reduceMotion) return;
     var start = null, dur = 1400;
     function step(ts) {
       if (!start) start = ts;
       var p = Math.min((ts - start) / dur, 1);
       var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(target * eased).toLocaleString('en-US') + suffix;
+      el.textContent = (target * eased).toLocaleString('en-US', {
+        minimumFractionDigits: decimals, maximumFractionDigits: decimals
+      }) + suffix;
       if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
@@ -134,11 +137,12 @@
       var msg = document.getElementById('message');
       if (select) {
         Array.prototype.forEach.call(select.options, function (o) {
-          if (/plan/i.test(o.text)) select.value = o.value;
+          if (/plan|package/i.test(o.text)) select.value = o.value;
         });
       }
       if (msg && !msg.value) {
-        msg.value = "Hi, I'm interested in the " + btn.getAttribute('data-plan') + ' plan.';
+        msg.value = "Hi, I'm interested in the " + btn.getAttribute('data-plan') + ' ' +
+          (btn.getAttribute('data-plan-word') || 'plan') + '.';
       }
     });
   });
@@ -184,9 +188,16 @@
           setStatus('The form is not set up yet. See docs/documentation.html.', 'err');
           return;
         }
-        var text = 'Hello! My name is ' + data.get('name') +
-          ' (' + data.get('phone') + ').\nService: ' + data.get('service') +
-          '\n\n' + data.get('message');
+        // Builds the message from every filled-in field, using its label
+        var lines = ['Hello! My name is ' + data.get('name') + ' (' + data.get('phone') + ').'];
+        form.querySelectorAll('input[name], select[name], textarea[name]').forEach(function (f) {
+          if (['name', 'phone', 'message', '_gotcha'].indexOf(f.name) !== -1 || !f.value) return;
+          var label = form.querySelector('label[for="' + f.id + '"]');
+          var key = label ? label.childNodes[0].textContent.trim() : f.name;
+          lines.push(key + ': ' + f.value);
+        });
+        if (data.get('message')) lines.push('', data.get('message'));
+        var text = lines.join('\n');
         window.open('https://wa.me/' + number + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
         setStatus('Opening WhatsApp to send your message…', 'ok');
         return;
@@ -213,6 +224,36 @@
       if (wrap && e.target.checkValidity()) wrap.classList.remove('invalid');
     });
   }
+
+  /* ---------- Tabs (e.g. the salon price list) ---------- */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function select(tab) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        var panel = document.getElementById(t.getAttribute('aria-controls'));
+        if (panel) panel.hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t); });
+      t.addEventListener('keydown', function (e) {
+        var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!d) return;
+        var next = tabs[(i + d + tabs.length) % tabs.length];
+        select(next); next.focus();
+      });
+    });
+  });
+
+  /* ---------- Booking date: no past dates ---------- */
+  document.querySelectorAll('input[type="date"][data-min-today]').forEach(function (el) {
+    var d = new Date();
+    d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
+    el.min = d.toISOString().slice(0, 10);
+  });
 
   /* ---------- Footer year ---------- */
   document.querySelectorAll('[data-year]').forEach(function (el) {

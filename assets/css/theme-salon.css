@@ -1,0 +1,51 @@
+/* ==========================================================================
+   BIASHARA — Salon edition theme
+   Loaded after style.css. It only changes colours and fonts. Tweak these
+   values to restyle the salon site; everything else comes from style.css.
+   ========================================================================== */
+:root {
+  --brand: #8a2a5b;          /* berry / plum */
+  --brand-2: #e0718c;        /* rose */
+  --accent: #c9973f;         /* gold */
+  --brand-light: #f29bb4;    /* brand shades used in dark mode */
+  --brand-2-light: #f7c59f;
+
+  --bg-alt: #fbf4f1;         /* soft blush cream */
+  --border: #efe2de;
+  --muted: #6e5a66;
+  --text: #24141d;
+
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "Playfair Display", Georgia, "Times New Roman", serif;
+  --head-weight: 700;
+  --head-spacing: -.01em;
+  --radius: 20px;
+}
+
+[data-theme="dark"] {
+  --bg: #120a10;
+  --bg-alt: #1a1018;
+  --surface: #22151f;
+  --text: #f5eaf0;
+  --muted: #bba6b4;
+  --border: #3b2736;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #120a10;
+    --bg-alt: #1a1018;
+    --surface: #22151f;
+    --text: #f5eaf0;
+    --muted: #bba6b4;
+    --border: #3b2736;
+  }
+}
+
+/* Serif italic accent in headlines, e.g. <em>feel beautiful</em> */
+h1 em, h2 em { font-style: italic; font-weight: 600; }
+.brand { font-family: var(--font-head); font-size: 1.4rem; }
+.brand strong { font-weight: 700; font-style: italic; }
+.stats dd, .price .amount, .badge-card strong, .step-num { font-family: var(--font-head); font-weight: 700; }
+.site-footer { background: #1a0d16; }
+.footer-bottom { border-top-color: #33202d; }
+.site-footer .socials a { border-color: #3d2836; }

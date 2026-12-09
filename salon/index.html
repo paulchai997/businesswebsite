@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       BIASHARA — Salon edition
+       Edit the values below first: title, description, URLs.
+       Full guide: docs/documentation.html
+       ============================================================ -->
+  <title>Zuri Beauty Lounge — Hair, Nails &amp; Spa in Westlands, Nairobi</title>
+  <meta name="description" content="Braids, silk press, nails, makeup and spa treatments by expert stylists in Westlands, Nairobi. Book online or on WhatsApp. M-Pesa accepted.">
+  <meta name="theme-color" content="#8a2a5b">
+  <link rel="canonical" href="https://www.example.co.ke/">
+
+  <!-- Social sharing (WhatsApp, Facebook, Instagram, X previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zuri Beauty Lounge — Hair, Nails &amp; Spa">
+  <meta property="og:description" content="Expert stylists in Westlands, Nairobi. Book your appointment on WhatsApp.">
+  <meta property="og:url" content="https://www.example.co.ke/">
+  <meta property="og:image" content="https://www.example.co.ke/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../assets/img/salon/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (optional — remove these 3 lines to use system fonts only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/theme-salon.css">
+
+  <!-- Applies the saved light/dark theme before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Structured data: helps Google show your salon's details -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Zuri Beauty Lounge",
+    "description": "Hair, braids, nails, makeup and spa treatments.",
+    "url": "https://www.example.co.ke/",
+    "telephone": "+254700000000",
+    "email": "hello@example.co.ke",
+    "priceRange": "KES",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Example Mall, Waiyaki Way",
+      "addressLocality": "Westlands, Nairobi",
+      "addressCountry": "KE"
+    },
+    "openingHours": ["Mo-Sa 08:00-20:00", "Su 10:00-18:00"]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Icon sprite (icons adapted from Lucide, ISC licence). Use: <svg class="i"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.13-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.13a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.13 1.58a.5.5 0 0 1 0 .96L15.5 14.06a2 2 0 0 0-1.44 1.44l-1.58 6.13a.5.5 0 0 1-.96 0z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v2M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.13a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.55-2.5 5.55-5.55C21.97 6.01 17.46 2 12 2z"/></symbol>
+    <symbol id="i-flower" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><path d="M12 9.5A3.5 3.5 0 1 1 15.5 6 3.5 3.5 0 1 1 18 12a3.5 3.5 0 1 1-2.5 6A3.5 3.5 0 1 1 12 14.5 3.5 3.5 0 1 1 8.5 18 3.5 3.5 0 1 1 6 12a3.5 3.5 0 1 1 2.5-6A3.5 3.5 0 1 1 12 9.5Z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M16 3c.4 2.6 2 4.3 5 4.5v3.2c-1.9 0-3.6-.6-5-1.6V15a6 6 0 1 1-6-6v3.3a2.8 2.8 0 1 0 2.8 2.7V3Z"/></symbol>
+    <symbol id="i-x-social" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Zuri Beauty Lounge — home">
+      <img src="../assets/img/salon/logo.svg" alt="" width="38" height="38">
+      <span>Zuri <strong>Beauty</strong></span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#team">Stylists</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#book">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="i i-sun"><use href="#i-sun"/></svg>
+        <svg class="i i-moon"><use href="#i-moon"/></svg>
+      </button>
+      <a href="#book" class="btn btn-primary btn-sm hide-sm">Book now</a>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-nav-toggle>
+        <svg class="i i-open"><use href="#i-menu"/></svg>
+        <svg class="i i-close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> Now booking · Westlands, Nairobi</p>
+        <h1>Look good, <em class="text-gradient">feel beautiful.</em></h1>
+        <p class="lead">Braids, silk press, nails, makeup and spa treatments by stylists who listen. Relax with a cup of chai while we take care of you.</p>
+        <div class="hero-cta">
+          <a href="#book" class="btn btn-primary btn-lg">Book an appointment <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a href="#prices" class="btn btn-ghost btn-lg">View price list</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg class="i"><use href="#i-check"/></svg> Walk-ins welcome</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Open Sundays</li>
+          <li><svg class="i"><use href="#i-check"/></svg> M&#8209;Pesa accepted</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <img src="../assets/img/salon/hero.svg" alt="" width="560" height="460">
+        <div class="float-card fc-1">
+          <span class="fc-icon"><svg class="i"><use href="#i-star"/></svg></span>
+          <div><strong>4.9 / 5</strong><small>on Google reviews</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <span class="fc-icon fc-green"><svg class="i"><use href="#i-calendar"/></svg></span>
+          <div><strong>Booked for Sat 10:00</strong><small>Knotless braids · Amani</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="container">
+      <dl class="stats reveal">
+        <div><dt>Happy clients</dt><dd data-count="12000" data-suffix="+">12,000+</dd></div>
+        <div><dt>Expert stylists</dt><dd data-count="9">9</dd></div>
+        <div><dt>Years of beauty</dt><dd data-count="6">6</dd></div>
+        <div><dt>Average rating</dt><dd data-count="4.9" data-decimals="1" data-suffix="★">4.9★</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ======================= SERVICES ======================= -->
+  <section class="section" id="services">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Our services</p>
+        <h2>Everything you need, <em>under one roof</em></h2>
+        <p>From protective styles to a full bridal glow-up, our team uses quality products that are kind to your hair and skin.</p>
+      </header>
+
+      <div class="cards-grid">
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-scissors"/></svg></span>
+          <h3>Cuts &amp; styling</h3>
+          <p>Silk press, blow-dry, trims, natural hair care, wash &amp; go and styling for every hair type and texture.</p>
+          <a href="#prices" class="link-arrow">See prices <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-sparkles"/></svg></span>
+          <h3>Braids, locs &amp; weaves</h3>
+          <p>Knotless braids, cornrows, twists, faux locs, loc maintenance, sew-ins and wig installs, neat and long-lasting.</p>
+          <a href="#prices" class="link-arrow">See prices <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-droplet"/></svg></span>
+          <h3>Colour &amp; treatments</h3>
+          <p>Highlights, full colour, deep conditioning, protein treatments and scalp care to keep your hair healthy and strong.</p>
+          <a href="#prices" class="link-arrow">See prices <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-hand"/></svg></span>
+          <h3>Nails</h3>
+          <p>Gel polish, acrylics, BIAB, nail art, manicures and pedicures in a clean, hygienic space.</p>
+          <a href="#prices" class="link-arrow">See prices <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-palette"/></svg></span>
+          <h3>Makeup &amp; lashes</h3>
+          <p>Soft glam, full glam, bridal makeup, brow shaping and lash extensions for every occasion.</p>
+          <a href="#prices" class="link-arrow">See prices <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-flower"/></svg></span>
+          <h3>Spa &amp; facials</h3>
+          <p>Relaxing massages, deep-cleansing facials, waxing and body scrubs. Your hour of calm in the city.</p>
+          <a href="#prices" class="link-arrow">See prices <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= GALLERY ======================= -->
+  <!-- Replace each tile's <svg> with a photo:
+       <figure class="gallery-item"><img src="../assets/img/gallery/braids.jpg" alt="Knotless braids"><figcaption>…</figcaption></figure>
+       Add class "tall" or "wide" to make a tile bigger. -->
+  <section class="section section-alt" id="gallery">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Our work</p>
+        <h2>Fresh from the chair</h2>
+        <p>A few recent looks. Follow us on Instagram for daily inspiration.</p>
+      </header>
+
+      <div class="gallery reveal">
+        <figure class="gallery-item tall" style="--h:330"><svg class="i"><use href="#i-sparkles"/></svg><figcaption>Knotless braids<small>by Amani</small></figcaption></figure>
+        <figure class="gallery-item" style="--h:15"><svg class="i"><use href="#i-hand"/></svg><figcaption>Chrome nail art<small>by Wambui</small></figcaption></figure>
+        <figure class="gallery-item" style="--h:280"><svg class="i"><use href="#i-palette"/></svg><figcaption>Bridal soft glam<small>by Nadia</small></figcaption></figure>
+        <figure class="gallery-item wide" style="--h:350"><svg class="i"><use href="#i-scissors"/></svg><figcaption>Silk press &amp; trim<small>by Amani</small></figcaption></figure>
+        <figure class="gallery-item" style="--h:300"><svg class="i"><use href="#i-droplet"/></svg><figcaption>Honey-blonde highlights<small>by Faith</small></figcaption></figure>
+        <figure class="gallery-item wide" style="--h:20"><svg class="i"><use href="#i-flower"/></svg><figcaption>Spa day package<small>by Faith</small></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT ======================= -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="../assets/img/salon/about.svg" alt="" width="520" height="440">
+        <div class="badge-card">
+          <strong>6+</strong>
+          <span>years of making<br>clients smile</span>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="eyebrow">About us</p>
+        <h2>A calm space made <em>just for you</em></h2>
+        <p>Zuri started with one chair and a big dream. Today our team of nine stylists and therapists welcomes hundreds of clients every month, and we still treat each one like a friend. We take our time, explain what your hair and skin need, and never rush a look.</p>
+
+        <ul class="check-list">
+          <li><svg class="i"><use href="#i-heart"/></svg> Gentle, quality products, no harsh chemicals</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Sterilised tools and fresh towels for every client</li>
+          <li><svg class="i"><use href="#i-sparkles"/></svg> Free Wi-Fi, chai and good music while you relax</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= PRICE LIST ======================= -->
+  <section class="section section-alt" id="prices">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Price list</p>
+        <h2>Honest prices, <em>no surprises</em></h2>
+        <p>Prices depend on length and thickness. Your stylist will confirm before starting.</p>
+      </header>
+
+      <div class="tabs reveal" role="tablist" aria-label="Service categories">
+        <button type="button" role="tab" id="tab-hair" aria-controls="panel-hair" aria-selected="true">Hair</button>
+        <button type="button" role="tab" id="tab-braids" aria-controls="panel-braids" aria-selected="false" tabindex="-1">Braids &amp; locs</button>
+        <button type="button" role="tab" id="tab-nails" aria-controls="panel-nails" aria-selected="false" tabindex="-1">Nails</button>
+        <button type="button" role="tab" id="tab-beauty" aria-controls="panel-beauty" aria-selected="false" tabindex="-1">Makeup &amp; spa</button>
+      </div>
+
+      <div class="price-menu reveal">
+        <div role="tabpanel" id="panel-hair" aria-labelledby="tab-hair">
+          <div class="menu-row"><div class="menu-name"><h3>Wash &amp; blow-dry</h3><p>Shampoo, conditioner and a smooth blow-out</p></div><span class="menu-price">KES 800</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Silk press</h3><p>Includes deep conditioning and heat protection</p></div><span class="menu-price"><small>from</small>KES 2,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Natural hair twist-out</h3><p>Defined, moisturised curls that last</p></div><span class="menu-price"><small>from</small>KES 1,800</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Full colour</h3><p>Single colour, root to tip</p></div><span class="menu-price"><small>from</small>KES 4,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Deep conditioning treatment</h3><p>Steam treatment with a protein or moisture mask</p></div><span class="menu-price">KES 1,500</span></div>
+        </div>
+        <div role="tabpanel" id="panel-braids" aria-labelledby="tab-braids" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Knotless braids (medium)</h3><p>Mid-back length, extensions included</p></div><span class="menu-price"><small>from</small>KES 4,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Cornrows</h3><p>Straight-back or simple design</p></div><span class="menu-price"><small>from</small>KES 1,200</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Faux locs</h3><p>Soft or goddess locs, shoulder to waist length</p></div><span class="menu-price"><small>from</small>KES 5,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Loc retwist</h3><p>Includes wash and style</p></div><span class="menu-price"><small>from</small>KES 2,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Wig install</h3><p>Frontal or closure, customised and styled</p></div><span class="menu-price"><small>from</small>KES 3,500</span></div>
+        </div>
+        <div role="tabpanel" id="panel-nails" aria-labelledby="tab-nails" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Gel polish (hands)</h3><p>Lasts up to 3 weeks</p></div><span class="menu-price">KES 1,200</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Acrylic full set</h3><p>Any shape and length, plain colour</p></div><span class="menu-price"><small>from</small>KES 2,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Nail art</h3><p>Chrome, French tips, ombré or designs</p></div><span class="menu-price"><small>from</small>KES 300</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Classic pedicure</h3><p>Soak, scrub, massage and polish</p></div><span class="menu-price">KES 1,500</span></div>
+        </div>
+        <div role="tabpanel" id="panel-beauty" aria-labelledby="tab-beauty" hidden>
+          <div class="menu-row"><div class="menu-name"><h3>Soft glam makeup</h3><p>Lashes included</p></div><span class="menu-price">KES 3,500</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Lash extensions</h3><p>Classic, hybrid or volume set</p></div><span class="menu-price"><small>from</small>KES 3,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Deep-cleansing facial</h3><p>60 minutes, all skin types</p></div><span class="menu-price">KES 3,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Full-body massage</h3><p>60 minutes, Swedish or deep tissue</p></div><span class="menu-price">KES 4,000</span></div>
+          <div class="menu-row"><div class="menu-name"><h3>Eyebrow shaping</h3><p>Threading or wax, with tint option</p></div><span class="menu-price">KES 500</span></div>
+        </div>
+        <p class="menu-note">Students get 10% off Monday to Thursday. Show your student ID.</p>
+      </div>
+
+      <!-- Packages: reuse the pricing cards -->
+      <header class="sub-head reveal">
+        <h2>Bridal &amp; event packages</h2>
+        <p>Look your best on the big day, with your whole party taken care of.</p>
+      </header>
+      <div class="pricing-grid">
+        <article class="price-card reveal">
+          <h3>Glow</h3>
+          <p class="price-desc">Birthdays, dinners and photo shoots.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount">6,500</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Soft glam makeup &amp; lashes</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Wash &amp; style</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Gel manicure</li>
+            <li class="off"><svg class="i"><use href="#i-x"/></svg> Trial session</li>
+          </ul>
+          <a href="#book" class="btn btn-ghost btn-block" data-plan-word="package" data-plan="Glow">Book Glow</a>
+        </article>
+        <article class="price-card featured reveal">
+          <span class="ribbon">Most loved</span>
+          <h3>Bridal</h3>
+          <p class="price-desc">Everything the bride needs for the big day.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount">25,000</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Makeup &amp; hair trial</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Wedding-day makeup &amp; hair</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Facial &amp; mani-pedi the week before</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Touch-up kit</li>
+          </ul>
+          <a href="#book" class="btn btn-primary btn-block" data-plan-word="package" data-plan="Bridal">Book Bridal</a>
+        </article>
+        <article class="price-card reveal">
+          <h3>Bridal party</h3>
+          <p class="price-desc">Bride plus up to 5 bridesmaids.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount">55,000</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Everything in Bridal</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Makeup for 5 bridesmaids</li>
+            <li><svg class="i"><use href="#i-check"/></svg> On-location service</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Dedicated coordinator</li>
+          </ul>
+          <a href="#book" class="btn btn-ghost btn-block" data-plan-word="package" data-plan="Bridal party">Book Bridal party</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CTA BAND ======================= -->
+  <section class="cta-band" style="padding-top:4rem">
+    <div class="container cta-inner reveal">
+      <div>
+        <h2>Ready for your next look?</h2>
+        <p>Book in under a minute on WhatsApp. We'll confirm your slot right away.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="https://wa.me/254700000000?text=Hi%20Zuri%2C%20I%27d%20like%20to%20book%20an%20appointment" class="btn btn-light btn-lg" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg> Book on WhatsApp</a>
+        <a href="tel:+254700000000" class="btn btn-outline-light btn-lg"><svg class="i"><use href="#i-phone"/></svg> Call us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TEAM ======================= -->
+  <section class="section" id="team">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Our stylists</p>
+        <h2>Meet the <em>talent</em></h2>
+        <p>Trained, certified and passionate about what they do.</p>
+      </header>
+      <!-- To use photos instead of initials, replace a
+           <span class="avatar" ...>AK</span> with
+           <img class="avatar" src="../assets/img/team/amani.jpg" alt="Amani Kariuki" width="112" height="112"> -->
+
+      <div class="team-grid">
+        <article class="member reveal">
+          <span class="avatar" style="--hue:330" aria-hidden="true">AK</span>
+          <h3>Amani Kariuki</h3>
+          <p class="role">Founder &amp; Senior Hair Stylist</p>
+          <div class="socials">
+            <a href="#" aria-label="Amani on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+            <a href="#" aria-label="Amani on TikTok"><svg class="i"><use href="#i-tiktok"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:15" aria-hidden="true">WN</span>
+          <h3>Wambui Njeri</h3>
+          <p class="role">Nail Technician</p>
+          <div class="socials">
+            <a href="#" aria-label="Wambui on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+            <a href="#" aria-label="Wambui on TikTok"><svg class="i"><use href="#i-tiktok"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:280" aria-hidden="true">NA</span>
+          <h3>Nadia Ali</h3>
+          <p class="role">Makeup Artist &amp; Lash Tech</p>
+          <div class="socials">
+            <a href="#" aria-label="Nadia on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+            <a href="#" aria-label="Nadia on TikTok"><svg class="i"><use href="#i-tiktok"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:35" aria-hidden="true">FO</span>
+          <h3>Faith Odhiambo</h3>
+          <p class="role">Colourist &amp; Spa Therapist</p>
+          <div class="socials">
+            <a href="#" aria-label="Faith on Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+            <a href="#" aria-label="Faith on TikTok"><svg class="i"><use href="#i-tiktok"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TESTIMONIALS ======================= -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Reviews</p>
+        <h2>Our clients <em>say it best</em></h2>
+      </header>
+
+      <div class="cards-grid cards-3">
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“My knotless braids were so neat and light. No tension at all, and they lasted seven weeks. Amani is a genius!”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:320" aria-hidden="true">LM</span><span><strong>Lucy M.</strong><small>Regular client</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“They did makeup for me and my five bridesmaids. Everyone looked stunning in the photos, and they kept us calm all morning.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:260" aria-hidden="true">SW</span><span><strong>Sharon W.</strong><small>Bride, 2026</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“Cleanest nail spot in Westlands. My gel set still looks perfect after three weeks. Booking on WhatsApp is so easy.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:20" aria-hidden="true">EK</span><span><strong>Esther K.</strong><small>Nails client</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FAQ ======================= -->
+  <section class="section" id="faq">
+    <div class="container faq-wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Good to know</h2>
+      </header>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>Do I need to book, or can I walk in?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Walk-ins are welcome for nails, blow-dries and brows when a stylist is free. For braids, colour, makeup and spa treatments, please book ahead, especially for weekends.</p>
+        </details>
+        <details>
+          <summary>Do you charge a booking deposit?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Services over KES 4,000 and all bridal packages need a 30% deposit by M&#8209;Pesa to hold your slot. It comes off your final bill.</p>
+        </details>
+        <details>
+          <summary>What if I need to cancel or reschedule?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>No problem. Let us know at least 24 hours before and we'll move your appointment or refund your deposit.</p>
+        </details>
+        <details>
+          <summary>Should I bring my own braiding hair?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>You can, but you don't need to. Our braid prices include quality pre-stretched extensions in all popular colours.</p>
+        </details>
+        <details>
+          <summary>Do you offer home or on-location services?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Yes, for bridal parties and events within Nairobi. A small transport fee applies depending on the location.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= BOOKING / CONTACT ======================= -->
+  <section class="section section-alt" id="book">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Book an appointment</p>
+        <h2>Your chair <em>is waiting</em></h2>
+        <p>Choose your service and preferred time and we'll confirm on WhatsApp within 30 minutes during opening hours.</p>
+
+        <ul class="info-list">
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-pin"/></svg></span><div><strong>Visit us</strong><span>1st Floor, Example Mall, Waiyaki Way, Westlands</span></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-phone"/></svg></span><div><strong>Call or WhatsApp</strong><a href="tel:+254700000000">+254 700 000 000</a></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-instagram"/></svg></span><div><strong>Instagram</strong><a href="#">@zuribeautylounge</a></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-clock"/></svg></span><div><strong>Opening hours</strong><span>Mon–Sat 8:00–20:00 · Sun 10:00–18:00</span></div></li>
+        </ul>
+      </div>
+
+      <!--
+        BOOKING FORM
+        Option A: create a free form at https://formspree.io and replace
+        YOUR_FORM_ID below. Bookings arrive in your email.
+        Option B: leave it as is — the form opens WhatsApp with the booking
+        details pre-filled, sent to the number in data-whatsapp.
+      -->
+      <form class="contact-form card reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-contact-form data-whatsapp="254700000000" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="07XX XXX XXX" pattern="[0-9+\s]{9,15}">
+          </div>
+        </div>
+        <div class="field">
+          <label for="service">Service</label>
+          <select id="service" name="service">
+            <option>Hair styling / silk press</option>
+            <option>Braids, locs or wig install</option>
+            <option>Colour or treatment</option>
+            <option>Nails</option>
+            <option>Makeup or lashes</option>
+            <option>Spa or facial</option>
+            <option>Bridal / event package</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="date">Preferred date</label>
+            <input id="date" name="date" type="date" required data-min-today>
+          </div>
+          <div class="field">
+            <label for="time">Preferred time</label>
+            <select id="time" name="time">
+              <option>Morning (8–11am)</option>
+              <option>Midday (11am–2pm)</option>
+              <option>Afternoon (2–5pm)</option>
+              <option>Evening (5–8pm)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="stylist">Stylist <span class="optional">(optional)</span></label>
+          <select id="stylist" name="stylist">
+            <option value="">No preference</option>
+            <option>Amani</option>
+            <option>Wambui</option>
+            <option>Nadia</option>
+            <option>Faith</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Notes <span class="optional">(optional)</span></label>
+          <textarea id="message" name="message" rows="3" placeholder="Hair length, colour, inspiration photo on Instagram…"></textarea>
+        </div>
+        <!-- Spam honeypot: keep hidden -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Request booking <svg class="i"><use href="#i-calendar"/></svg></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand">
+        <img src="../assets/img/salon/logo.svg" alt="" width="38" height="38">
+        <span>Zuri <strong>Beauty</strong></span>
+      </a>
+      <p>Hair, nails, makeup and spa in the heart of Westlands. Look good, feel beautiful.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg class="i"><use href="#i-tiktok"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Hair &amp; braids</a></li>
+        <li><a href="#services">Nails</a></li>
+        <li><a href="#services">Makeup &amp; lashes</a></li>
+        <li><a href="#services">Spa &amp; facials</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Salon</h4>
+      <ul>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#prices">Price list</a></li>
+        <li><a href="#team">Stylists</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Opening hours</h4>
+      <ul>
+        <li>Mon–Sat: 8:00–20:00</li>
+        <li>Sunday: 10:00–18:00</li>
+        <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year>2026</span> Zuri Beauty Lounge. All rights reserved.</p>
+    <p>Template by <a href="https://paulchai.co.ke" target="_blank" rel="noopener">Paul Chai</a></p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button — change the number (country code, no +) -->
+<a class="whatsapp-fab" href="https://wa.me/254700000000?text=Hi%20Zuri%2C%20I%27d%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener" aria-label="Book on WhatsApp">
+  <svg class="i"><use href="#i-chat"/></svg>
+</a>
+
+<button class="to-top" type="button" aria-label="Back to top" data-to-top>
+  <svg class="i"><use href="#i-up"/></svg>
+</button>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

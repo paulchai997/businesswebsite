@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0 — 2026-12
+- New **Salon & Beauty edition**: gallery, tabbed price list, bridal packages,
+  appointment booking form (date, time, stylist), salon theme and illustrations
+- Theme variables for heading font and dark-mode brand shades
+- Reusable tabs, price-menu and gallery components
+- WhatsApp form fallback now includes every filled-in field
+- Packaging script builds Business, Salon and Bundle ZIPs
+
 ## 2.0.0 — 2026-12
 Complete rebuild as a sellable template.
 - Removed Bootstrap 4, jQuery and Font Awesome; now dependency-free HTML/CSS/JS

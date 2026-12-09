@@ -1,6 +1,15 @@
 # Biashara — Business Website Template
 
-A modern, fast, one-page website template for small businesses, with prices in KES, WhatsApp contact and M-Pesa built in. The demo shows a fictional IT and computer-repair company. Swap the text, colours and logo to make it any service business: salon, clinic, law firm, cleaning company or agency.
+A modern, fast, one-page website template for small businesses, with prices in KES, WhatsApp contact and M-Pesa built in.
+
+It comes in two editions:
+
+| Edition | Demo | Extras |
+|---|---|---|
+| **Business** | Fictional IT and computer-repair company | Monthly/yearly plan pricing, skill bars |
+| **Salon & Beauty** | Fictional hair, nails and spa lounge | Gallery, tabbed price list, bridal packages, appointment booking form |
+
+Swap the text, colours and logo to fit any service business: clinic, law firm, cleaning company, barbershop or agency.
 
 **By [Paul Chai](https://paulchai.co.ke)**
 
@@ -12,7 +21,8 @@ A modern, fast, one-page website template for small businesses, with prices in K
 - Recolour the whole site by changing two colour values
 - Contact form that works out of the box: it sends through WhatsApp, or by email once connected to Formspree (free)
 - Floating WhatsApp button and click-to-call links
-- Pricing table with a monthly/yearly toggle
+- Pricing table with a monthly/yearly toggle (Business)
+- Photo gallery, tabbed price list and appointment booking with date and stylist (Salon)
 - Sections: hero, stats, services, about (with skill bars), 3-step process, call-to-action band, pricing, team, testimonials, FAQ, contact, footer
 - SEO ready: meta tags, social-sharing previews and Google `LocalBusiness` structured data
 - Accessible: semantic HTML, keyboard friendly, skip link, respects "reduced motion"
@@ -26,11 +36,14 @@ A modern, fast, one-page website template for small businesses, with prices in K
 index.html               The website: all content lives here
 404.html                 "Page not found" page
 assets/css/style.css     All styles (theme colours at the top)
+assets/css/theme-salon.css  Salon colours and fonts (Salon edition)
 assets/js/main.js        Menu, dark mode, animations, pricing toggle, form
 assets/img/              Logo, favicon and illustrations (SVG)
 docs/documentation.html  Step-by-step customisation guide. Start here
 LICENSE.txt              Licence terms
 ```
+
+In the source repository, the salon page lives in `salon/`. `scripts/package.sh` builds a separate ZIP for each edition, plus a bundle of both.
 
 ## Quick start
 
@@ -45,4 +58,4 @@ Email or WhatsApp through [paulchai.co.ke](https://paulchai.co.ke).
 ## Credits
 
 - Icons adapted from [Lucide](https://lucide.dev) (ISC Licence)
-- Font: [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) (SIL Open Font Licence)
+- Fonts: [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) and [Playfair Display](https://fonts.google.com/specimen/Playfair+Display) (SIL Open Font Licence)

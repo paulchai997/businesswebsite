@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8dfe5"/>
+      <stop offset="1" stop-color="#f1c4cf"/>
+    </linearGradient>
+    <linearGradient id="mirror" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e9d8e3"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9c27a"/>
+      <stop offset="1" stop-color="#c9973f"/>
+    </linearGradient>
+    <linearGradient id="seat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a23a6c"/>
+      <stop offset="1" stop-color="#7a2350"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="440" rx="24" fill="url(#wall)"/>
+  <rect y="350" width="520" height="90" fill="#e8b3c1"/>
+  <path d="M0 350h520" stroke="#d99aab" stroke-width="2"/>
+
+  <!-- pendant lamp -->
+  <path d="M260 0v70" stroke="#2a1520" stroke-width="3"/>
+  <path d="M226 100a34 34 0 0 1 68 0Z" fill="url(#gold)"/>
+  <ellipse cx="260" cy="104" rx="40" ry="10" fill="#fff6d8" opacity=".8"/>
+
+  <!-- arched mirror -->
+  <path d="M170 330V190a90 90 0 0 1 180 0v140Z" fill="url(#gold)"/>
+  <path d="M182 326V192a78 78 0 0 1 156 0v134Z" fill="url(#mirror)"/>
+  <path d="M206 300 300 160M232 310l84-124" stroke="#fff" stroke-width="10" opacity=".6" stroke-linecap="round"/>
+
+  <!-- counter -->
+  <rect x="140" y="320" width="240" height="18" rx="6" fill="#fff"/>
+  <rect x="160" y="296" width="14" height="24" rx="4" fill="#8a2a5b"/>
+  <rect x="180" y="286" width="12" height="34" rx="4" fill="#e0718c"/>
+  <rect x="340" y="300" width="24" height="20" rx="5" fill="url(#gold)"/>
+
+  <!-- salon chair -->
+  <g>
+    <rect x="196" y="250" width="128" height="104" rx="26" fill="url(#seat)"/>
+    <rect x="182" y="330" width="156" height="44" rx="18" fill="url(#seat)"/>
+    <rect x="170" y="320" width="24" height="54" rx="12" fill="#6b1f46"/>
+    <rect x="326" y="320" width="24" height="54" rx="12" fill="#6b1f46"/>
+    <rect x="252" y="374" width="16" height="32" fill="#c9cbd3"/>
+    <ellipse cx="260" cy="410" rx="62" ry="10" fill="#c9cbd3"/>
+  </g>
+
+  <!-- plant -->
+  <g transform="translate(410 250)">
+    <path d="M30 80C4 50 2 10 22-20c6 36 12 66 8 100Z" fill="#5f8f6b"/>
+    <path d="M34 82c-2-40 14-76 46-96-6 38-20 70-46 96Z" fill="#7aab84"/>
+    <path d="M28 82C2 66-14 36-12 4c22 20 36 48 40 78Z" fill="#4b7a57"/>
+    <path d="M6 80h52l-8 70H14Z" fill="#fff"/>
+  </g>
+  <!-- small framed art -->
+  <rect x="48" y="150" width="76" height="96" rx="6" fill="url(#gold)"/>
+  <rect x="56" y="158" width="60" height="80" rx="3" fill="#fff"/>
+  <circle cx="86" cy="190" r="16" fill="#e0718c" opacity=".7"/>
+  <path d="M62 232c10-18 22-26 48-22" stroke="#8a2a5b" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

@@ -7,6 +7,8 @@ By purchasing, downloading or using this template you agree to these terms.
 1. STANDARD LICENCE (single use)
    You may:
    - Use the template to build ONE website, for yourself or for one client.
+     (Buying the bundle does not raise this: it is still one website,
+     built with whichever edition you prefer.)
    - Modify the code, text, colours and graphics in any way.
    - Use the finished website for commercial purposes.
 
@@ -26,8 +28,8 @@ By purchasing, downloading or using this template you agree to these terms.
 
 5. THIRD-PARTY ASSETS
    - Icons are adapted from Lucide (https://lucide.dev), ISC Licence.
-   - The Plus Jakarta Sans font is served by Google Fonts under the
-     SIL Open Font Licence.
+   - The Plus Jakarta Sans and Playfair Display fonts are served by
+     Google Fonts under the SIL Open Font Licence.
    - All illustrations, the demo logo and all demo text are original to
      this template. Demo names, reviews, numbers and contact details are
      fictional placeholders and must be replaced with your own before
