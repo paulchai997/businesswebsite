@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       BIASHARA — Real Estate edition
+       Edit the values below first: title, description, URLs.
+       Full guide: docs/documentation.html
+       ============================================================ -->
+  <title>Makazi Homes — Houses, Apartments &amp; Land for Sale and Rent in Nairobi</title>
+  <meta name="description" content="Find homes, apartments and land for sale or rent in Karen, Kilimani, Westlands and across Nairobi. Verified listings, free valuations and help for diaspora buyers.">
+  <meta name="theme-color" content="#14365d">
+  <link rel="canonical" href="https://www.example.co.ke/">
+
+  <!-- Social sharing (WhatsApp, Facebook, X, LinkedIn previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Makazi Homes — Find your place in Nairobi">
+  <meta property="og:description" content="Verified homes, apartments and land for sale or rent. Book a viewing today.">
+  <meta property="og:url" content="https://www.example.co.ke/">
+  <meta property="og:image" content="https://www.example.co.ke/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../assets/img/realestate/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (optional — remove these 3 lines to use system fonts only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/theme-realestate.css">
+
+  <!-- Applies the saved light/dark theme before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Structured data: helps Google show your agency's details -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Makazi Homes",
+    "description": "Residential sales, rentals, land and property management in Nairobi.",
+    "url": "https://www.example.co.ke/",
+    "telephone": "+254700000000",
+    "email": "hello@example.co.ke",
+    "areaServed": "Nairobi",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Example Towers, Argwings Kodhek Road",
+      "addressLocality": "Kilimani, Nairobi",
+      "addressCountry": "KE"
+    },
+    "openingHours": ["Mo-Fr 08:30-17:30", "Sa 09:00-14:00"]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Icon sprite (icons adapted from Lucide, ISC licence). Use: <svg class="i"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.68 3 4 3.68 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5M10 5 8 7M2 12h20M7 19v2M17 19v2"/></symbol>
+    <symbol id="i-area" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4M21 2l-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M14.1 4.4a2 2 0 0 0-1.8 0L9 6 3.4 3.2A1 1 0 0 0 2 4.1v12.8a1 1 0 0 0 .6.9l5.5 2.7a2 2 0 0 0 1.8 0L15 18l5.6 2.8a1 1 0 0 0 1.4-.9V7.1a1 1 0 0 0-.6-.9z"/><path d="M15 5.8v12.2M9 3.2v12.2"/></symbol>
+    <symbol id="i-calculator" viewBox="0 0 24 24"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M8 6h8M16 14v4M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M9 14l2 2 4-4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-x-social" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Makazi Homes — home">
+      <img src="../assets/img/realestate/logo.svg" alt="" width="38" height="38">
+      <span>Makazi <strong>Homes</strong></span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#listings">Properties</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#areas">Areas</a></li>
+        <li><a href="#mortgage">Mortgage</a></li>
+        <li><a href="#team">Agents</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="i i-sun"><use href="#i-sun"/></svg>
+        <svg class="i i-moon"><use href="#i-moon"/></svg>
+      </button>
+      <a href="#contact" class="btn btn-primary btn-sm hide-sm">Book a viewing</a>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-nav-toggle>
+        <svg class="i i-open"><use href="#i-menu"/></svg>
+        <svg class="i i-close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================= HERO + SEARCH ======================= -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> 120+ verified listings across Nairobi</p>
+        <h1>Find a place <span class="text-gradient">you'll love to call home.</span></h1>
+        <p class="lead">Houses, apartments and land for sale or rent, with honest advice, checked title deeds and agents who pick up the phone.</p>
+
+        <!-- Search: filters the listings below. Field names match the data-* attributes on each property. -->
+        <form class="search-card" data-listing-filter data-scroll-to="#listings" role="search" aria-label="Search properties">
+          <div class="seg" role="radiogroup" aria-label="Buy or rent">
+            <input type="radio" name="purpose" id="hp-any" value="" checked><label for="hp-any">All</label>
+            <input type="radio" name="purpose" id="hp-sale" value="sale"><label for="hp-sale">Buy</label>
+            <input type="radio" name="purpose" id="hp-rent" value="rent"><label for="hp-rent">Rent</label>
+          </div>
+          <div class="search-fields">
+            <div class="field">
+              <label for="hs-location">Location</label>
+              <select id="hs-location" name="location">
+                <option value="">Anywhere</option>
+                <option value="karen">Karen</option>
+                <option value="kilimani">Kilimani</option>
+                <option value="westlands">Westlands</option>
+                <option value="kileleshwa">Kileleshwa</option>
+                <option value="syokimau">Syokimau</option>
+                <option value="ruaka">Ruaka</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="hs-type">Property type</label>
+              <select id="hs-type" name="type">
+                <option value="">Any type</option>
+                <option value="house">House</option>
+                <option value="apartment">Apartment</option>
+                <option value="land">Land</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary"><svg class="i"><use href="#i-search"/></svg> Search</button>
+          </div>
+        </form>
+
+        <ul class="hero-points">
+          <li><svg class="i"><use href="#i-check"/></svg> Title deeds verified</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Free valuations</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Diaspora friendly</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <img src="../assets/img/realestate/hero.svg" alt="" width="560" height="460">
+        <div class="float-card fc-1">
+          <span class="fc-icon"><svg class="i"><use href="#i-star"/></svg></span>
+          <div><strong>4.9 / 5</strong><small>from 600+ clients</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <span class="fc-icon fc-green"><svg class="i"><use href="#i-key"/></svg></span>
+          <div><strong>Sold in 21 days</strong><small>4-bed villa · Karen</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="container">
+      <dl class="stats reveal">
+        <div><dt>Properties sold</dt><dd data-count="850" data-suffix="+">850+</dd></div>
+        <div><dt>Happy families housed</dt><dd data-count="1200" data-suffix="+">1,200+</dd></div>
+        <div><dt>Years in real estate</dt><dd data-count="12">12</dd></div>
+        <div><dt>Units under management</dt><dd data-count="400" data-suffix="+">400+</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ======================= LISTINGS ======================= -->
+  <!-- Each property is an <article data-listing> with:
+         data-purpose="sale" or "rent"
+         data-location="karen"        (must match a <option value> in the filters)
+         data-type="house"            (house, apartment or land; add your own)
+       Replace the <svg> inside .dish-media with a photo:
+         <div class="dish-media"><img src="../assets/img/listings/karen-villa.jpg" alt="…">…</div> -->
+  <section class="section section-alt" id="listings">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Featured properties</p>
+        <h2>Homes &amp; land on the market</h2>
+        <p>Every listing is inspected by our team and every title deed checked before it goes live.</p>
+      </header>
+
+      <form class="filter-bar reveal" data-listing-filter aria-label="Filter properties">
+        <div class="seg" role="radiogroup" aria-label="Buy or rent">
+          <input type="radio" name="purpose" id="fp-any" value="" checked><label for="fp-any">All</label>
+          <input type="radio" name="purpose" id="fp-sale" value="sale"><label for="fp-sale">For sale</label>
+          <input type="radio" name="purpose" id="fp-rent" value="rent"><label for="fp-rent">For rent</label>
+        </div>
+        <select name="location" aria-label="Location">
+          <option value="">All locations</option>
+          <option value="karen">Karen</option>
+          <option value="kilimani">Kilimani</option>
+          <option value="westlands">Westlands</option>
+          <option value="kileleshwa">Kileleshwa</option>
+          <option value="syokimau">Syokimau</option>
+          <option value="ruaka">Ruaka</option>
+        </select>
+        <select name="type" aria-label="Property type">
+          <option value="">All types</option>
+          <option value="house">Houses</option>
+          <option value="apartment">Apartments</option>
+          <option value="land">Land</option>
+        </select>
+      </form>
+
+      <div class="cards-grid" data-listings>
+        <article class="card dish-card reveal" data-listing data-purpose="sale" data-location="karen" data-type="house">
+          <div class="dish-media" style="--h:205"><span class="dish-badge sale">For sale</span><svg class="i"><use href="#i-home"/></svg></div>
+          <div class="dish-body">
+            <h3>4-bedroom villa with garden</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-pin"/></svg> Karen, Nairobi</p>
+            <div class="specs"><span><svg class="i"><use href="#i-bed"/></svg> 4 beds</span><span><svg class="i"><use href="#i-bath"/></svg> 4 baths</span><span><svg class="i"><use href="#i-area"/></svg> 450 m²</span></div>
+            <div class="dish-foot"><span class="dish-price">KES 68M</span><a href="#contact" class="link-arrow" data-plan="4-bedroom villa in Karen (KES 68M)" data-plan-word="" data-plan-option="Buy a property">Enquire <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-purpose="rent" data-location="kilimani" data-type="apartment">
+          <div class="dish-media" style="--h:32"><span class="dish-badge rent">For rent</span><svg class="i"><use href="#i-building"/></svg></div>
+          <div class="dish-body">
+            <h3>2-bedroom apartment with gym</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-pin"/></svg> Kilimani, Nairobi</p>
+            <div class="specs"><span><svg class="i"><use href="#i-bed"/></svg> 2 beds</span><span><svg class="i"><use href="#i-bath"/></svg> 2 baths</span><span><svg class="i"><use href="#i-area"/></svg> 110 m²</span></div>
+            <div class="dish-foot"><span class="dish-price">KES 95,000 <small>/ month</small></span><a href="#contact" class="link-arrow" data-plan="2-bedroom apartment in Kilimani (KES 95,000/month)" data-plan-word="" data-plan-option="Rent a property">Enquire <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-purpose="sale" data-location="westlands" data-type="apartment">
+          <div class="dish-media" style="--h:215"><span class="dish-badge sale">For sale</span><svg class="i"><use href="#i-building"/></svg></div>
+          <div class="dish-body">
+            <h3>3-bedroom apartment, city views</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-pin"/></svg> Westlands, Nairobi</p>
+            <div class="specs"><span><svg class="i"><use href="#i-bed"/></svg> 3 beds</span><span><svg class="i"><use href="#i-bath"/></svg> 3 baths</span><span><svg class="i"><use href="#i-area"/></svg> 160 m²</span></div>
+            <div class="dish-foot"><span class="dish-price">KES 18.5M</span><a href="#contact" class="link-arrow" data-plan="3-bedroom apartment in Westlands (KES 18.5M)" data-plan-word="" data-plan-option="Buy a property">Enquire <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-purpose="sale" data-location="syokimau" data-type="house">
+          <div class="dish-media" style="--h:195"><span class="dish-badge sale">For sale</span><svg class="i"><use href="#i-home"/></svg></div>
+          <div class="dish-body">
+            <h3>3-bedroom townhouse, gated</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-pin"/></svg> Syokimau, Machakos</p>
+            <div class="specs"><span><svg class="i"><use href="#i-bed"/></svg> 3 beds</span><span><svg class="i"><use href="#i-bath"/></svg> 2 baths</span><span><svg class="i"><use href="#i-area"/></svg> 180 m²</span></div>
+            <div class="dish-foot"><span class="dish-price">KES 11.8M</span><a href="#contact" class="link-arrow" data-plan="3-bedroom townhouse in Syokimau (KES 11.8M)" data-plan-word="" data-plan-option="Buy a property">Enquire <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-purpose="sale" data-location="ruaka" data-type="land">
+          <div class="dish-media" style="--h:135"><span class="dish-badge sale">For sale</span><svg class="i"><use href="#i-map"/></svg></div>
+          <div class="dish-body">
+            <h3>1/8-acre residential plot</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-pin"/></svg> Ruaka, Kiambu</p>
+            <div class="specs"><span><svg class="i"><use href="#i-area"/></svg> 505 m²</span><span><svg class="i"><use href="#i-clipboard"/></svg> Ready title</span><span><svg class="i"><use href="#i-check"/></svg> Water &amp; power</span></div>
+            <div class="dish-foot"><span class="dish-price">KES 4.2M</span><a href="#contact" class="link-arrow" data-plan="1/8-acre plot in Ruaka (KES 4.2M)" data-plan-word="" data-plan-option="Buy a property">Enquire <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-purpose="rent" data-location="kileleshwa" data-type="apartment">
+          <div class="dish-media" style="--h:24"><span class="dish-badge rent">For rent</span><svg class="i"><use href="#i-key"/></svg></div>
+          <div class="dish-body">
+            <h3>Furnished 1-bedroom apartment</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-pin"/></svg> Kileleshwa, Nairobi</p>
+            <div class="specs"><span><svg class="i"><use href="#i-bed"/></svg> 1 bed</span><span><svg class="i"><use href="#i-bath"/></svg> 1 bath</span><span><svg class="i"><use href="#i-area"/></svg> 65 m²</span></div>
+            <div class="dish-foot"><span class="dish-price">KES 65,000 <small>/ month</small></span><a href="#contact" class="link-arrow" data-plan="furnished 1-bedroom in Kileleshwa (KES 65,000/month)" data-plan-word="" data-plan-option="Rent a property">Enquire <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" data-listings-empty hidden>No properties match your search yet. <button type="button" data-filter-reset>Show all properties</button> or <a href="#contact">tell us what you're looking for</a>.</p>
+    </div>
+  </section>
+
+  <!-- ======================= SERVICES ======================= -->
+  <section class="section" id="services">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">What we do</p>
+        <h2>Property services, start to finish</h2>
+        <p>Buying your first home, letting out an apartment or investing from abroad, we handle the details.</p>
+      </header>
+
+      <div class="cards-grid">
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-home"/></svg></span>
+          <h3>Buy a home</h3>
+          <p>Shortlists that match your budget, accompanied viewings, price negotiation and a lawyer-led transfer.</p>
+          <a href="#listings" class="link-arrow">Browse homes <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-key"/></svg></span>
+          <h3>Rent a property</h3>
+          <p>Verified rentals with clear terms, fair deposits and no hidden "viewing fees". Ever.</p>
+          <a href="#listings" class="link-arrow">See rentals <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-trend"/></svg></span>
+          <h3>Sell or let your property</h3>
+          <p>Professional photos, marketing to our buyer list and serious, pre-qualified enquiries only.</p>
+          <a href="#contact" class="link-arrow">List with us <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-building"/></svg></span>
+          <h3>Property management</h3>
+          <p>Tenant screening, rent collection by M-Pesa, maintenance and monthly statements for landlords.</p>
+          <a href="#contact" class="link-arrow">Talk to us <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-clipboard"/></svg></span>
+          <h3>Valuation &amp; due diligence</h3>
+          <p>Market valuations, land searches and document checks before you commit a single shilling.</p>
+          <a href="#contact" class="link-arrow">Get a valuation <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-globe"/></svg></span>
+          <h3>Diaspora investors</h3>
+          <p>Video viewings, regular site updates and a trusted local team so you can invest from anywhere.</p>
+          <a href="#contact" class="link-arrow">Invest from abroad <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= NEIGHBOURHOODS ======================= -->
+  <!-- Clicking a tile filters the listings: data-filter-set="location=karen".
+       Swap a tile's <svg> for <img src="…" alt="…"> to use a photo. -->
+  <section class="section section-alt" id="areas">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Neighbourhoods</p>
+        <h2>Explore popular areas</h2>
+        <p>Click an area to see what's available there.</p>
+      </header>
+
+      <div class="gallery reveal">
+        <a href="#listings" class="gallery-item tall" style="--h:205" data-filter-set="location=karen&amp;purpose=&amp;type="><svg class="i"><use href="#i-home"/></svg><span class="figcap"><strong>Karen</strong><small>Leafy family homes</small></span></a>
+        <a href="#listings" class="gallery-item" style="--h:30" data-filter-set="location=westlands&amp;purpose=&amp;type="><svg class="i"><use href="#i-building"/></svg><span class="figcap"><strong>Westlands</strong><small>City living</small></span></a>
+        <a href="#listings" class="gallery-item" style="--h:195" data-filter-set="location=kilimani&amp;purpose=&amp;type="><svg class="i"><use href="#i-building"/></svg><span class="figcap"><strong>Kilimani</strong><small>Apartments near everything</small></span></a>
+        <a href="#listings" class="gallery-item wide" style="--h:140" data-filter-set="location=ruaka&amp;purpose=&amp;type="><svg class="i"><use href="#i-map"/></svg><span class="figcap"><strong>Ruaka</strong><small>Plots &amp; growing suburbs</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT ======================= -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="../assets/img/realestate/about.svg" alt="" width="520" height="440">
+        <div class="badge-card">
+          <strong>12</strong>
+          <span>years of trusted<br>property advice</span>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="eyebrow">Why Makazi</p>
+        <h2>Property deals done properly</h2>
+        <p>Buying or renting is one of the biggest decisions you'll make. Since 2014 we've helped more than a thousand families and investors find the right property, safely. We check every document, tell you the real price, and stay with you until you have the keys.</p>
+
+        <ul class="check-list">
+          <li><svg class="i"><use href="#i-shield"/></svg> Registered estate agents</li>
+          <li><svg class="i"><use href="#i-clipboard"/></svg> Land searches and title checks on every sale</li>
+          <li><svg class="i"><use href="#i-users"/></svg> One dedicated agent from first viewing to handover</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= MORTGAGE CALCULATOR ======================= -->
+  <section class="section section-alt" id="mortgage">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Plan your budget</p>
+        <h2>Mortgage calculator</h2>
+        <p>Estimate your monthly repayment. Rates vary by lender, so ask us to connect you with a mortgage adviser.</p>
+      </header>
+
+      <div class="calc reveal" data-mortgage>
+        <div class="calc-inputs card">
+          <div class="field">
+            <label for="m-price">Property price (KES)</label>
+            <input id="m-price" name="price" type="number" min="0" step="100000" value="12000000">
+          </div>
+          <div class="field">
+            <label for="m-deposit">Deposit <output data-out="deposit-pct">10%</output></label>
+            <input id="m-deposit" name="deposit" type="range" min="0" max="50" step="5" value="10">
+          </div>
+          <div class="field">
+            <label for="m-rate">Interest rate <output data-out="rate-pct">13.5%</output></label>
+            <input id="m-rate" name="rate" type="range" min="5" max="20" step="0.25" value="13.5">
+          </div>
+          <div class="field">
+            <label for="m-years">Loan term <output data-out="years-n">20 years</output></label>
+            <input id="m-years" name="years" type="range" min="5" max="25" step="1" value="20">
+          </div>
+        </div>
+        <div class="calc-result" aria-live="polite">
+          <div>
+            <small>Estimated monthly repayment</small>
+            <div class="big" data-out="monthly">KES 0</div>
+          </div>
+          <dl>
+            <div><dt>Deposit</dt><dd data-out="deposit">KES 0</dd></div>
+            <div><dt>Loan amount</dt><dd data-out="loan">KES 0</dd></div>
+            <div><dt>Total interest</dt><dd data-out="interest">KES 0</dd></div>
+          </dl>
+          <small>An estimate only. It excludes insurance, legal fees and stamp duty, and is not a loan offer.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CTA BAND ======================= -->
+  <section class="cta-band" style="padding-top:4rem">
+    <div class="container cta-inner reveal">
+      <div>
+        <h2>Thinking of selling?</h2>
+        <p>Get a free, no-obligation valuation from a local expert within 48 hours.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#contact" class="btn btn-light btn-lg" data-plan="free property valuation" data-plan-word="" data-plan-option="Sell my property / free valuation"><svg class="i"><use href="#i-trend"/></svg> Free valuation</a>
+        <a href="https://wa.me/254700000000?text=Hi%20Makazi%20Homes%2C%20I%27d%20like%20to%20sell%20my%20property" class="btn btn-outline-light btn-lg" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg> WhatsApp an agent</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TEAM ======================= -->
+  <section class="section" id="team">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Our agents</p>
+        <h2>Local experts on your side</h2>
+        <p>Each agent knows their neighbourhoods street by street.</p>
+      </header>
+      <!-- To use photos instead of initials, replace a
+           <span class="avatar" ...>DN</span> with
+           <img class="avatar" src="../assets/img/team/daniel.jpg" alt="Daniel Njoroge" width="112" height="112"> -->
+
+      <div class="team-grid">
+        <article class="member reveal">
+          <span class="avatar" style="--hue:212" aria-hidden="true">DN</span>
+          <h3>Daniel Njoroge</h3>
+          <p class="role">Founder &amp; Principal Agent</p>
+          <p class="availability"><svg class="i"><use href="#i-pin"/></svg> Karen &amp; Langata</p>
+          <div class="socials">
+            <a href="tel:+254700000000" aria-label="Call Daniel"><svg class="i"><use href="#i-phone"/></svg></a>
+            <a href="#" aria-label="Daniel on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:40" aria-hidden="true">LW</span>
+          <h3>Lilian Wairimu</h3>
+          <p class="role">Sales Agent</p>
+          <p class="availability"><svg class="i"><use href="#i-pin"/></svg> Westlands &amp; Kilimani</p>
+          <div class="socials">
+            <a href="tel:+254700000000" aria-label="Call Lilian"><svg class="i"><use href="#i-phone"/></svg></a>
+            <a href="#" aria-label="Lilian on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:170" aria-hidden="true">HO</span>
+          <h3>Hassan Omar</h3>
+          <p class="role">Lettings &amp; Property Manager</p>
+          <p class="availability"><svg class="i"><use href="#i-pin"/></svg> Kileleshwa &amp; Lavington</p>
+          <div class="socials">
+            <a href="tel:+254700000000" aria-label="Call Hassan"><svg class="i"><use href="#i-phone"/></svg></a>
+            <a href="#" aria-label="Hassan on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:330" aria-hidden="true">CA</span>
+          <h3>Cynthia Achieng</h3>
+          <p class="role">Land &amp; Diaspora Desk</p>
+          <p class="availability"><svg class="i"><use href="#i-pin"/></svg> Ruaka &amp; Syokimau</p>
+          <div class="socials">
+            <a href="tel:+254700000000" aria-label="Call Cynthia"><svg class="i"><use href="#i-phone"/></svg></a>
+            <a href="#" aria-label="Cynthia on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TESTIMONIALS ======================= -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Client stories</p>
+        <h2>Keys handed over, happily</h2>
+      </header>
+
+      <div class="cards-grid cards-3">
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“I bought a plot from the UK without flying home once. Cynthia sent video updates of every step and the title was in my name in eight weeks.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:330" aria-hidden="true">MK</span><span><strong>Moses K.</strong><small>Diaspora investor, London</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“They found us a tenant in nine days and rent arrives on the 5th every month, with a statement. Managing my apartments is finally stress-free.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:170" aria-hidden="true">JW</span><span><strong>Jane W.</strong><small>Landlord, Kileleshwa</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“Our first home! Daniel talked us out of a house with a messy title and found us a better one in Syokimau for less.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:212" aria-hidden="true">KO</span><span><strong>Kevin &amp; Ann O.</strong><small>First-time buyers</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FAQ ======================= -->
+  <section class="section" id="faq">
+    <div class="container faq-wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Buying &amp; renting, explained</h2>
+      </header>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>Do you charge buyers or tenants a fee?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>No. Our commission is paid by the seller or landlord. We never charge viewing or registration fees, so be wary of anyone who asks for one.</p>
+        </details>
+        <details>
+          <summary>How do you check that a property is genuine?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>For every sale we do an official land search, confirm the owner's identity and check rates and land rent before listing. We also recommend that you use your own advocate for the transfer.</p>
+        </details>
+        <details>
+          <summary>Can I buy from outside Kenya?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Yes. Our diaspora desk arranges video viewings, works with your advocate and sends regular updates. Payments always go to the advocate's client account or the seller's verified account, never to an agent.</p>
+        </details>
+        <details>
+          <summary>What costs should I budget for besides the price?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Typically stamp duty, legal fees, valuation and registration fees. For rentals, expect a deposit (usually one to two months' rent) plus the first month's rent. We'll give you a full estimate upfront.</p>
+        </details>
+        <details>
+          <summary>How long does it take to sell my property?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Well-priced homes in popular areas often sell within one to three months. We'll give you an honest valuation so your home doesn't sit on the market.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CONTACT ======================= -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Book a viewing or ask us anything</h2>
+        <p>Tell us what you're looking for and an agent will call you back, usually within the hour during office hours.</p>
+
+        <ul class="info-list">
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-pin"/></svg></span><div><strong>Office</strong><span>5th Floor, Example Towers, Argwings Kodhek Rd, Kilimani</span></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-phone"/></svg></span><div><strong>Call or WhatsApp</strong><a href="tel:+254700000000">+254 700 000 000</a></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-mail"/></svg></span><div><strong>Email</strong><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></div></li>
+        </ul>
+
+        <!-- Opening hours. data-day lists the weekdays each row covers (0 = Sunday … 6 = Saturday); today's row is highlighted automatically. -->
+        <dl class="hours" data-hours>
+          <div data-day="1,2,3,4,5"><dt>Monday – Friday</dt><dd>08:30 – 17:30</dd></div>
+          <div data-day="6"><dt>Saturday</dt><dd>09:00 – 14:00</dd></div>
+          <div data-day="0"><dt>Sunday</dt><dd>Viewings by appointment</dd></div>
+        </dl>
+      </div>
+
+      <!--
+        ENQUIRY FORM
+        Option A: create a free form at https://formspree.io and replace
+        YOUR_FORM_ID below. Enquiries arrive in your email.
+        Option B: leave it as is — the form opens WhatsApp with the enquiry
+        pre-filled, sent to the number in data-whatsapp.
+        "Enquire" buttons on each property fill in the message for you.
+      -->
+      <form class="contact-form card reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-contact-form data-whatsapp="254700000000" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="07XX XXX XXX" pattern="[0-9+\s]{9,15}">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="optional">(optional)</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="service">I'm looking to</label>
+            <select id="service" name="interest">
+              <option>Buy a property</option>
+              <option>Rent a property</option>
+              <option>Sell my property / free valuation</option>
+              <option>Let out or manage my property</option>
+              <option>Invest from abroad</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="budget">Budget <span class="optional">(optional)</span></label>
+            <select id="budget" name="budget">
+              <option value="">Not sure yet</option>
+              <option>Rent under KES 50,000 / month</option>
+              <option>Rent KES 50,000 – 150,000 / month</option>
+              <option>Rent above KES 150,000 / month</option>
+              <option>Buy under KES 10M</option>
+              <option>Buy KES 10M – 30M</option>
+              <option>Buy above KES 30M</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="date">Preferred viewing date <span class="optional">(optional)</span></label>
+          <input id="date" name="date" type="date" data-min-today>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="3" required placeholder="Area, number of bedrooms, when you'd like to move…"></textarea>
+        </div>
+        <!-- Spam honeypot: keep hidden -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Send enquiry <svg class="i"><use href="#i-arrow"/></svg></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand">
+        <img src="../assets/img/realestate/logo.svg" alt="" width="38" height="38">
+        <span>Makazi <strong>Homes</strong></span>
+      </a>
+      <p>Homes, apartments and land for sale and rent across Nairobi and its suburbs.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+        <a href="#" aria-label="X"><svg class="i"><use href="#i-x-social"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Properties</h4>
+      <ul>
+        <li><a href="#listings" data-filter-set="purpose=sale&amp;location=&amp;type=">For sale</a></li>
+        <li><a href="#listings" data-filter-set="purpose=rent&amp;location=&amp;type=">For rent</a></li>
+        <li><a href="#listings" data-filter-set="type=land&amp;purpose=&amp;location=">Land &amp; plots</a></li>
+        <li><a href="#areas">Neighbourhoods</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#team">Our agents</a></li>
+        <li><a href="#mortgage">Mortgage calculator</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+        <li><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></li>
+        <li>Kilimani, Nairobi</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year>2026</span> Makazi Homes. All rights reserved.</p>
+    <p>Template by <a href="https://paulchai.co.ke" target="_blank" rel="noopener">Paul Chai</a></p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button — change the number (country code, no +) -->
+<a class="whatsapp-fab" href="https://wa.me/254700000000?text=Hi%20Makazi%20Homes%2C%20I%27m%20looking%20for%20a%20property" target="_blank" rel="noopener" aria-label="WhatsApp an agent">
+  <svg class="i"><use href="#i-chat"/></svg>
+</a>
+
+<button class="to-top" type="button" aria-label="Back to top" data-to-top>
+  <svg class="i"><use href="#i-up"/></svg>
+</button>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14365d"/>
+      <stop offset="1" stop-color="#2f7bbf"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6c873"/>
+      <stop offset="1" stop-color="#c9a23f"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="440" rx="24" fill="url(#bg)"/>
+  <circle cx="400" cy="100" r="44" fill="url(#gold)" opacity=".9"/>
+  <!-- skyline -->
+  <g fill="#0d2440" opacity=".55">
+    <rect x="20" y="210" width="60" height="230"/><rect x="90" y="170" width="50" height="270"/>
+    <rect x="150" y="230" width="70" height="210"/><rect x="330" y="190" width="56" height="250"/>
+    <rect x="396" y="240" width="60" height="200"/><rect x="462" y="200" width="40" height="240"/>
+  </g>
+  <g fill="#e9eef6">
+    <rect x="230" y="120" width="90" height="320" rx="4"/>
+  </g>
+  <g fill="#8cc1f0">
+    <rect x="244" y="140" width="18" height="22" rx="2"/><rect x="270" y="140" width="18" height="22" rx="2"/><rect x="296" y="140" width="12" height="22" rx="2"/>
+    <rect x="244" y="176" width="18" height="22" rx="2"/><rect x="270" y="176" width="18" height="22" rx="2"/><rect x="296" y="176" width="12" height="22" rx="2"/>
+    <rect x="244" y="212" width="18" height="22" rx="2"/><rect x="270" y="212" width="18" height="22" rx="2"/><rect x="296" y="212" width="12" height="22" rx="2"/>
+    <rect x="244" y="248" width="18" height="22" rx="2"/><rect x="270" y="248" width="18" height="22" rx="2"/><rect x="296" y="248" width="12" height="22" rx="2"/>
+    <rect x="244" y="284" width="18" height="22" rx="2"/><rect x="270" y="284" width="18" height="22" rx="2"/><rect x="296" y="284" width="12" height="22" rx="2"/>
+  </g>
+  <rect x="226" y="112" width="98" height="10" rx="3" fill="url(#gold)"/>
+  <g fill="#fff" opacity=".25">
+    <rect x="100" y="190" width="10" height="12"/><rect x="120" y="190" width="10" height="12"/>
+    <rect x="100" y="220" width="10" height="12"/><rect x="120" y="250" width="10" height="12"/>
+    <rect x="345" y="210" width="10" height="12"/><rect x="365" y="240" width="10" height="12"/>
+    <rect x="345" y="270" width="10" height="12"/>
+  </g>
+  <!-- key card -->
+  <g transform="translate(60 300)">
+    <rect width="170" height="100" rx="16" fill="#fff"/>
+    <circle cx="44" cy="50" r="20" fill="none" stroke="url(#gold)" stroke-width="8"/>
+    <path d="M64 50h80M128 50v16M112 50v12" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- sold badge -->
+  <g transform="translate(350 330)">
+    <rect width="130" height="64" rx="14" fill="#fff"/>
+    <circle cx="32" cy="32" r="16" fill="#16a34a"/>
+    <path d="m25 32 5 5 9-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="58" y="22" width="56" height="8" rx="4" fill="#111a27"/>
+    <rect x="58" y="36" width="38" height="6" rx="3" fill="#c4ccd8"/>
+  </g>
+</svg>

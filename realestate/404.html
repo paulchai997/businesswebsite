@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Makazi Homes</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/img/realestate/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/theme-realestate.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <style>
+    .nf { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 2rem; }
+    .nf-code { font-size: clamp(6rem, 22vw, 11rem); font-weight: 800; line-height: 1; letter-spacing: -.05em; margin: 0 0 1rem; }
+    .nf p { color: var(--muted); max-width: 420px; margin: 0 auto 2rem; }
+    .nf .brand { margin-bottom: 2.5rem; }
+  </style>
+</head>
+<body>
+  <main class="nf">
+    <div>
+      <a href="/" class="brand"><img src="/assets/img/realestate/logo.svg" alt="" width="38" height="38"><span>Makazi <strong>Homes</strong></span></a>
+      <p class="nf-code text-gradient">404</p>
+      <h1 style="font-size:1.8rem">This address doesn't exist</h1>
+      <p>The page you're looking for doesn't exist or has moved. Let's get you back to the listings.</p>
+      <a href="/" class="btn btn-primary btn-lg">Back to home</a>
+    </div>
+  </main>
+</body>
+</html>

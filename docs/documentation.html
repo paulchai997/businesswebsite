@@ -35,7 +35,7 @@
 <header><div>
   <h1>Biashara: documentation</h1>
   <p>Everything you need to turn this template into your own website. No coding experience needed.</p>
-  <p style="margin-top:.5rem">Covers all editions: <strong>Business</strong> (IT and services demo), <strong>Salon &amp; Beauty</strong>, <strong>Restaurant &amp; Café</strong> and <strong>Clinic &amp; Medical</strong>.</p>
+  <p style="margin-top:.5rem">Covers all editions: <strong>Business</strong> (IT and services demo), <strong>Salon &amp; Beauty</strong>, <strong>Restaurant &amp; Café</strong>, <strong>Clinic &amp; Medical</strong> and <strong>Real Estate</strong>.</p>
 </div></header>
 
 <div class="wrap">
@@ -54,7 +54,8 @@
     <a href="#salon">12. Salon edition extras</a>
     <a href="#restaurant">13. Restaurant edition extras</a>
     <a href="#clinic">14. Clinic edition extras</a>
-    <a href="#faq">15. Help &amp; support</a>
+    <a href="#realestate">15. Real estate edition extras</a>
+    <a href="#faq">16. Help &amp; support</a>
   </nav>
 
   <main>
@@ -74,6 +75,7 @@
       <tr><td><code>assets/css/theme-salon.css</code></td><td><em>Salon edition only.</em> Its colours and fonts. Change these instead of the ones in <code>style.css</code>.</td></tr>
       <tr><td><code>assets/css/theme-restaurant.css</code></td><td><em>Restaurant edition only.</em> Same idea, with the restaurant's colours and fonts.</td></tr>
       <tr><td><code>assets/css/theme-clinic.css</code></td><td><em>Clinic edition only.</em> The clinic's colours and fonts.</td></tr>
+      <tr><td><code>assets/css/theme-realestate.css</code></td><td><em>Real estate edition only.</em> The agency's colours and fonts.</td></tr>
       <tr><td><code>assets/js/main.js</code></td><td>Interactive features. You usually don't need to touch this.</td></tr>
       <tr><td><code>assets/img/</code></td><td>Logo, favicon and illustrations.</td></tr>
     </table>
@@ -82,13 +84,13 @@
     <p>Use your editor's <strong>Find &amp; Replace</strong> (<code>Ctrl + H</code> on Windows or <code>Cmd + Option + F</code> on Mac) across <code>index.html</code> and <code>404.html</code>:</p>
     <table>
       <tr><th>Find</th><th>Replace with</th></tr>
-      <tr><td><code>Kilele Tech</code>, <code>Kilele</code> / <code>Tech</code> (Business)<br><code>Zuri Beauty Lounge</code>, <code>Zuri</code> / <code>Beauty</code> (Salon)<br><code>Pilipili Kitchen</code>, <code>Pilipili</code> / <code>Kitchen</code> (Restaurant)<br><code>Afya Family Clinic</code>, <code>Afya</code> / <code>Clinic</code> (Clinic)</td><td>Your business name</td></tr>
+      <tr><td><code>Kilele Tech</code>, <code>Kilele</code> / <code>Tech</code> (Business)<br><code>Zuri Beauty Lounge</code>, <code>Zuri</code> / <code>Beauty</code> (Salon)<br><code>Pilipili Kitchen</code>, <code>Pilipili</code> / <code>Kitchen</code> (Restaurant)<br><code>Afya Family Clinic</code>, <code>Afya</code> / <code>Clinic</code> (Clinic)<br><code>Makazi Homes</code>, <code>Makazi</code> / <code>Homes</code> (Real estate)</td><td>Your business name</td></tr>
       <tr><td><code>254700000000</code></td><td>Your WhatsApp number: country code with no <code>+</code> or spaces, e.g. <code>254712345678</code></td></tr>
       <tr><td><code>+254 700 000 000</code></td><td>Your phone number as people should see it</td></tr>
       <tr><td><code>+254700000000</code></td><td>Your phone number for the "call" links</td></tr>
       <tr><td><code>hello@example.co.ke</code></td><td>Your email address</td></tr>
       <tr><td><code>https://www.example.co.ke/</code></td><td>Your website address</td></tr>
-      <tr><td><code>Moi Avenue</code>, <code>Mombasa</code>, <code>Example House</code> (Business)<br><code>Waiyaki Way</code>, <code>Westlands</code>, <code>Nairobi</code>, <code>Example Mall</code> (Salon)<br><code>Links Road</code>, <code>Nyali</code>, <code>Example Plaza</code> (Restaurant)<br><code>Oginga Odinga St</code>, <code>Milimani</code>, <code>Kisumu</code>, <code>Example Medical Plaza</code> (Clinic)</td><td>Your location</td></tr>
+      <tr><td><code>Moi Avenue</code>, <code>Mombasa</code>, <code>Example House</code> (Business)<br><code>Waiyaki Way</code>, <code>Westlands</code>, <code>Nairobi</code>, <code>Example Mall</code> (Salon)<br><code>Links Road</code>, <code>Nyali</code>, <code>Example Plaza</code> (Restaurant)<br><code>Oginga Odinga St</code>, <code>Milimani</code>, <code>Kisumu</code>, <code>Example Medical Plaza</code> (Clinic)<br><code>Argwings Kodhek Rd</code>, <code>Kilimani</code>, <code>Example Towers</code> (Real estate)</td><td>Your location</td></tr>
     </table>
     <ul class="checklist">
       <li>☐ Replace the logo (section 5)</li>
@@ -112,7 +114,7 @@
     <p>Change <code>--w:95%</code> and the percentage label above it.</p>
 
     <h2 id="colors">4. Colours &amp; fonts</h2>
-    <p>Open <code>assets/css/style.css</code> (Business), <code>assets/css/theme-salon.css</code> (Salon) <code>assets/css/theme-restaurant.css</code> (Restaurant) or <code>assets/css/theme-clinic.css</code> (Clinic). The first lines control the whole look:</p>
+    <p>Open <code>assets/css/style.css</code> (Business), <code>assets/css/theme-salon.css</code> (Salon) <code>assets/css/theme-restaurant.css</code> (Restaurant) <code>assets/css/theme-clinic.css</code> (Clinic) or <code>assets/css/theme-realestate.css</code> (Real estate). The first lines control the whole look:</p>
     <pre><code>:root {
   --brand: #1546d6;    /* main colour: buttons, links, headings accents */
   --brand-2: #0ea5e9;  /* second colour: used in gradients */
@@ -134,7 +136,7 @@
     <p>Dark colours are in the <code>[data-theme="dark"]</code> block. To remove dark mode completely, delete the <code>&lt;button ... data-theme-toggle&gt;</code> in <code>index.html</code>. Then change the line <code>if (!t) t = window.matchMedia(...)</code> in the <code>&lt;head&gt;</code> to <code>t = 'light';</code>.</p>
 
     <h2 id="logo">5. Logo &amp; images</h2>
-    <p>Replace <code>assets/img/logo.svg</code> and <code>assets/img/favicon.svg</code> (Salon and Restaurant: the same files inside <code>assets/img/salon/</code>, <code>assets/img/restaurant/</code> or <code>assets/img/clinic/</code>) with your own logo, keeping the same file names. A PNG works too: change the <code>src</code> to <code>logo.png</code>.</p>
+    <p>Replace <code>assets/img/logo.svg</code> and <code>assets/img/favicon.svg</code> (Salon and Restaurant: the same files inside <code>assets/img/salon/</code>, <code>assets/img/restaurant/</code>, <code>assets/img/clinic/</code> or <code>assets/img/realestate/</code>) with your own logo, keeping the same file names. A PNG works too: change the <code>src</code> to <code>logo.png</code>.</p>
     <p>The logo text sits next to the icon in the header and footer:</p>
     <pre><code>&lt;span&gt;Kilele&lt;strong&gt;Tech&lt;/strong&gt;&lt;/span&gt;</code></pre>
     <p>If your logo image already contains the name, delete that <code>&lt;span&gt;</code> and give the <code>&lt;img&gt;</code> a wider <code>width</code>.</p>
@@ -178,7 +180,7 @@
     <h2 id="icons">9. Icons</h2>
     <p>Icons are defined once at the top of <code>index.html</code> and used like this:</p>
     <pre><code>&lt;svg class="i"&gt;&lt;use href="#i-wrench"/&gt;&lt;/svg&gt;</code></pre>
-    <p>Business edition: <code>wrench, database, shield, monitor, wifi, cloud, check, arrow, phone, mail, pin, clock, chat, truck, star, plus, up, menu, x, sun, moon, facebook, instagram, linkedin, x-social</code>.<br>Salon edition adds: <code>scissors, sparkles, droplet, hand, palette, flower, heart, calendar, tiktok</code>.<br>Restaurant edition adds: <code>utensils, flame, fish, soup, coffee, leaf, cake, glass, bag, truck, users, calendar, tiktok</code>.<br>Clinic edition adds: <code>stethoscope, baby, heartpulse, flask, smile, pill, syringe, video, alert, clipboard, shield, card, users, calendar</code>.</p>
+    <p>Business edition: <code>wrench, database, shield, monitor, wifi, cloud, check, arrow, phone, mail, pin, clock, chat, truck, star, plus, up, menu, x, sun, moon, facebook, instagram, linkedin, x-social</code>.<br>Salon edition adds: <code>scissors, sparkles, droplet, hand, palette, flower, heart, calendar, tiktok</code>.<br>Restaurant edition adds: <code>utensils, flame, fish, soup, coffee, leaf, cake, glass, bag, truck, users, calendar, tiktok</code>.<br>Clinic edition adds: <code>stethoscope, baby, heartpulse, flask, smile, pill, syringe, video, alert, clipboard, shield, card, users, calendar</code>.<br>Real estate edition adds: <code>home, building, bed, bath, area, key, trend, search, map, calculator, globe, shield, clipboard, users, calendar</code>.</p>
     <p>To add more, find an icon on <a href="https://lucide.dev/icons">lucide.dev/icons</a> and copy its SVG. Then add a new <code>&lt;symbol id="i-yourname" viewBox="0 0 24 24"&gt;…paths…&lt;/symbol&gt;</code> inside the <code>&lt;defs&gt;</code>.</p>
 
     <h2 id="seo">10. SEO &amp; Google</h2>
@@ -277,7 +279,35 @@
     <p>The required consent checkbox records that the patient agreed to be contacted. Ticking it is required to send, and it isn't added to WhatsApp messages. Also add a privacy policy page explaining how you handle patient data, and link it from the footer.</p>
     <p class="tip">Before publishing, check that your website follows the advertising rules of your professional regulator. In Kenya, for example, the Kenya Medical Practitioners and Dentists Council restricts how medical services may be advertised. Replace all demo claims, reviews, numbers and doctor names with real, verifiable information.</p>
 
-    <h2 id="faq">15. Help &amp; support</h2>
+    <h2 id="realestate">15. Real estate edition extras</h2>
+    <p>The Real Estate edition reuses the card, gallery, hours and team components. It adds property search, listing filters and a mortgage calculator, all without a database. Each property is plain HTML that you copy and edit.</p>
+
+    <h3>Adding a property</h3>
+    <p>Copy one <code>&lt;article … data-listing&gt;</code> block inside the listings grid and edit it. Its three <code>data-</code> attributes drive the filters:</p>
+    <pre><code>&lt;article class="card dish-card reveal" data-listing
+         data-purpose="sale"        &lt;!-- sale or rent --&gt;
+         data-location="karen"      &lt;!-- must match an &lt;option value&gt; in the filters --&gt;
+         data-type="house"&gt;         &lt;!-- house, apartment or land --&gt;
+  &lt;div class="dish-media"&gt;
+    &lt;img src="assets/img/listings/karen-villa.jpg" alt="4-bedroom villa in Karen"&gt;
+    &lt;span class="dish-badge sale"&gt;For sale&lt;/span&gt;   &lt;!-- or class "dish-badge rent" --&gt;
+  &lt;/div&gt;
+  …
+&lt;/article&gt;</code></pre>
+    <p>Update the bedrooms, bathrooms and size in the <code>.specs</code> row, and the price in <code>.dish-price</code>. To mark a property as sold, change the badge text to "Sold" and remove the Enquire link, or delete the block.</p>
+
+    <h3>Search &amp; filters</h3>
+    <p>The hero search box and the filter bar above the listings are both forms with <code>data-listing-filter</code>. They stay in sync, and each field's <code>name</code> (<code>purpose</code>, <code>location</code>, <code>type</code>) matches the <code>data-</code> attribute of the same name on each property. To add a new area, add an <code>&lt;option value="lavington"&gt;Lavington&lt;/option&gt;</code> to <strong>both</strong> location lists and use <code>data-location="lavington"</code> on the properties there. You can add a whole new filter the same way, for example <code>name="beds"</code> with <code>data-beds="3"</code>. If nothing matches, a friendly "no properties match" message appears.</p>
+    <p>Any link can set filters and jump to the listings, like the neighbourhood tiles and the footer links do: <code>&lt;a href="#listings" data-filter-set="location=karen&amp;amp;purpose=&amp;amp;type="&gt;</code>. An empty value means "any".</p>
+
+    <h3>Enquire buttons</h3>
+    <p>Each property's Enquire link uses <code>data-plan="4-bedroom villa in Karen (KES 68M)"</code>. That text goes into the message as "I'm interested in the …". <code>data-plan-word=""</code> adds nothing after the name, and <code>data-plan-option="Buy a property"</code> picks that option in the "I'm looking to" list. Clicking another property replaces the earlier message, unless the visitor has typed their own.</p>
+
+    <h3>Mortgage calculator</h3>
+    <p>The calculator works out a standard monthly repayment from price, deposit, interest rate and term. Change the default values with the <code>value</code> on each input, and the slider ranges with <code>min</code>, <code>max</code> and <code>step</code>. Keep the "estimate only" note, and update the default interest rate to what lenders in your market currently offer.</p>
+    <p class="tip">Only describe yourself as registered or licensed if you are (in Kenya, with the Estate Agents Registration Board). Only list properties you're authorised to market, and replace all demo listings, prices and client stories with real ones before publishing.</p>
+
+    <h2 id="faq">16. Help &amp; support</h2>
     <p><strong>My changes don't show.</strong> Save the file, then hard-refresh the browser with <code>Ctrl + F5</code> (or <code>Cmd + Shift + R</code> on Mac).</p>
     <p><strong>The layout broke after an edit.</strong> You probably deleted a closing tag such as <code>&lt;/div&gt;</code>. Undo with <code>Ctrl + Z</code>, or compare with the original file.</p>
     <p><strong>Can I use this for a client?</strong> Yes. Check <code>LICENSE.txt</code> for which licence covers which use.</p>

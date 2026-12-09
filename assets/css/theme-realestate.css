@@ -1,0 +1,52 @@
+/* ==========================================================================
+   BIASHARA — Real Estate edition theme
+   Loaded after style.css. It only changes colours and fonts. Tweak these
+   values to restyle the real estate site; everything else comes from style.css.
+   ========================================================================== */
+:root {
+  --brand: #14365d;          /* deep navy */
+  --brand-2: #2f7bbf;        /* sky blue */
+  --accent: #c9a23f;         /* gold */
+  --brand-light: #8cc1f0;    /* brand shades used in dark mode */
+  --brand-2-light: #e6c873;
+
+  --bg-alt: #f5f6f8;
+  --border: #e2e6ec;
+  --muted: #5a6475;
+  --text: #111a27;
+
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --head-weight: 600;
+  --head-spacing: -.02em;
+  --radius: 14px;
+}
+
+[data-theme="dark"] {
+  --bg: #0a0f17;
+  --bg-alt: #0f1622;
+  --surface: #151e2d;
+  --text: #e9eef6;
+  --muted: #9aa7bb;
+  --border: #243246;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0a0f17;
+    --bg-alt: #0f1622;
+    --surface: #151e2d;
+    --text: #e9eef6;
+    --muted: #9aa7bb;
+    --border: #243246;
+  }
+}
+
+/* Gold accent for the second word of the logo */
+.brand { font-family: var(--font-head); font-weight: 500; letter-spacing: -.01em; }
+.brand strong { font-weight: 700; color: var(--accent) !important; }
+[data-theme="dark"] .text-gradient { background-image: linear-gradient(90deg, var(--brand-light), var(--brand-2-light)); }
+.stats dd, .price .amount, .badge-card strong, .step-num, .dish-price { font-family: var(--font-head); font-weight: 600; }
+.badge-card { background: var(--accent); color: #1a1205; }
+.site-footer { background: #070c14; }
+.footer-bottom { border-top-color: #1a2536; }
+.site-footer .socials a { border-color: #243246; }

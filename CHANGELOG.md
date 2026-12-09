@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.4.0 — 2026-12
+- New **Real Estate edition**: hero property search, buy/rent/location/type
+  filters with an empty state, listing cards with beds/baths/size, clickable
+  neighbourhood tiles, mortgage calculator, agents, enquiry form, real
+  estate theme and illustrations
+- New reusable components: listing filters (data-listing-filter,
+  data-filter-set), segmented pills, search card, mortgage calculator
+- Pre-fill buttons can now pick a specific option (data-plan-option) and
+  replace an earlier pre-filled message
+- Card footers line up at the bottom of each card
+- Packaging script builds a Real Estate ZIP and adds it to the bundle
+
 ## 2.3.0 — 2026-12
 - New **Clinic & Medical edition**: emergency notice bar, doctors with
   availability, tabbed fee list, health-check packages, insurance & payment

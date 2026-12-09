@@ -130,19 +130,28 @@
     });
   });
 
-  /* ---------- Plan buttons pre-fill the contact form ---------- */
+  /* ---------- Plan / property buttons pre-fill the contact form ----------
+     data-plan="Business"           name of the plan, package or property
+     data-plan-word="package"       word after the name ("" for none; default "plan")
+     data-plan-option="Buy"         option to pick in the #service select
+                                    (default: the first option mentioning plan/package) */
   document.querySelectorAll('[data-plan]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var select = document.getElementById('service');
       var msg = document.getElementById('message');
+      var wanted = btn.getAttribute('data-plan-option');
       if (select) {
-        Array.prototype.forEach.call(select.options, function (o) {
-          if (/plan|package/i.test(o.text)) select.value = o.value;
+        Array.prototype.some.call(select.options, function (o) {
+          var hit = wanted ? o.text === wanted : /plan|package/i.test(o.text);
+          if (hit) select.value = o.value;
+          return hit;
         });
       }
-      if (msg && !msg.value) {
-        msg.value = "Hi, I'm interested in the " + btn.getAttribute('data-plan') + ' ' +
-          (btn.getAttribute('data-plan-word') || 'plan') + '.';
+      // Fill the message if it's empty or still holds an earlier pre-filled text
+      if (msg && (!msg.value || msg.value === msg.getAttribute('data-prefilled'))) {
+        var word = btn.hasAttribute('data-plan-word') ? btn.getAttribute('data-plan-word') : 'plan';
+        msg.value = "Hi, I'm interested in the " + btn.getAttribute('data-plan') + (word ? ' ' + word : '') + '.';
+        msg.setAttribute('data-prefilled', msg.value);
       }
     });
   });
@@ -259,6 +268,94 @@
   document.querySelectorAll('[data-hours] [data-day]').forEach(function (row) {
     var days = row.getAttribute('data-day').split(',').map(Number); // 0 = Sunday
     if (days.indexOf(new Date().getDay()) !== -1) row.classList.add('today');
+  });
+
+  /* ---------- Listing filters (e.g. real estate search) ----------
+     Forms with data-listing-filter filter every item with data-listing.
+     A field named "type" matches an item's data-type (space-separated
+     values allowed); an empty value means "any". All filter forms on the
+     page stay in sync. Links with data-filter-set="location=karen" set a
+     filter and jump to the listings. */
+  var filterForms = Array.prototype.slice.call(document.querySelectorAll('[data-listing-filter]'));
+  function applyFilters(vals) {
+    filterForms.forEach(function (f) {
+      Object.keys(vals).forEach(function (k) { if (f.elements[k]) f.elements[k].value = vals[k]; });
+    });
+    document.querySelectorAll('[data-listings]').forEach(function (list) {
+      var shown = 0;
+      list.querySelectorAll('[data-listing]').forEach(function (item) {
+        var ok = Object.keys(vals).every(function (k) {
+          return !vals[k] || (item.getAttribute('data-' + k) || '').split(' ').indexOf(vals[k]) !== -1;
+        });
+        item.hidden = !ok;
+        if (ok) { shown++; item.classList.add('in'); }
+      });
+      var empty = document.querySelector('[data-listings-empty]');
+      if (empty) empty.hidden = shown > 0;
+    });
+  }
+  function formValues(f) {
+    var vals = {};
+    Array.prototype.forEach.call(f.elements, function (el) {
+      if (!el.name || el.type === 'submit') return;
+      if ((el.type === 'radio' || el.type === 'checkbox') && !el.checked) return;
+      vals[el.name] = el.value;
+    });
+    return vals;
+  }
+  function scrollToListings(f) {
+    var t = document.querySelector((f && f.getAttribute('data-scroll-to')) || '[data-listings]');
+    if (t) t.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+  }
+  filterForms.forEach(function (f) {
+    f.addEventListener('change', function () { applyFilters(formValues(f)); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      applyFilters(formValues(f));
+      scrollToListings(f);
+    });
+  });
+  document.querySelectorAll('[data-filter-set]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      var vals = filterForms.length ? formValues(filterForms[0]) : {};
+      link.getAttribute('data-filter-set').split('&').forEach(function (pair) {
+        var kv = pair.split('='); vals[kv[0]] = kv[1] || '';
+      });
+      applyFilters(vals);
+      scrollToListings(null);
+    });
+  });
+  document.querySelectorAll('[data-filter-reset]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var vals = filterForms.length ? formValues(filterForms[0]) : {};
+      Object.keys(vals).forEach(function (k) { vals[k] = ''; });
+      applyFilters(vals);
+    });
+  });
+
+  /* ---------- Mortgage / loan calculator ---------- */
+  document.querySelectorAll('[data-mortgage]').forEach(function (calc) {
+    var fmt = function (n) { return 'KES ' + Math.round(n).toLocaleString('en-US'); };
+    function update() {
+      var v = function (name) { return parseFloat(calc.querySelector('[name="' + name + '"]').value) || 0; };
+      var price = v('price'), depositPct = v('deposit'), rate = v('rate'), years = v('years');
+      var loan = Math.max(0, price * (1 - depositPct / 100));
+      var r = rate / 100 / 12, n = years * 12;
+      var monthly = n ? (r ? loan * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1) : loan / n) : 0;
+      var set = function (key, text) {
+        var el = calc.querySelector('[data-out="' + key + '"]'); if (el) el.textContent = text;
+      };
+      set('monthly', fmt(monthly));
+      set('loan', fmt(loan));
+      set('deposit', fmt(price - loan));
+      set('interest', fmt(monthly * n - loan));
+      set('deposit-pct', depositPct + '%');
+      set('rate-pct', rate + '%');
+      set('years-n', years + ' years');
+    }
+    calc.addEventListener('input', update);
+    update();
   });
 
   /* ---------- Footer year ---------- */
