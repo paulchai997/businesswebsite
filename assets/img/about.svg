@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" width="520" height="440">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1546d6"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#ffffff" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="520" height="440" rx="24" fill="url(#a)"/>
+  <rect width="520" height="440" rx="24" fill="url(#dots)"/>
+  <circle cx="440" cy="70" r="120" fill="#fff" opacity=".07"/>
+  <circle cx="60" cy="420" r="140" fill="#fff" opacity=".06"/>
+
+  <!-- monitor -->
+  <rect x="70" y="80" width="250" height="170" rx="14" fill="#0f1a3d"/>
+  <rect x="82" y="92" width="226" height="134" rx="6" fill="#16244f"/>
+  <rect x="180" y="250" width="30" height="34" fill="#cfd8ea"/>
+  <rect x="140" y="282" width="110" height="12" rx="6" fill="#cfd8ea"/>
+  <!-- code lines on screen -->
+  <rect x="98" y="110" width="60" height="8" rx="4" fill="#38bdf8"/>
+  <rect x="166" y="110" width="90" height="8" rx="4" fill="#33447a"/>
+  <rect x="112" y="128" width="110" height="8" rx="4" fill="#fbbf24"/>
+  <rect x="112" y="146" width="80" height="8" rx="4" fill="#33447a"/>
+  <rect x="200" y="146" width="60" height="8" rx="4" fill="#38bdf8"/>
+  <rect x="112" y="164" width="130" height="8" rx="4" fill="#33447a"/>
+  <rect x="98" y="182" width="50" height="8" rx="4" fill="#38bdf8"/>
+  <rect x="98" y="200" width="160" height="8" rx="4" fill="#22c55e"/>
+
+  <!-- checklist card -->
+  <g transform="translate(270 160)">
+    <rect width="190" height="190" rx="16" fill="#fff"/>
+    <rect x="20" y="22" width="90" height="10" rx="5" fill="#0f172a"/>
+    <g transform="translate(20 52)">
+      <circle cx="10" cy="10" r="10" fill="#16a34a"/>
+      <path d="m5 10 3.5 3.5L15 7" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="30" y="6" width="110" height="8" rx="4" fill="#cbd5e1"/>
+    </g>
+    <g transform="translate(20 86)">
+      <circle cx="10" cy="10" r="10" fill="#16a34a"/>
+      <path d="m5 10 3.5 3.5L15 7" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="30" y="6" width="90" height="8" rx="4" fill="#cbd5e1"/>
+    </g>
+    <g transform="translate(20 120)">
+      <circle cx="10" cy="10" r="10" fill="#16a34a"/>
+      <path d="m5 10 3.5 3.5L15 7" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="30" y="6" width="120" height="8" rx="4" fill="#cbd5e1"/>
+    </g>
+    <rect x="20" y="156" width="150" height="16" rx="8" fill="#1546d6"/>
+  </g>
+
+  <!-- phone -->
+  <g transform="translate(80 300)">
+    <rect width="70" height="110" rx="12" fill="#0f1a3d"/>
+    <rect x="6" y="10" width="58" height="88" rx="6" fill="#25d366"/>
+    <path d="M24 46a11 11 0 1 1 4.6 8.9L22 57l2-6.4A11 11 0 0 1 24 46Z" fill="#fff"/>
+  </g>
+  <!-- small stat pill -->
+  <g transform="translate(170 340)">
+    <rect width="150" height="56" rx="14" fill="#fff"/>
+    <circle cx="28" cy="28" r="14" fill="#fbbf24"/>
+    <rect x="52" y="17" width="72" height="9" rx="4.5" fill="#0f172a"/>
+    <rect x="52" y="32" width="50" height="7" rx="3.5" fill="#cbd5e1"/>
+  </g>
+</svg>

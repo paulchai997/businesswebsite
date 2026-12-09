@@ -1,0 +1,48 @@
+# Biashara — Business Website Template
+
+A modern, fast, one-page website template for small businesses, with prices in KES, WhatsApp contact and M-Pesa built in. The demo shows a fictional IT and computer-repair company. Swap the text, colours and logo to make it any service business: salon, clinic, law firm, cleaning company or agency.
+
+**By [Paul Chai](https://paulchai.co.ke)**
+
+## Features
+
+- Pure HTML, CSS and JavaScript: no frameworks or build step, and no jQuery or Bootstrap
+- Fully responsive (phone, tablet, desktop)
+- Light and dark mode: follows the visitor's device, with a toggle button
+- Recolour the whole site by changing two colour values
+- Contact form that works out of the box: it sends through WhatsApp, or by email once connected to Formspree (free)
+- Floating WhatsApp button and click-to-call links
+- Pricing table with a monthly/yearly toggle
+- Sections: hero, stats, services, about (with skill bars), 3-step process, call-to-action band, pricing, team, testimonials, FAQ, contact, footer
+- SEO ready: meta tags, social-sharing previews and Google `LocalBusiness` structured data
+- Accessible: semantic HTML, keyboard friendly, skip link, respects "reduced motion"
+- Scroll animations, animated counters, sticky header and back-to-top button
+- Custom 404 page
+- Original SVG graphics and icons, with no third-party image licences to worry about
+
+## Files
+
+```
+index.html               The website: all content lives here
+404.html                 "Page not found" page
+assets/css/style.css     All styles (theme colours at the top)
+assets/js/main.js        Menu, dark mode, animations, pricing toggle, form
+assets/img/              Logo, favicon and illustrations (SVG)
+docs/documentation.html  Step-by-step customisation guide. Start here
+LICENSE.txt              Licence terms
+```
+
+## Quick start
+
+1. Unzip and open `index.html` in your browser.
+2. Read `docs/documentation.html` and follow the checklist.
+3. Upload the folder to your host (cPanel, Netlify, Vercel, GitHub Pages and others all work).
+
+## Support
+
+Email or WhatsApp through [paulchai.co.ke](https://paulchai.co.ke).
+
+## Credits
+
+- Icons adapted from [Lucide](https://lucide.dev) (ISC Licence)
+- Font: [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) (SIL Open Font Licence)

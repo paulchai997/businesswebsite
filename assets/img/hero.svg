@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1546d6"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1a3d"/>
+      <stop offset="1" stop-color="#16244f"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe6f3"/>
+      <stop offset="1" stop-color="#b9c4da"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#1546d6"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <!-- backdrop blob -->
+  <path d="M90 120C140 30 300 10 400 60s150 150 110 250-170 130-280 110S20 340 30 250 40 210 90 120Z" fill="url(#bg)" opacity=".14"/>
+  <circle cx="470" cy="80" r="34" fill="#fbbf24" opacity=".9"/>
+  <circle cx="70" cy="370" r="18" fill="#0ea5e9" opacity=".5"/>
+  <!-- laptop screen -->
+  <rect x="110" y="95" width="340" height="215" rx="16" fill="#1e293b"/>
+  <rect x="122" y="107" width="316" height="191" rx="8" fill="url(#scr)"/>
+  <!-- screen UI -->
+  <rect x="138" y="122" width="90" height="10" rx="5" fill="#38bdf8"/>
+  <rect x="138" y="140" width="140" height="7" rx="3.5" fill="#33447a"/>
+  <rect x="380" y="120" width="42" height="14" rx="7" fill="#16a34a"/>
+  <rect x="138" y="166" width="130" height="112" rx="10" fill="#1b2a5a"/>
+  <rect x="152" y="238" width="16" height="28" rx="4" fill="url(#bar)"/>
+  <rect x="176" y="218" width="16" height="48" rx="4" fill="url(#bar)"/>
+  <rect x="200" y="196" width="16" height="70" rx="4" fill="url(#bar)"/>
+  <rect x="224" y="180" width="16" height="86" rx="4" fill="url(#bar)"/>
+  <rect x="282" y="166" width="140" height="50" rx="10" fill="#1b2a5a"/>
+  <circle cx="304" cy="191" r="12" fill="#16a34a"/>
+  <path d="m298 191 4.5 4.5 8-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="324" y="182" width="80" height="7" rx="3.5" fill="#cbd5f5"/>
+  <rect x="324" y="194" width="54" height="6" rx="3" fill="#33447a"/>
+  <rect x="282" y="228" width="140" height="50" rx="10" fill="#1b2a5a"/>
+  <circle cx="304" cy="253" r="12" fill="#0ea5e9"/>
+  <path d="M299 253h10M304 248v10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="324" y="244" width="72" height="7" rx="3.5" fill="#cbd5f5"/>
+  <rect x="324" y="256" width="46" height="6" rx="3" fill="#33447a"/>
+  <!-- laptop base -->
+  <path d="M70 310h420l-22 30a14 14 0 0 1-11 6H103a14 14 0 0 1-11-6Z" fill="url(#base)"/>
+  <rect x="245" y="310" width="70" height="8" rx="4" fill="#9aa8c4"/>
+  <!-- wrench -->
+  <g transform="translate(408 300) rotate(-35)">
+    <rect x="-8" y="0" width="16" height="110" rx="8" fill="#f59e0b"/>
+    <path d="M-24 -6a24 24 0 0 1 48 0v4H10v-20H-10v20h-14Z" fill="#f59e0b"/>
+  </g>
+  <!-- gear -->
+  <g transform="translate(120 360)" fill="#1546d6">
+    <circle r="26"/>
+    <g>
+      <rect x="-7" y="-38" width="14" height="16" rx="3"/>
+      <rect x="-7" y="22" width="14" height="16" rx="3"/>
+      <rect x="-38" y="-7" width="16" height="14" rx="3"/>
+      <rect x="22" y="-7" width="16" height="14" rx="3"/>
+      <g transform="rotate(45)">
+        <rect x="-7" y="-38" width="14" height="16" rx="3"/>
+        <rect x="-7" y="22" width="14" height="16" rx="3"/>
+        <rect x="-38" y="-7" width="16" height="14" rx="3"/>
+        <rect x="22" y="-7" width="16" height="14" rx="3"/>
+      </g>
+    </g>
+    <circle r="10" fill="#fff"/>
+  </g>
+</svg>

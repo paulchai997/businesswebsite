@@ -1,387 +1,608 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Business Website</title>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       BIASHARA — Business Website Template
+       Edit the values below first: title, description, URLs.
+       Full guide: docs/documentation.html
+       ============================================================ -->
+  <title>Kilele Tech — Computer Repair &amp; IT Support in Mombasa</title>
+  <meta name="description" content="Fast, honest computer repairs, data recovery and IT support for homes and businesses in Mombasa. Same-day service, M&#8209;Pesa accepted.">
+  <meta name="theme-color" content="#1546d6">
+  <link rel="canonical" href="https://www.example.co.ke/">
+
+  <!-- Social sharing (WhatsApp, Facebook, X, LinkedIn previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kilele Tech — Computer Repair &amp; IT Support">
+  <meta property="og:description" content="Same-day repairs, data recovery and business IT support in Mombasa.">
+  <meta property="og:url" content="https://www.example.co.ke/">
+  <meta property="og:image" content="https://www.example.co.ke/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (optional — remove these 3 lines to use system fonts only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Applies the saved light/dark theme before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Structured data: helps Google show your business details -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Kilele Tech",
+    "description": "Computer repair, data recovery and IT support.",
+    "url": "https://www.example.co.ke/",
+    "telephone": "+254700000000",
+    "email": "hello@example.co.ke",
+    "priceRange": "KES",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Moi Avenue",
+      "addressLocality": "Mombasa",
+      "addressCountry": "KE"
+    },
+    "openingHours": ["Mo-Fr 08:00-18:00", "Sa 09:00-14:00"]
+  }
+  </script>
 </head>
 <body>
-<!----NavigationBar----->
-<section id="nav-bar">
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-<a class="navbar-brand" href="#"><img src="images/logo.png"></a>
-<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-<span class="navbar-toggler-icon"></span>
-</button>
-<div class="collapse navbar-collapse" id="navbarNav">
-<ul class="navbar-nav ml-auto">
-<li class="nav-item">
-<a class="nav-link" href="#top">HOME</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#about">ABOUT US</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#services">SERVICES</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#team">OUR TEAM</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#price">PRICE PLANS</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#declarations">DECLARATIONS</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="#contact">CONTACT</a>
-</li>
-</ul>
-</div>
-</nav>	
-</section>
-<!------Slider----->
-<div id="slider">
-<div id="headerslider" class="carousel slide" data-ride="carousel">
-<ol class="carousel-indicators">
-<li data-target="#headerslider" data-slide-to="0" class="active"></li>
-<li data-target="#headerslider" data-slide-to="1"></li>
-<li data-target="#headerslider" data-slide-to="2"></li>
-</ol>
-<div class="carousel-inner">
-<div class="carousel-item active">
-<img src="images/caption.jpg" class="d-block img-fluid">
-<div class="carousel-caption">
-<h5>Welcome to The Computer Store</h5>
-</div>
-</div>
-<div class="carousel-item">
-<img src="images/caption1.jpg" class="d-block img-fluid">
-<div class="carousel-caption">
-<h5>Mombasa, Kenya</h5>
-</div>
-</div>
-<div class="carousel-item">
-<img src="images/caption2.jpg" class="d-block img-fluid">
-<div class="carousel-caption">
-<h5>Visit Now</h5>
-</div>
-</div>
-</div>
-<a class="carousel-control-prev" href="#headerslider" role="button" data-slide="prev">
-<span class="carousel-control-prev-icon" aria-hidden="true"></span>
-<span class="sr-only">Previous</span>
+
+<!-- Icon sprite (icons adapted from Lucide, ISC licence). Use: <svg class="i"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M12 20h.01M2 8.82a15 15 0 0 1 20 0M5 12.86a10 10 0 0 1 14 0M8.5 16.43a5 5 0 0 1 7 0"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-x-social" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Kilele Tech — home">
+      <img src="assets/img/logo.svg" alt="" width="36" height="36">
+      <span>Kilele<strong>Tech</strong></span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="i i-sun"><use href="#i-sun"/></svg>
+        <svg class="i i-moon"><use href="#i-moon"/></svg>
+      </button>
+      <a href="#contact" class="btn btn-primary btn-sm hide-sm">Book a repair</a>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-nav-toggle>
+        <svg class="i i-open"><use href="#i-menu"/></svg>
+        <svg class="i i-close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> Open today · Mombasa CBD</p>
+        <h1>Your computer fixed fast — <span class="text-gradient">done right the first time</span></h1>
+        <p class="lead">Repairs, data recovery and IT support for homes and businesses. Free diagnosis, clear quotes before any work, and pay by M&#8209;Pesa.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary btn-lg">Get a free quote <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a href="#services" class="btn btn-ghost btn-lg">See our services</a>
+        </div>
+        <ul class="hero-points">
+          <li><svg class="i"><use href="#i-check"/></svg> Same-day repairs</li>
+          <li><svg class="i"><use href="#i-check"/></svg> 90-day warranty</li>
+          <li><svg class="i"><use href="#i-check"/></svg> M&#8209;Pesa accepted</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <img src="assets/img/hero.svg" alt="" width="560" height="460">
+        <div class="float-card fc-1">
+          <span class="fc-icon"><svg class="i"><use href="#i-star"/></svg></span>
+          <div><strong>4.9 / 5</strong><small>from 300+ reviews</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <span class="fc-icon fc-green"><svg class="i"><use href="#i-check"/></svg></span>
+          <div><strong>Repair complete</strong><small>Ready for pickup</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="container">
+      <dl class="stats reveal">
+        <div><dt>Devices repaired</dt><dd data-count="5200" data-suffix="+">5,200+</dd></div>
+        <div><dt>Years in business</dt><dd data-count="8">8</dd></div>
+        <div><dt>Business clients</dt><dd data-count="140" data-suffix="+">140+</dd></div>
+        <div><dt>Avg. turnaround</dt><dd data-count="24" data-suffix="h">24h</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ======================= SERVICES ======================= -->
+  <section class="section" id="services">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">What we do</p>
+        <h2>Services that keep you working</h2>
+        <p>From a cracked laptop screen to a full office network, we handle it — with honest pricing and no jargon.</p>
+      </header>
+
+      <div class="cards-grid">
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-wrench"/></svg></span>
+          <h3>Laptop &amp; PC repairs</h3>
+          <p>Screens, keyboards, batteries, charging ports and motherboards for HP, Dell, Lenovo, Acer, ASUS, Apple and custom builds.</p>
+          <a href="#contact" class="link-arrow">Book a repair <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-database"/></svg></span>
+          <h3>Data recovery</h3>
+          <p>We recover photos, documents and business files from failed hard drives, SSDs, memory cards and flash drives.</p>
+          <a href="#contact" class="link-arrow">Recover my files <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-shield"/></svg></span>
+          <h3>Virus &amp; malware removal</h3>
+          <p>Slow computer and strange pop-ups? We clean it up, secure it, and set up antivirus that won't slow you down.</p>
+          <a href="#contact" class="link-arrow">Clean my PC <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-monitor"/></svg></span>
+          <h3>Software &amp; setup</h3>
+          <p>Windows and macOS installs, drivers, printers, Microsoft 365 and accounting software set up and working.</p>
+          <a href="#contact" class="link-arrow">Get set up <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-wifi"/></svg></span>
+          <h3>Networking &amp; Wi-Fi</h3>
+          <p>Reliable Wi-Fi coverage, structured cabling, CCTV and shared printers for offices, shops and homes.</p>
+          <a href="#contact" class="link-arrow">Plan my network <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-cloud"/></svg></span>
+          <h3>Backup &amp; business IT</h3>
+          <p>Automatic cloud backups, email on your own domain and monthly IT support plans for growing businesses.</p>
+          <a href="#pricing" class="link-arrow">See plans <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT ======================= -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="assets/img/about.svg" alt="" width="520" height="440">
+        <div class="badge-card">
+          <strong>8+</strong>
+          <span>years serving<br>the coast</span>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="eyebrow">About us</p>
+        <h2>Local technicians you can actually reach</h2>
+        <p>We started as a small repair desk and grew into a full IT partner for families, students and businesses. We explain the problem in plain language, quote before we start, and stand behind every repair.</p>
+
+        <div class="skills">
+          <div class="skill">
+            <div class="skill-top"><span>Hardware repairs</span><span>95%</span></div>
+            <div class="bar"><span style="--w:95%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span>Data recovery success</span><span>88%</span></div>
+            <div class="bar"><span style="--w:88%"></span></div>
+          </div>
+          <div class="skill">
+            <div class="skill-top"><span>Customer satisfaction</span><span>98%</span></div>
+            <div class="bar"><span style="--w:98%"></span></div>
+          </div>
+        </div>
+
+        <ul class="check-list">
+          <li><svg class="i"><use href="#i-check"/></svg> Free diagnosis on every device</li>
+          <li><svg class="i"><use href="#i-check"/></svg> Genuine parts and a 90-day warranty</li>
+          <li><svg class="i"><use href="#i-truck"/></svg> Pickup &amp; delivery within the city</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= PROCESS ======================= -->
+  <section class="section" id="process">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">How it works</p>
+        <h2>Fixed in three simple steps</h2>
+      </header>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">1</span>
+          <h3>Tell us the problem</h3>
+          <p>Call, WhatsApp or fill in the form. Drop the device off or we'll pick it up.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">2</span>
+          <h3>Get a clear quote</h3>
+          <p>We diagnose for free and send you the price. No work starts until you approve.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">3</span>
+          <h3>Back to work</h3>
+          <p>Most repairs are ready within 24 hours. Pay by M&#8209;Pesa, card or cash on collection.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ======================= CTA BAND ======================= -->
+  <section class="cta-band">
+    <div class="container cta-inner reveal">
+      <div>
+        <h2>Laptop won't turn on?</h2>
+        <p>Bring it in today — diagnosis is free and takes about 30 minutes.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="tel:+254700000000" class="btn btn-light btn-lg"><svg class="i"><use href="#i-phone"/></svg> Call now</a>
+        <a href="https://wa.me/254700000000?text=Hi%2C%20I%20need%20help%20with%20my%20computer" class="btn btn-outline-light btn-lg" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg> WhatsApp us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= PRICING ======================= -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Business plans</p>
+        <h2>Simple IT support plans</h2>
+        <p>Predictable monthly pricing for offices and shops. One-off repairs are quoted separately.</p>
+      </header>
+
+      <div class="billing-toggle reveal" role="group" aria-label="Billing period">
+        <button type="button" class="active" data-billing="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" data-billing="yearly" aria-pressed="false">Yearly <span class="save">Save 15%</span></button>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="price-card reveal">
+          <h3>Starter</h3>
+          <p class="price-desc">For home offices and freelancers.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount" data-monthly="2,500" data-yearly="25,500">2,500</span> <span class="per" data-monthly="/ month" data-yearly="/ year">/ month</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Up to 3 devices</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Remote support (weekdays)</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Antivirus included</li>
+            <li class="off"><svg class="i"><use href="#i-x"/></svg> On-site visits</li>
+            <li class="off"><svg class="i"><use href="#i-x"/></svg> Cloud backup</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost btn-block" data-plan="Starter">Choose Starter</a>
+        </article>
+
+        <article class="price-card featured reveal">
+          <span class="ribbon">Most popular</span>
+          <h3>Business</h3>
+          <p class="price-desc">For small teams that can't afford downtime.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount" data-monthly="7,500" data-yearly="76,500">7,500</span> <span class="per" data-monthly="/ month" data-yearly="/ year">/ month</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Up to 10 devices</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Remote + phone support</li>
+            <li><svg class="i"><use href="#i-check"/></svg> 2 on-site visits / month</li>
+            <li><svg class="i"><use href="#i-check"/></svg> 200 GB cloud backup</li>
+            <li class="off"><svg class="i"><use href="#i-x"/></svg> Dedicated technician</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-block" data-plan="Business">Choose Business</a>
+        </article>
+
+        <article class="price-card reveal">
+          <h3>Enterprise</h3>
+          <p class="price-desc">For larger offices and multiple branches.</p>
+          <p class="price"><span class="cur">KES</span> <span class="amount" data-monthly="18,000" data-yearly="183,600">18,000</span> <span class="per" data-monthly="/ month" data-yearly="/ year">/ month</span></p>
+          <ul>
+            <li><svg class="i"><use href="#i-check"/></svg> Unlimited devices</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Priority 24/7 support</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Unlimited on-site visits</li>
+            <li><svg class="i"><use href="#i-check"/></svg> 1 TB cloud backup</li>
+            <li><svg class="i"><use href="#i-check"/></svg> Dedicated technician</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost btn-block" data-plan="Enterprise">Choose Enterprise</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TEAM ======================= -->
+  <section class="section section-alt" id="team">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Our people</p>
+        <h2>Meet the team</h2>
+        <p>Experienced, certified technicians who treat your devices like their own.</p>
+      </header>
+      <!-- To use photos instead of initials, replace a
+           <span class="avatar" ...>AW</span> with
+           <img class="avatar" src="assets/img/team/amina.jpg" alt="Amina Wanjiru" width="112" height="112"> -->
+
+
+      <div class="team-grid">
+        <article class="member reveal">
+          <span class="avatar" style="--hue:220" aria-hidden="true">AW</span>
+          <h3>Amina Wanjiru</h3>
+          <p class="role">Founder &amp; Lead Technician</p>
+          <div class="socials">
+            <a href="#" aria-label="Amina on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+            <a href="#" aria-label="Amina on X"><svg class="i"><use href="#i-x-social"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:160" aria-hidden="true">BO</span>
+          <h3>Brian Otieno</h3>
+          <p class="role">Data Recovery Specialist</p>
+          <div class="socials">
+            <a href="#" aria-label="Brian on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+            <a href="#" aria-label="Brian on X"><svg class="i"><use href="#i-x-social"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:30" aria-hidden="true">FH</span>
+          <h3>Fatma Hassan</h3>
+          <p class="role">Customer Success</p>
+          <div class="socials">
+            <a href="#" aria-label="Fatma on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+            <a href="#" aria-label="Fatma on X"><svg class="i"><use href="#i-x-social"/></svg></a>
+          </div>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:280" aria-hidden="true">KM</span>
+          <h3>Kevin Mwangi</h3>
+          <p class="role">Network Engineer</p>
+          <div class="socials">
+            <a href="#" aria-label="Kevin on LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+            <a href="#" aria-label="Kevin on X"><svg class="i"><use href="#i-x-social"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TESTIMONIALS ======================= -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Reviews</p>
+        <h2>What our customers say</h2>
+      </header>
+
+      <div class="cards-grid cards-3">
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“My laptop died the night before a client presentation. They had it running by noon the next day and recovered every file.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:200" aria-hidden="true">JN</span><span><strong>Joyce N.</strong><small>Small business owner</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“We moved our office to their Business plan. The Wi-Fi finally works in every room and we haven't lost a day to IT problems since.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:340" aria-hidden="true">AM</span><span><strong>Ali M.</strong><small>Office manager</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <div class="stars" aria-label="5 out of 5 stars"><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg><svg class="i"><use href="#i-star"/></svg></div>
+          <blockquote>“Honest people. They told me the repair wasn't worth it and helped me pick a good replacement instead. I'll be back.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:100" aria-hidden="true">PK</span><span><strong>Peter K.</strong><small>University student</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FAQ ======================= -->
+  <section class="section section-alt" id="faq">
+    <div class="container faq-wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions, answered</h2>
+      </header>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>How much does a diagnosis cost?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Nothing. Diagnosis is free for walk-in devices. We'll tell you what's wrong and what it costs before any work begins.</p>
+        </details>
+        <details>
+          <summary>How long do repairs take?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Most software and common hardware repairs are done the same day. If a part must be ordered, it usually takes 2–4 working days.</p>
+        </details>
+        <details>
+          <summary>Which payment methods do you accept?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>M&#8209;Pesa, Visa and Mastercard, bank transfer and cash. Business plans can be invoiced monthly.</p>
+        </details>
+        <details>
+          <summary>Is my data safe with you?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Yes. We never open personal files unless you ask us to recover them, and we can sign a confidentiality agreement for business clients.</p>
+        </details>
+        <details>
+          <summary>Do you offer a warranty?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>All repairs carry a 90-day warranty on parts and labour. If the same fault comes back, we fix it free.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CONTACT ======================= -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's get you sorted</h2>
+        <p>Send us a message and we'll reply within one working hour. Prefer to talk? Call or WhatsApp us.</p>
+
+        <ul class="info-list">
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-pin"/></svg></span><div><strong>Visit us</strong><span>2nd Floor, Example House, Moi Avenue, Mombasa</span></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-phone"/></svg></span><div><strong>Call or WhatsApp</strong><a href="tel:+254700000000">+254 700 000 000</a></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-mail"/></svg></span><div><strong>Email</strong><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-clock"/></svg></span><div><strong>Opening hours</strong><span>Mon–Fri 8:00–18:00 · Sat 9:00–14:00</span></div></li>
+        </ul>
+      </div>
+
+      <!--
+        CONTACT FORM
+        Option A (recommended): create a free form at https://formspree.io,
+        then replace YOUR_FORM_ID in the action below. Messages arrive in your email.
+        Option B: leave it as is — the form opens WhatsApp with the message
+        pre-filled, sent to the number in data-whatsapp.
+      -->
+      <form class="contact-form card reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-contact-form data-whatsapp="254700000000" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="07XX XXX XXX" pattern="[0-9+\s]{9,15}">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="optional">(optional)</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="service">What do you need?</label>
+          <select id="service" name="service">
+            <option>Laptop / PC repair</option>
+            <option>Data recovery</option>
+            <option>Virus removal</option>
+            <option>Software &amp; setup</option>
+            <option>Networking &amp; Wi-Fi</option>
+            <option>Business IT plan</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Tell us about the device and the problem…"></textarea>
+        </div>
+        <!-- Spam honeypot: keep hidden -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Send message <svg class="i"><use href="#i-arrow"/></svg></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand">
+        <img src="assets/img/logo.svg" alt="" width="36" height="36">
+        <span>Kilele<strong>Tech</strong></span>
+      </a>
+      <p>Computer repairs, data recovery and business IT support on the Kenyan coast.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+        <a href="#" aria-label="X"><svg class="i"><use href="#i-x-social"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Repairs</a></li>
+        <li><a href="#services">Data recovery</a></li>
+        <li><a href="#services">Networking</a></li>
+        <li><a href="#pricing">Business plans</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <ul>
+        <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+        <li><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></li>
+        <li>Moi Avenue, Mombasa</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year>2026</span> Kilele Tech. All rights reserved.</p>
+    <p>Template by <a href="https://paulchai.co.ke" target="_blank" rel="noopener">Paul Chai</a></p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button — change the number (country code, no +) -->
+<a class="whatsapp-fab" href="https://wa.me/254700000000?text=Hi%2C%20I%27d%20like%20some%20help" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg class="i"><use href="#i-chat"/></svg>
 </a>
-<a class="carousel-control-next" href="#headerslider" role="button" data-slide="next">
-<span class="carousel-control-next-icon" aria-hidden="true"></span>
-<span class="sr-only">Next</span>
-</a>
-</div>
-</div>
-<!-------About----->
-<section id="about">
-<div class="container">
-<div class="row">
-<div class="col-md-6">
-<h1>About Us</h1>
-<div class="about-content">
-That Computer store provide an excellent level of service and support to all our customers. We believe in customer satisfaction and strive to succeed in this.The truth is that we understand how important a reliable computer is in this modern world, and we have all the tools required to provide just that.   </div>
-<button type="button" class="btn btn-primary">Read more>>	
+
+<button class="to-top" type="button" aria-label="Back to top" data-to-top>
+  <svg class="i"><use href="#i-up"/></svg>
 </button>
-</div>
-<div class="col-md-6 skills-bar">
-<p>Repairs</p>
-<div class="progress">
-<div class="progress-bar" style="width: 90%">90%</div>
-</div>
-<p>Data</p>
-<div class="progress">
-<div class="progress-bar" style="width: 85%">85%</div>
-</div>
-<p>Virus Removal</p>
-<div class="progress">
-<div class="progress-bar" style="width: 50%">50%</div>
-</div>
-<p>Software and Driver Installation</p>
-<div class="progress">
-<div class="progress-bar" style="width: 70%">70%</div>
-</div>				
-</div>
-</div>	
-</div>	
-</section>
-<!------Services----->
-<section id="services">
-<div class="container">
-<h1>Our Services</h1>
-<div class="row services">
-<div class="col-md-3 text-center">
-<div class="icon">
-<i class="fa fa-wrench"></i>
-</div>
-<h3>Repairs</h3>
-<p>We can service all types of computers such as Acer, Dell, HP, Compaq, Toshiba, NEC, ASUS, Custom Systems etc.</p>
-</div>
-<div class="col-md-3 text-center">
-<div class="icon">
-<i class="fa fa-file"></i>
-</div>
-<h3>Data</h3>
-<p>Our experienced staff members have tools that enable us to retrieve data from damaged storage devices (internal and external) and can replace the old one with a brand new hard drive while we're at it.</p>
-</div>
-<div class="col-md-3 text-center">
-<div class="icon">
-<i class="fa fa-shield"></i>
-</div>
-<h3>Virus Removal</h3>
-<p>If you notice that your internet experience is slow, with the occasional unprovoked pop-up window appearing - you could have a virus that is leaching your private information to the world! We offer a no mess virus removal service. Our technicians will discuss the best solution for your computer and also help you choose the best anti-virus solution for your computer.</p>
-</div>
-<div class="col-md-3 text-center">
-<div class="icon">
-<i class="fa fa-windows"></i>
-</div>
-<h3>S/W Installation</h3>
-<p>Installing your antivirus software and having issues configuring it? Is that printer being difficult and just can't talk to your computer? We can help! Our technicians are experienced in trouble shooting all of those frustrating issues so you can get on with using your computer.</p>
-</div>								
-</div>
-</div>
-</div>
-</section>
-<!----------Team Members--------->
-<section id="team">
-<div class="container">
-<h1>Our Team</h1>
-<div class="row">
-<div class="col-md-3 profile-pic text-center">
-<div class="img-box">
-<img src="images/ndoro.png" class="img-responsive">
-<ul>
-<a href="https://www.facebook.com/" target="_blank"><li><i class="fa fa-facebook"></i></li></a>
-<a href="https://www.twitter.com/" target="_blank"><li><i class="fa fa-twitter"></i></li></a>
-<a href="https://www.linkedin.com/" target="_blank"><li><i class="fa fa-linkedin"></i></li></a>
-</ul>
-</div>
-<h2>Evans Ndoro</h2>
-<h3>Founder /CEO</h3>
-<p>The overall aim of this business operations is to solve major technological problems that must be addressed in the foreseeable future</p>		
-</div>
-<div class="col-md-3 profile-pic text-center">
-<div class="img-box">
-<img src="images/katama.png" class="img-responsive">
-<ul>
-<a href="https://www.facebook.com/" target="_blank"><li><i class="fa fa-facebook"></i></li></a>
-<a href="https://www.twitter.com/" target="_blank"><li><i class="fa fa-twitter"></i></li></a>
-<a href="https://www.linkedin.com/" target="_blank"><li><i class="fa fa-linkedin"></i></li></a>
-</ul>
-</div>
-<h2>Gabriel Katama</h2>
-<h3>Business Head</h3>
-<p>It is rewarding to lead and work for a company with satisfied customers and employees who do an outstanding job every day.</p>		
-</div>
-<div class="col-md-3 profile-pic text-center">
-<div class="img-box">
-<img src="images/mkambe.png" class="img-responsive">
-<ul>
-<a href="https://www.facebook.com/" target="_blank"><li><i class="fa fa-facebook"></i></li></a>
-<a href="https://www.twitter.com/" target="_blank"><li><i class="fa fa-twitter"></i></li></a>
-<a href="https://www.linkedin.com/" target="_blank"><li><i class="fa fa-linkedin"></i></li></a>
-</ul>
-</div>
-<h2>Emily Mkambe</h2>
-<h3>Marketing Head</h3>
-<p>For a company such as TCS, which competes with some of the largest companies in the world, it is extremely important to have satisfied, long-standing customers.</p>		
-</div>
-<div class="col-md-3 profile-pic text-center">
-<div class="img-box">
-<img src="images/chai.png" class="img-responsive">
-<ul>
-<a href="https://www.facebook.com/" target="_blank"><li><i class="fa fa-facebook"></i></li></a>
-<a href="https://www.twitter.com/" target="_blank"><li><i class="fa fa-twitter"></i></li></a>
-<a href="https://www.linkedin.com/" target="_blank"><li><i class="fa fa-linkedin"></i></li></a>
-</ul>
-</div>
-<h2>Paul Chai</h2>
-<h3>IT Consultant</h3>
-<p>Our success in this area is confirmed by the recognition of TCS overall IT system </p>		
-</div>
-</div>	
-</div>
-</section>
-<!-----------Promo-------->
-<section id="Promo">
-<div class="container">
-<p>Get Computer Repairs & Data Recovery</p>
-<a href="#contact" class="btn btn-primary">Contact Us</a>
-</div>
-</section>
-<!----------Price Plans--------->
-<section id="price">
-<div class="container">
-<h1>Price Plans</h1>
-<div class="row">
-<div class="col-md-3">
-<div class="single-price">
-<div class="price-head">
-<h2>Free</h2>
-<p>Kshs0/<span>month</span></p>
-</div>
-<div class="price-content">
-<ul>
-<li><i class="fa fa-check-circle"></i>5GB Space</li>
-<li><i class="fa fa-check-circle"></i>10GB Bandwidth</li>
-<li><i class="fa fa-times-circle"></i>15 Email Account</li>
-<li><i class="fa fa-times-circle"></i>Unlimitted Domain</li>
-<li><i class="fa fa-times-circle"></i>Unlimitted Support</li>
-</ul>
-</div>
-<div class="price-button">
-<a class="buy-btn" href="#">Join Free</a>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="single-price">
-<div class="price-head">
-<h2>Start Up</h2>
-<p>Kshs1000/<span>month</span></p>
-</div>
-<div class="price-content">
-<ul>
-<li><i class="fa fa-check-circle"></i>10GB Space</li>
-<li><i class="fa fa-check-circle"></i>100GB Bandwidth</li>
-<li><i class="fa fa-check-circle"></i>15 Email Account</li>
-<li><i class="fa fa-times-circle"></i>Unlimitted Domain</li>
-<li><i class="fa fa-times-circle"></i>Unlimitted Support</li>
-</ul>
-</div>
-<div class="price-button">
-<a class="buy-btn" href="#">Buy Now</a>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="single-price">
-<div class="price-head">
-<h2>Business</h2>
-<p>Kshs5000/<span>month</span></p>
-</div>
-<div class="price-content">
-<ul>
-<li><i class="fa fa-check-circle"></i>20GB Space</li>
-<li><i class="fa fa-check-circle"></i>200GB Bandwidth</li>
-<li><i class="fa fa-check-circle"></i>50 Email Account</li>
-<li><i class="fa fa-check-circle"></i>Unlimitted Domain</li>
-<li><i class="fa fa-times-circle"></i>Unlimitted Support</li>
-</ul>
-</div>
-<div class="price-button">
-<a class="buy-btn" href="#">Buy Now</a>
-</div>
-</div>
-</div>
-<div class="col-md-3">
-<div class="single-price">
-<div class="price-head">
-<h2>Advanced</h2>
-<p>Kshs10000/<span>month</span></p>
-</div>
-<div class="price-content">
-<ul>
-<li><i class="fa fa-check-circle"></i>50GB Space</li>
-<li><i class="fa fa-check-circle"></i>500 Bandwidth</li>
-<li><i class="fa fa-check-circle"></i>500 Email Account</li>
-<li><i class="fa fa-check-circle"></i>Unlimitted Domain</li>
-<li><i class="fa fa-check-circle"></i>Unlimitted Support</li>
-</ul>
-</div>
-<div class="price-button">
-<a class="buy-btn" href="#">Buy Now</a>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!----------Declarations-------->
-<section id="declarations">
-<div class="container">
-<h1>Declarations</h1>
-<p class="text-center">Subscribe TCStores YouTube Channel to watch more adverts.</p>
-<div class="row">
-<div class="col-md-4" text-center>
-<div class="profile">
-<img src="images/abuye.jpg" class="user">
-<div class="quote">As a result of tighter service planning, the cost of services offered in this company is down.</div>
-<h3>Abdukarim Abuu <span>Co-Founder at CCS</span></h3>
-</div>
-</div>
-<div class="col-md-4" text-center>
-<div class="profile">
-<img src="images/jimale.jpg" class="user">
-<div class="quote">As a result of having a dedicated marketing staff, the company riches out a vast geograpfical scoope.</div>
-<h3>Jimale Abukar <span>Manager at CCS</span></h3>
-</div>
-</div>
-<div class="col-md-4" text-center>
-<div class="profile">
-<img src="images/jaffar.jpg" class="user">
-<div class="quote">As a result of good programmers, TCStores takes the shortest response time possible with minimum budget.</div>
-<h3>Mohammed Jaffar <span>Founder / CEO at CCS</span></h3>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!------------Get in Touch-------->
-<section id="contact">
-<div class="container">
-<h1>Get In Touch</h1>
-<div class="row">
-<div class="col-md-6">
-<form class="Contact-form">
-<div class="form-group">
-<input type="text" class="form-control" placeholder="Your Name">
-</div>
-<div class="form-group">
-<input type="Number" class="form-control" placeholder="Phone no.">
-</div>
-<div class="form-group">
-<input type="email" class="form-control" placeholder="Email id">
-</div>
-<div class="form-group">
-<textarea class="form-control" rows="4" placeholder="Message"></textarea>
-</div>
-<button type="submit" class="btn btn-primary">SEND MESSAGE</button>
-</form>
-</div>
-<div class="col-md-6 contact-info">
-<div class="follow"><b>Address:</b><i class="fa fa-map-marker"></i>Mombasa, Kenya</div>
-<div class="follow"><b>Phone:</b><i class="fa fa-phone"></i>+254 716532887</div>
-<div class="follow"><b>Email:</b><i class="fa fa-envelope-o"></i>tcstores@gmail.com</div>
-<div class="follow"><label><b>Get Social:</b></label>
-<a href="https://www.facebook.com/" target="_blank"><i class="fa fa-facebook"></i></a>
-<a href="https://www.youtube.com/" target="_blank"><i class="fa fa-youtube-play"></i></a>
-<a href="https://www.twitter.com/" target="_blank"><i class="fa fa-twitter"></i></a>
-<a href="https://www.google.com/" target="_blank"><i class="fa fa-google-plus"></i></a>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!---------Footer------->
-<section id="footer">
-	<div class="container text-center">
-		<p>Made With<i class="fa fa-heart-o"></i>by Paul Chai</p>
-	</div>
-</section>
-<!----------Footer End----------->
-<script src="js/smooth-scroll.js"></script>
-<script>
-	var scroll = new SmoothScroll('a[href*="#"]');
-</script>
+
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

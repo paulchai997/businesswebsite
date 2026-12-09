@@ -1,0 +1,44 @@
+BIASHARA — BUSINESS WEBSITE TEMPLATE
+Licence Agreement
+Copyright (c) 2026 Paul Chai — https://paulchai.co.ke
+
+By purchasing, downloading or using this template you agree to these terms.
+
+1. STANDARD LICENCE (single use)
+   You may:
+   - Use the template to build ONE website, for yourself or for one client.
+   - Modify the code, text, colours and graphics in any way.
+   - Use the finished website for commercial purposes.
+
+2. EXTENDED LICENCE (multiple use)
+   Available separately. Lets you use the template for an unlimited number
+   of websites for yourself or your clients.
+
+3. YOU MAY NOT (under any licence)
+   - Resell, redistribute, sublicense or share the template files, modified
+     or not, as a template, theme, download or part of a website builder.
+   - Claim the original template as your own work.
+   - Upload the template files to any free or paid download site.
+
+4. ATTRIBUTION
+   The "Template by Paul Chai" credit in the footer is appreciated but not
+   required. You may remove it.
+
+5. THIRD-PARTY ASSETS
+   - Icons are adapted from Lucide (https://lucide.dev), ISC Licence.
+   - The Plus Jakarta Sans font is served by Google Fonts under the
+     SIL Open Font Licence.
+   - All illustrations, the demo logo and all demo text are original to
+     this template. Demo names, reviews, numbers and contact details are
+     fictional placeholders and must be replaced with your own before
+     publishing.
+
+6. NO WARRANTY
+   The template is provided "as is", without warranty of any kind. The
+   author is not liable for any damages arising from its use. You are
+   responsible for the content you publish, including compliance with the
+   Kenya Data Protection Act, 2019 or the laws that apply to you.
+
+7. REFUNDS
+   Because digital files cannot be returned, all sales are final unless the
+   template is faulty and cannot be fixed by support.

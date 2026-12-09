@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biashara Template — Documentation</title>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { --brand:#1546d6; --text:#0f172a; --muted:#55607a; --border:#e3e8f2; --bg-alt:#f5f7fb; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--text); }
+    .wrap { display:grid; grid-template-columns:240px 1fr; max-width:1100px; margin:0 auto; gap:3rem; padding:2rem 1.25rem 5rem; }
+    nav { position:sticky; top:1.5rem; align-self:start; }
+    nav a { display:block; color:var(--muted); text-decoration:none; padding:.3rem 0; font-size:.95rem; }
+    nav a:hover { color:var(--brand); }
+    header { background:linear-gradient(120deg,#1546d6,#0ea5e9); color:#fff; padding:3rem 1.25rem; }
+    header div { max-width:1100px; margin:0 auto; }
+    header h1 { margin:0 0 .25rem; font-size:2.2rem; }
+    header p { margin:0; opacity:.9; }
+    h2 { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--border); font-size:1.5rem; }
+    h2:first-child { margin-top:0; border:0; padding-top:0; }
+    h3 { font-size:1.1rem; margin-top:2rem; }
+    code { background:var(--bg-alt); border:1px solid var(--border); padding:.1em .4em; border-radius:6px; font-size:.88em; }
+    pre { background:#0f172a; color:#e2e8f0; padding:1rem 1.25rem; border-radius:10px; overflow:auto; font-size:.88rem; line-height:1.55; }
+    pre code { background:none; border:0; padding:0; color:inherit; }
+    table { border-collapse:collapse; width:100%; font-size:.95rem; }
+    th, td { text-align:left; padding:.6rem .75rem; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { background:var(--bg-alt); }
+    .tip { background:#eff6ff; border-left:4px solid var(--brand); padding:.85rem 1.1rem; border-radius:6px; }
+    .checklist li { margin:.35rem 0; }
+    @media (max-width:800px) { .wrap { grid-template-columns:1fr; } nav { position:static; } }
+  </style>
+</head>
+<body>
+<header><div>
+  <h1>Biashara: documentation</h1>
+  <p>Everything you need to turn this template into your own website. No coding experience needed.</p>
+</div></header>
+
+<div class="wrap">
+  <nav>
+    <a href="#start">1. Getting started</a>
+    <a href="#checklist">2. Launch checklist</a>
+    <a href="#text">3. Editing text</a>
+    <a href="#colors">4. Colours &amp; fonts</a>
+    <a href="#logo">5. Logo &amp; images</a>
+    <a href="#contact">6. Contact form &amp; WhatsApp</a>
+    <a href="#pricing">7. Pricing table</a>
+    <a href="#sections">8. Adding &amp; removing sections</a>
+    <a href="#icons">9. Icons</a>
+    <a href="#seo">10. SEO &amp; Google</a>
+    <a href="#hosting">11. Going live (hosting)</a>
+    <a href="#faq">12. Help &amp; support</a>
+  </nav>
+
+  <main>
+    <h2 id="start">1. Getting started</h2>
+    <p>You need two things:</p>
+    <ul>
+      <li>A <strong>web browser</strong> to preview (Chrome, Edge, Firefox or Safari).</li>
+      <li>A <strong>text editor</strong>. We recommend the free <a href="https://code.visualstudio.com">Visual Studio Code</a>. Notepad also works.</li>
+    </ul>
+    <p>Unzip the download, then double-click <code>index.html</code> to see the site. Open the same file in your editor to change it. Save, then refresh the browser to see your changes.</p>
+
+    <table>
+      <tr><th>File</th><th>What it is</th></tr>
+      <tr><td><code>index.html</code></td><td>The whole website: every heading, paragraph, price and link.</td></tr>
+      <tr><td><code>404.html</code></td><td>Shown when someone visits a page that doesn't exist.</td></tr>
+      <tr><td><code>assets/css/style.css</code></td><td>The design. Colours and fonts are at the very top.</td></tr>
+      <tr><td><code>assets/js/main.js</code></td><td>Interactive features. You usually don't need to touch this.</td></tr>
+      <tr><td><code>assets/img/</code></td><td>Logo, favicon and illustrations.</td></tr>
+    </table>
+
+    <h2 id="checklist">2. Launch checklist</h2>
+    <p>Use your editor's <strong>Find &amp; Replace</strong> (<code>Ctrl + H</code> on Windows or <code>Cmd + Option + F</code> on Mac) across <code>index.html</code> and <code>404.html</code>:</p>
+    <table>
+      <tr><th>Find</th><th>Replace with</th></tr>
+      <tr><td><code>Kilele Tech</code>, <code>Kilele</code> / <code>Tech</code></td><td>Your business name</td></tr>
+      <tr><td><code>254700000000</code></td><td>Your WhatsApp number: country code with no <code>+</code> or spaces, e.g. <code>254712345678</code></td></tr>
+      <tr><td><code>+254 700 000 000</code></td><td>Your phone number as people should see it</td></tr>
+      <tr><td><code>+254700000000</code></td><td>Your phone number for the "call" links</td></tr>
+      <tr><td><code>hello@example.co.ke</code></td><td>Your email address</td></tr>
+      <tr><td><code>https://www.example.co.ke/</code></td><td>Your website address</td></tr>
+      <tr><td><code>Moi Avenue</code>, <code>Mombasa</code>, <code>Example House</code></td><td>Your location</td></tr>
+    </table>
+    <ul class="checklist">
+      <li>☐ Replace the logo (section 5)</li>
+      <li>☐ Set your brand colours (section 4)</li>
+      <li>☐ Rewrite the services, about, team, testimonials and FAQ</li>
+      <li>☐ Update the stats (<code>data-count</code> numbers) and prices</li>
+      <li>☐ Connect the contact form (section 6)</li>
+      <li>☐ Add your social media links (search for <code>href="#" aria-label</code>)</li>
+      <li>☐ Update the title, description and opening hours in the <code>&lt;head&gt;</code> (section 10)</li>
+    </ul>
+
+    <h2 id="text">3. Editing text</h2>
+    <p>Every section of <code>index.html</code> starts with a clear banner comment such as:</p>
+    <pre><code>&lt;!-- ======================= SERVICES ======================= --&gt;</code></pre>
+    <p>Change the words between the tags and leave the tags themselves (<code>&lt;h3&gt;</code>, <code>&lt;p&gt;</code> and so on) in place. Use <code>&amp;amp;</code> to write an "&amp;" sign.</p>
+    <h3>Stats counters</h3>
+    <pre><code>&lt;dd data-count="5200" data-suffix="+"&gt;5,200+&lt;/dd&gt;</code></pre>
+    <p>The numbers count up from zero. Change <code>data-count</code> (the number), <code>data-suffix</code> (text after it) and the visible text to match.</p>
+    <h3>Skill bars</h3>
+    <pre><code>&lt;div class="bar"&gt;&lt;span style="--w:95%"&gt;&lt;/span&gt;&lt;/div&gt;</code></pre>
+    <p>Change <code>--w:95%</code> and the percentage label above it.</p>
+
+    <h2 id="colors">4. Colours &amp; fonts</h2>
+    <p>Open <code>assets/css/style.css</code>. The first lines control the whole look:</p>
+    <pre><code>:root {
+  --brand: #1546d6;    /* main colour: buttons, links, headings accents */
+  --brand-2: #0ea5e9;  /* second colour: used in gradients */
+  --accent: #f59e0b;   /* stars and small highlights */
+  --radius: 16px;      /* corner roundness: 0px for sharp, 24px for very round */
+}</code></pre>
+    <p>Pick colours at <a href="https://coolors.co">coolors.co</a> or <a href="https://htmlcolorcodes.com">htmlcolorcodes.com</a>. Some ready-made pairs:</p>
+    <table>
+      <tr><th>Style</th><th><code>--brand</code></th><th><code>--brand-2</code></th></tr>
+      <tr><td>Safari green</td><td><code>#047857</code></td><td><code>#10b981</code></td></tr>
+      <tr><td>Sunset orange</td><td><code>#c2410c</code></td><td><code>#f59e0b</code></td></tr>
+      <tr><td>Royal purple</td><td><code>#6d28d9</code></td><td><code>#ec4899</code></td></tr>
+      <tr><td>Corporate navy</td><td><code>#1e3a8a</code></td><td><code>#3b82f6</code></td></tr>
+    </table>
+    <p>The illustrations in <code>assets/img/</code> use the default blue. Open them in your editor and replace <code>#1546d6</code> and <code>#0ea5e9</code> with your colours.</p>
+    <h3>Changing the font</h3>
+    <p>Pick a font on <a href="https://fonts.google.com">Google Fonts</a> and replace the <code>fonts.googleapis.com</code> link in <code>index.html</code>. Then change <code>--font</code> in <code>style.css</code>. To use no web font at all (fastest), delete the three font lines in <code>index.html</code>.</p>
+    <h3>Dark mode</h3>
+    <p>Dark colours are in the <code>[data-theme="dark"]</code> block. To remove dark mode completely, delete the <code>&lt;button ... data-theme-toggle&gt;</code> in <code>index.html</code>. Then change the line <code>if (!t) t = window.matchMedia(...)</code> in the <code>&lt;head&gt;</code> to <code>t = 'light';</code>.</p>
+
+    <h2 id="logo">5. Logo &amp; images</h2>
+    <p>Replace <code>assets/img/logo.svg</code> and <code>assets/img/favicon.svg</code> with your own logo, keeping the same file names. A PNG works too: change the <code>src</code> to <code>logo.png</code>.</p>
+    <p>The logo text sits next to the icon in the header and footer:</p>
+    <pre><code>&lt;span&gt;Kilele&lt;strong&gt;Tech&lt;/strong&gt;&lt;/span&gt;</code></pre>
+    <p>If your logo image already contains the name, delete that <code>&lt;span&gt;</code> and give the <code>&lt;img&gt;</code> a wider <code>width</code>.</p>
+    <h3>Using photos</h3>
+    <p>To replace an illustration with a photo, put the photo in <code>assets/img/</code> and change the <code>src</code>, for example <code>src="assets/img/shop-front.jpg"</code>. Keep photos under about 300 KB: <a href="https://squoosh.app">squoosh.app</a> compresses them for free.</p>
+    <p><strong>Team photos:</strong> replace an initials circle with an image:</p>
+    <pre><code>&lt;!-- before --&gt;
+&lt;span class="avatar" style="--hue:220" aria-hidden="true"&gt;AW&lt;/span&gt;
+&lt;!-- after --&gt;
+&lt;img class="avatar" src="assets/img/amina.jpg" alt="Amina Wanjiru" width="112" height="112"&gt;</code></pre>
+    <p>Square photos look best. Free stock photos: <a href="https://unsplash.com">unsplash.com</a> and <a href="https://pexels.com">pexels.com</a>.</p>
+    <p class="tip">Only use photos of real people with their permission, and never publish customer reviews you didn't receive.</p>
+
+    <h2 id="contact">6. Contact form &amp; WhatsApp</h2>
+    <p>The form works straight away. Until you connect an email service, pressing <em>Send</em> opens WhatsApp with the visitor's message already typed, addressed to the number in <code>data-whatsapp</code>:</p>
+    <pre><code>&lt;form ... action="https://formspree.io/f/YOUR_FORM_ID" ... data-whatsapp="254700000000"&gt;</code></pre>
+    <h3>Receive messages by email (recommended)</h3>
+    <ol>
+      <li>Create a free account at <a href="https://formspree.io">formspree.io</a> and create a new form.</li>
+      <li>Copy your form ID. It looks like <code>xyzabcde</code>.</li>
+      <li>In <code>index.html</code>, replace <code>YOUR_FORM_ID</code> with it.</li>
+      <li>Send a test message from your live site and confirm your email address when Formspree asks.</li>
+    </ol>
+    <p>The hidden <code>_gotcha</code> field blocks most spam bots. Leave it in place.</p>
+    <h3>Using Netlify instead</h3>
+    <p>If you host on Netlify, you can use its built-in forms. Change the form tag to <code>&lt;form ... name="contact" method="POST" data-netlify="true" action="/"&gt;</code>. Then add <code>&lt;input type="hidden" name="form-name" value="contact"&gt;</code> inside the form.</p>
+    <h3>WhatsApp button</h3>
+    <p>The green floating button and the "WhatsApp us" button use links like <code>https://wa.me/254700000000?text=...</code>. Change the number. The text after <code>?text=</code> is the pre-typed greeting, where <code>%20</code> stands for a space.</p>
+
+    <h2 id="pricing">7. Pricing table</h2>
+    <p>Each price has a monthly and a yearly value:</p>
+    <pre><code>&lt;span class="amount" data-monthly="7,500" data-yearly="76,500"&gt;7,500&lt;/span&gt;</code></pre>
+    <p>Update both values, plus the visible number, which should match the monthly one. To remove the toggle, delete the <code>billing-toggle</code> block. To add a feature row, copy an <code>&lt;li&gt;</code>. Add <code>class="off"</code> to show a feature as not included.</p>
+    <p>Clicking a plan's button scrolls to the contact form and fills in "I'm interested in the … plan".</p>
+
+    <h2 id="sections">8. Adding &amp; removing sections</h2>
+    <p>To remove a section, delete everything from its banner comment to the closing <code>&lt;/section&gt;</code>. Remember to remove its link from the menu (<code>&lt;nav class="nav"&gt;</code>) too. Nothing else breaks.</p>
+    <p>To add a service card, copy one <code>&lt;article class="card service reveal"&gt;…&lt;/article&gt;</code> block and paste it next to the others. The grid adjusts itself.</p>
+    <p>Add <code>class="section section-alt"</code> to a section to give it the light grey background.</p>
+
+    <h2 id="icons">9. Icons</h2>
+    <p>Icons are defined once at the top of <code>index.html</code> and used like this:</p>
+    <pre><code>&lt;svg class="i"&gt;&lt;use href="#i-wrench"/&gt;&lt;/svg&gt;</code></pre>
+    <p>Available: <code>wrench, database, shield, monitor, wifi, cloud, check, arrow, phone, mail, pin, clock, chat, truck, star, plus, up, menu, x, sun, moon, facebook, instagram, linkedin, x-social</code>.</p>
+    <p>To add more, find an icon on <a href="https://lucide.dev/icons">lucide.dev/icons</a> and copy its SVG. Then add a new <code>&lt;symbol id="i-yourname" viewBox="0 0 24 24"&gt;…paths…&lt;/symbol&gt;</code> inside the <code>&lt;defs&gt;</code>.</p>
+
+    <h2 id="seo">10. SEO &amp; Google</h2>
+    <p>At the top of <code>index.html</code>, update:</p>
+    <ul>
+      <li><code>&lt;title&gt;</code>: shown in Google results and browser tabs. Include your service and town, e.g. <em>"Plumber in Nakuru | Juma Plumbing"</em>.</li>
+      <li><code>meta name="description"</code>: one or two sentences, about 155 characters.</li>
+      <li><code>og:</code> tags: control the preview when your link is shared on WhatsApp or Facebook. Make a 1200×630 image named <code>og-image.png</code> and put it in <code>assets/img/</code>.</li>
+      <li>The <code>application/ld+json</code> block: your business details for Google (name, phone, address, hours).</li>
+    </ul>
+    <p class="tip">Also create a free <strong>Google Business Profile</strong> at <a href="https://business.google.com">business.google.com</a> and link it to your new site. For local businesses this matters more than anything else.</p>
+
+    <h2 id="hosting">11. Going live (hosting)</h2>
+    <h3>cPanel hosting (Truehost, Safaricom, HostAfrica, etc.)</h3>
+    <ol>
+      <li>Log in to cPanel and open <strong>File Manager</strong>, then <code>public_html</code>.</li>
+      <li>Upload the template ZIP, right-click it and choose <strong>Extract</strong>.</li>
+      <li>Make sure <code>index.html</code> sits directly inside <code>public_html</code>, not in a subfolder.</li>
+      <li>To use the custom 404 page, add this line to <code>.htaccess</code>: <code>ErrorDocument 404 /404.html</code></li>
+    </ol>
+    <h3>Netlify (free)</h3>
+    <p>Go to <a href="https://app.netlify.com/drop">app.netlify.com/drop</a> and drag the template folder onto the page. Your site is live in seconds. You can connect your own domain under <em>Domain settings</em>. Netlify uses <code>404.html</code> automatically.</p>
+    <h3>GitHub Pages / Vercel / Cloudflare Pages</h3>
+    <p>All work with no settings: upload the folder as-is. There's no build step.</p>
+
+    <h2 id="faq">12. Help &amp; support</h2>
+    <p><strong>My changes don't show.</strong> Save the file, then hard-refresh the browser with <code>Ctrl + F5</code> (or <code>Cmd + Shift + R</code> on Mac).</p>
+    <p><strong>The layout broke after an edit.</strong> You probably deleted a closing tag such as <code>&lt;/div&gt;</code>. Undo with <code>Ctrl + Z</code>, or compare with the original file.</p>
+    <p><strong>Can I use this for a client?</strong> Yes. Check <code>LICENSE.txt</code> for which licence covers which use.</p>
+    <p><strong>Still stuck?</strong> Contact us through <a href="https://paulchai.co.ke">paulchai.co.ke</a> with your order number and a description or screenshot of the problem.</p>
+  </main>
+</div>
+</body>
+</html>
