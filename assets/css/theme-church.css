@@ -1,0 +1,53 @@
+/* ==========================================================================
+   BIASHARA — Church edition theme
+   Loaded after style.css. It only changes colours and fonts. Tweak these
+   values to restyle the church site; everything else comes from style.css.
+   ========================================================================== */
+:root {
+  --brand: #6b3e26;          /* walnut */
+  --brand-2: #b5733a;        /* amber */
+  --accent: #e3a93b;         /* gold */
+  --brand-light: #e9b98d;    /* brand shades used in dark mode */
+  --brand-2-light: #f2d08a;
+
+  --bg-alt: #faf6f0;         /* warm cream */
+  --border: #ebe2d6;
+  --muted: #655c55;
+  --text: #1f1713;
+
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "Lora", Georgia, "Times New Roman", serif;
+  --head-weight: 700;
+  --head-spacing: -.01em;
+  --radius: 16px;
+}
+
+[data-theme="dark"] {
+  --bg: #120e0b;
+  --bg-alt: #181310;
+  --surface: #211a15;
+  --text: #f3ede6;
+  --muted: #b0a59b;
+  --border: #33291f;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #120e0b;
+    --bg-alt: #181310;
+    --surface: #211a15;
+    --text: #f3ede6;
+    --muted: #b0a59b;
+    --border: #33291f;
+  }
+}
+
+/* Gold accent for the second word of the logo */
+.brand { font-family: var(--font-head); font-weight: 600; }
+.brand strong { font-weight: 700; color: var(--accent) !important; }
+.text-gradient { background-image: linear-gradient(90deg, var(--brand-2), var(--accent)); }
+[data-theme="dark"] .text-gradient { background-image: linear-gradient(90deg, var(--brand-light), var(--brand-2-light)); }
+.stats dd, .price .amount, .badge-card strong, .step-num, .dish-price { font-family: var(--font-head); font-weight: 700; }
+.badge-card { background: var(--accent); color: #2b1a05; }
+.site-footer { background: #0e0a08; }
+.footer-bottom { border-top-color: #2a211a; }
+.site-footer .socials a { border-color: #33291f; }

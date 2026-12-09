@@ -719,6 +719,39 @@ a.gallery-item:focus-visible { outline-offset: 4px; }
 .event-date small { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
 .event-list h4 { margin: 0 0 .15rem; font-size: 1rem; }
 .event-list p { margin: 0; color: var(--muted); font-size: .9rem; }
+/* Church: next-service card, giving cards, copy buttons */
+.next-service {
+  display: flex; gap: 1rem; align-items: center; margin: 0 0 1.75rem; padding: 1rem 1.2rem; max-width: 460px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.next-service .card-icon { flex: none; margin: 0; }
+.next-service small { display: block; color: var(--muted); font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.next-service strong { display: block; font-size: 1.05rem; }
+.next-service span[data-ns-countdown] { color: var(--brand); font-weight: 700; font-size: .92rem; }
+[data-theme="dark"] .next-service span[data-ns-countdown] { color: var(--brand-light); }
+.live-dot { display: none; width: 10px; height: 10px; border-radius: 50%; background: #e11d48; margin-right: .4rem; vertical-align: 1px; animation: pulse 1.6s infinite; }
+.next-service.is-live .live-dot { display: inline-block; }
+.next-service.is-live span[data-ns-countdown] { color: #e11d48; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+.give-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+@media (max-width: 920px) { .give-grid { grid-template-columns: 1fr; } }
+.give-card h3 { margin-bottom: .35rem; }
+.give-card > p { color: var(--muted); }
+.pay-row {
+  display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .7rem 0;
+  border-top: 1px dashed var(--border);
+}
+.pay-row small { display: block; color: var(--muted); font-size: .8rem; }
+.pay-row strong { font-size: 1.1rem; letter-spacing: .03em; font-variant-numeric: tabular-nums; }
+.copy-btn {
+  flex: none; display: inline-flex; align-items: center; gap: .35rem; padding: .4rem .8rem; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--bg-alt); color: var(--text); font: inherit; font-size: .82rem; font-weight: 700; cursor: pointer;
+}
+.copy-btn .i { width: 15px; height: 15px; }
+.copy-btn:hover { border-color: var(--brand); }
+.copy-btn.copied { background: var(--success); border-color: var(--success); color: #fff; }
+.service-time { font-family: var(--font-head); font-size: 1.6rem; font-weight: 700; color: var(--brand); margin: .1rem 0 .4rem; }
+[data-theme="dark"] .service-time { color: var(--brand-light); }
 .rate-note { text-align: center; color: var(--muted); font-size: .88rem; margin: 2rem 0 0; }
 
 /* Listing filter bar + empty state */

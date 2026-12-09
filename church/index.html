@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       BIASHARA — Church edition
+       Edit the values below first: title, description, URLs.
+       Full guide: docs/documentation.html
+       ============================================================ -->
+  <title>Neema Community Church — Sunday Services in Eldoret</title>
+  <meta name="description" content="A warm, Bible-teaching church in Elgon View, Eldoret. Sunday services at 8:00am (English) and 10:30am (Kiswahili), kids church, youth, livestream and more. Plan your visit.">
+  <meta name="theme-color" content="#6b3e26">
+  <link rel="canonical" href="https://www.example.co.ke/">
+
+  <!-- Social sharing (WhatsApp, Facebook, X, LinkedIn previews) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Neema Community Church — You belong here">
+  <meta property="og:description" content="Sunday services at 8:00 and 10:30am in Eldoret, and online. Plan your visit.">
+  <meta property="og:url" content="https://www.example.co.ke/">
+  <meta property="og:image" content="https://www.example.co.ke/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="../assets/img/church/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts (optional — remove these 3 lines to use system fonts only) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/theme-church.css">
+
+  <!-- Applies the saved light/dark theme before paint (prevents a flash) -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Structured data: helps Google show your church's details -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Church",
+    "name": "Neema Community Church",
+    "description": "A Bible-teaching community church in Eldoret with English and Kiswahili services.",
+    "url": "https://www.example.co.ke/",
+    "telephone": "+254700000000",
+    "email": "hello@example.co.ke",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Example Road, Elgon View",
+      "addressLocality": "Eldoret",
+      "addressCountry": "KE"
+    },
+    "openingHours": ["Su 08:00-13:00", "We 18:00-19:30", "Mo-Fr 09:00-17:00"]
+  }
+  </script>
+</head>
+<body>
+
+<!-- Icon sprite (icons adapted from Lucide, ISC licence). Use: <svg class="i"><use href="#i-name"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-17.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-x-social" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-baby" viewBox="0 0 24 24"><path d="M9 12h.01M15 12h.01M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.94 15.5A2 2 0 0 0 8.5 14.06l-6.13-1.58a.5.5 0 0 1 0-.96L8.5 9.94A2 2 0 0 0 9.94 8.5l1.58-6.13a.5.5 0 0 1 .96 0L14.06 8.5A2 2 0 0 0 15.5 9.94l6.13 1.58a.5.5 0 0 1 0 .96L15.5 14.06a2 2 0 0 0-1.44 1.44l-1.58 6.13a.5.5 0 0 1-.96 0z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2M14 2v2M6 2v2M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path d="m16 13 5.22 3.48a.5.5 0 0 0 .78-.42V7.94a.5.5 0 0 0-.76-.43L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+    <symbol id="i-church" viewBox="0 0 24 24"><path d="M10 9h4M12 7v5M14 22v-4a2 2 0 0 0-4 0v4M18 22V5.618a1 1 0 0 0-.553-.894l-4.553-2.277a2 2 0 0 0-1.788 0L6.553 4.724A1 1 0 0 0 6 5.618V22"/><path d="m18 7 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.618a1 1 0 0 1 .553-.894L6 7"/></symbol>
+    <symbol id="i-give" viewBox="0 0 24 24"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9M2 15l6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9V3z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-radio" viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5M19.1 4.9C23 8.8 23 15.1 19.1 19"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z"/></symbol>
+    <symbol id="i-phone-pay" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01M9 7h6M9 11h6"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement bar: change or delete this line -->
+<div class="notice-bar" role="note">
+  <svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>
+  Christmas Eve candlelight service, 24 December at 7pm. Everyone welcome! <a href="#events">See all events</a>
+</div>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a href="#top" class="brand" aria-label="Neema Community Church — home">
+      <img src="../assets/img/church/logo.svg" alt="" width="38" height="38">
+      <span>Neema <strong>Church</strong></span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#sermons">Sermons</a></li>
+        <li><a href="#ministries">Ministries</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#give">Give</a></li>
+        <li><a href="#visit">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle dark mode">
+        <svg class="i i-sun"><use href="#i-sun"/></svg>
+        <svg class="i i-moon"><use href="#i-moon"/></svg>
+      </button>
+      <a href="#visit" class="btn btn-primary btn-sm hide-sm">Plan a visit</a>
+      <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-nav-toggle>
+        <svg class="i i-open"><use href="#i-menu"/></svg>
+        <svg class="i i-close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot"></span> Sundays 8:00 &amp; 10:30am · Elgon View, Eldoret</p>
+        <h1>A place to belong, <span class="text-gradient">believe and become.</span></h1>
+        <p class="lead">Whether you've followed Jesus for years or you're just curious, you're welcome here. Come as you are, and bring the whole family.</p>
+
+        <!-- Next service: works out the next one from this weekly list (times in Kenyan time).
+             day: 0 = Sunday … 6 = Saturday; mins = how long the service lasts. -->
+        <div class="next-service" data-next-service data-tz-offset="180"
+             data-services='[{"day":0,"time":"08:00","name":"First service (English)","mins":105},
+                             {"day":0,"time":"10:30","name":"Second service (Kiswahili)","mins":120},
+                             {"day":3,"time":"18:00","name":"Midweek prayer &amp; Bible study","mins":90},
+                             {"day":5,"time":"17:30","name":"Youth night","mins":120}]'>
+          <span class="card-icon sm"><svg class="i"><use href="#i-clock"/></svg></span>
+          <div>
+            <small>Next gathering</small>
+            <strong data-ns-name>First service (English)</strong>
+            <span data-ns-when>Sunday at 08:00</span> · <span class="live-dot" aria-hidden="true"></span><span data-ns-countdown>See service times</span>
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#visit" class="btn btn-primary btn-lg" data-plan="visit" data-plan-option="Plan a visit" data-plan-message="Hi, I'd like to visit this Sunday.">Plan your visit <svg class="i"><use href="#i-arrow"/></svg></a>
+          <a href="https://www.youtube.com/" class="btn btn-ghost btn-lg" target="_blank" rel="noopener"><svg class="i"><use href="#i-youtube"/></svg> Watch online</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <img src="../assets/img/church/hero.svg" alt="" width="560" height="460">
+        <div class="float-card fc-1">
+          <span class="fc-icon"><svg class="i"><use href="#i-radio"/></svg></span>
+          <div><strong>Live every Sunday</strong><small>on YouTube &amp; Facebook</small></div>
+        </div>
+        <div class="float-card fc-2">
+          <span class="fc-icon fc-green"><svg class="i"><use href="#i-baby"/></svg></span>
+          <div><strong>Kids church</strong><small>ages 3 – 12, both services</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats strip -->
+    <div class="container">
+      <dl class="stats reveal">
+        <div><dt>Church family</dt><dd data-count="1200" data-suffix="+">1,200+</dd></div>
+        <div><dt>Ministries &amp; groups</dt><dd data-count="15">15</dd></div>
+        <div><dt>Children fed weekly</dt><dd data-count="300">300</dd></div>
+        <div><dt>Years in Eldoret</dt><dd data-count="25">25</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ======================= SERVICES ======================= -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Join us</p>
+        <h2>Service times</h2>
+        <p>Services last about 90 minutes with worship, a Bible message and prayer. Tea and mandazi afterwards!</p>
+      </header>
+
+      <div class="cards-grid cols-4">
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-church"/></svg></span>
+          <h3>First service</h3>
+          <p class="service-time">Sun 8:00am</p>
+          <p>In English, with a quieter, reflective style of worship.</p>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-music"/></svg></span>
+          <h3>Second service</h3>
+          <p class="service-time">Sun 10:30am</p>
+          <p>In Kiswahili, with full choir and band. Also livestreamed.</p>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-flame"/></svg></span>
+          <h3>Midweek prayer</h3>
+          <p class="service-time">Wed 6:00pm</p>
+          <p>Prayer and Bible study, at church and on Zoom.</p>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-sparkles"/></svg></span>
+          <h3>Youth night</h3>
+          <p class="service-time">Fri 5:30pm</p>
+          <p>Worship, games and real talk for ages 13 – 25.</p>
+        </article>
+      </div>
+
+      <div class="chips reveal" style="margin-top:2.5rem">
+        <span class="chip"><svg class="i"><use href="#i-car"/></svg> Free, secure parking</span>
+        <span class="chip"><svg class="i"><use href="#i-baby"/></svg> Kids church &amp; crèche</span>
+        <span class="chip"><svg class="i"><use href="#i-users"/></svg> Wheelchair access</span>
+        <span class="chip"><svg class="i"><use href="#i-coffee"/></svg> Tea after service</span>
+        <span class="chip"><svg class="i"><use href="#i-youtube"/></svg> Livestream at 10:30</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SERMONS ======================= -->
+  <!-- Each sermon is an <article data-listing> with data-series and data-speaker;
+       the values must match the <option>/radio values in the filter. Point
+       each "Watch" link to the sermon on YouTube (or your audio host). -->
+  <section class="section" id="sermons">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Sermons</p>
+        <h2>Catch up on recent messages</h2>
+        <p>Missed a Sunday? Watch or listen again, and share with a friend.</p>
+      </header>
+
+      <form class="filter-bar reveal" data-listing-filter aria-label="Filter sermons">
+        <div class="seg" role="radiogroup" aria-label="Series">
+          <input type="radio" name="series" id="sr-all" value="" checked><label for="sr-all">All</label>
+          <input type="radio" name="series" id="sr-advent" value="advent"><label for="sr-advent">Light has come</label>
+          <input type="radio" name="series" id="sr-work" value="work"><label for="sr-work">Faith at work</label>
+          <input type="radio" name="series" id="sr-rooted" value="rooted"><label for="sr-rooted">Rooted</label>
+        </div>
+        <select name="speaker" aria-label="Speaker">
+          <option value="">All speakers</option>
+          <option value="kiprono">Rev. Samuel Kiprono</option>
+          <option value="chebet">Pst. Mercy Chebet</option>
+          <option value="otieno">Pst. Brian Otieno</option>
+        </select>
+      </form>
+
+      <div class="cards-grid" data-listings>
+        <article class="card dish-card reveal" data-listing data-series="advent" data-speaker="kiprono">
+          <div class="dish-media" style="--h:35"><span class="dish-badge">Light has come</span><svg class="i"><use href="#i-play"/></svg></div>
+          <div class="dish-body">
+            <h3>Hope in the waiting</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-book"/></svg> Isaiah 9:1 – 7</p>
+            <div class="specs"><span><svg class="i"><use href="#i-users"/></svg> Rev. Samuel Kiprono</span><span><svg class="i"><use href="#i-calendar"/></svg> 6 Dec 2026</span></div>
+            <div class="dish-foot"><span class="dish-price">42 min</span><a href="https://www.youtube.com/" class="link-arrow" target="_blank" rel="noopener">Watch <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-series="advent" data-speaker="chebet">
+          <div class="dish-media" style="--h:20"><span class="dish-badge">Light has come</span><svg class="i"><use href="#i-play"/></svg></div>
+          <div class="dish-body">
+            <h3>Mary's yes</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-book"/></svg> Luke 1:26 – 38</p>
+            <div class="specs"><span><svg class="i"><use href="#i-users"/></svg> Pst. Mercy Chebet</span><span><svg class="i"><use href="#i-calendar"/></svg> 29 Nov 2026</span></div>
+            <div class="dish-foot"><span class="dish-price">38 min</span><a href="https://www.youtube.com/" class="link-arrow" target="_blank" rel="noopener">Watch <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-series="work" data-speaker="kiprono">
+          <div class="dish-media" style="--h:195"><span class="dish-badge">Faith at work</span><svg class="i"><use href="#i-play"/></svg></div>
+          <div class="dish-body">
+            <h3>Working as unto the Lord</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-book"/></svg> Colossians 3:23 – 24</p>
+            <div class="specs"><span><svg class="i"><use href="#i-users"/></svg> Rev. Samuel Kiprono</span><span><svg class="i"><use href="#i-calendar"/></svg> 22 Nov 2026</span></div>
+            <div class="dish-foot"><span class="dish-price">45 min</span><a href="https://www.youtube.com/" class="link-arrow" target="_blank" rel="noopener">Watch <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-series="work" data-speaker="otieno">
+          <div class="dish-media" style="--h:210"><span class="dish-badge">Faith at work</span><svg class="i"><use href="#i-play"/></svg></div>
+          <div class="dish-body">
+            <h3>Hustle, rest and Sabbath</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-book"/></svg> Mark 2:23 – 28</p>
+            <div class="specs"><span><svg class="i"><use href="#i-users"/></svg> Pst. Brian Otieno</span><span><svg class="i"><use href="#i-calendar"/></svg> 15 Nov 2026</span></div>
+            <div class="dish-foot"><span class="dish-price">36 min</span><a href="https://www.youtube.com/" class="link-arrow" target="_blank" rel="noopener">Watch <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-series="rooted" data-speaker="chebet">
+          <div class="dish-media" style="--h:120"><span class="dish-badge">Rooted</span><svg class="i"><use href="#i-play"/></svg></div>
+          <div class="dish-body">
+            <h3>Like a tree planted by water</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-book"/></svg> Psalm 1</p>
+            <div class="specs"><span><svg class="i"><use href="#i-users"/></svg> Pst. Mercy Chebet</span><span><svg class="i"><use href="#i-calendar"/></svg> 8 Nov 2026</span></div>
+            <div class="dish-foot"><span class="dish-price">40 min</span><a href="https://www.youtube.com/" class="link-arrow" target="_blank" rel="noopener">Watch <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+        <article class="card dish-card reveal" data-listing data-series="rooted" data-speaker="kiprono">
+          <div class="dish-media" style="--h:140"><span class="dish-badge">Rooted</span><svg class="i"><use href="#i-play"/></svg></div>
+          <div class="dish-body">
+            <h3>Rooted in love</h3>
+            <p class="listing-loc"><svg class="i"><use href="#i-book"/></svg> Ephesians 3:14 – 21</p>
+            <div class="specs"><span><svg class="i"><use href="#i-users"/></svg> Rev. Samuel Kiprono</span><span><svg class="i"><use href="#i-calendar"/></svg> 1 Nov 2026</span></div>
+            <div class="dish-foot"><span class="dish-price">44 min</span><a href="https://www.youtube.com/" class="link-arrow" target="_blank" rel="noopener">Watch <svg class="i"><use href="#i-arrow"/></svg></a></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" data-listings-empty hidden>No sermons match yet. <button type="button" data-filter-reset>Show all sermons</button> or <a href="https://www.youtube.com/" target="_blank" rel="noopener">browse our YouTube channel</a>.</p>
+    </div>
+  </section>
+
+  <!-- ======================= ABOUT ======================= -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-media reveal">
+        <img src="../assets/img/church/about.svg" alt="" width="520" height="440">
+        <div class="badge-card">
+          <strong>25</strong>
+          <span>years serving<br>Eldoret</span>
+        </div>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="eyebrow">Our story</p>
+        <h2>"Neema" means grace</h2>
+        <p>We began in 2001 as a home fellowship of twelve people. By God's grace we've grown into a family of more than a thousand, but we still believe church happens best around a table: in small groups, in homes and in our community.</p>
+
+        <ul class="check-list">
+          <li><svg class="i"><use href="#i-book"/></svg> Bible-centred teaching, every week</li>
+          <li><svg class="i"><use href="#i-users"/></svg> Over 40 home fellowships across Eldoret</li>
+          <li><svg class="i"><use href="#i-heart"/></svg> A feeding programme for 300 children every Saturday</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= MINISTRIES ======================= -->
+  <section class="section" id="ministries">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Get connected</p>
+        <h2>There's a place for you</h2>
+        <p>Find people to grow with, wherever you are in life.</p>
+      </header>
+
+      <div class="cards-grid">
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-baby"/></svg></span>
+          <h3>Kids church</h3>
+          <p>Safe, fun Bible lessons for ages 3 – 12 during both Sunday services, led by vetted, trained teachers.</p>
+          <a href="#visit" class="link-arrow" data-plan="Kids church" data-plan-word="" data-plan-option="Join a ministry">Learn more <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-sparkles"/></svg></span>
+          <h3>Youth &amp; young adults</h3>
+          <p>Friday youth nights, camps and mentorship for teens and university students.</p>
+          <a href="#visit" class="link-arrow" data-plan="youth ministry" data-plan-word="" data-plan-option="Join a ministry">Learn more <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-heart"/></svg></span>
+          <h3>Women of Grace</h3>
+          <p>Monthly breakfasts, Bible study and a mentoring network for women of every age.</p>
+          <a href="#visit" class="link-arrow" data-plan="Women of Grace" data-plan-word="ministry" data-plan-option="Join a ministry">Learn more <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-users"/></svg></span>
+          <h3>Men's fellowship</h3>
+          <p>Saturday morning breakfasts, accountability groups and service projects.</p>
+          <a href="#visit" class="link-arrow" data-plan="men's fellowship" data-plan-word="" data-plan-option="Join a ministry">Learn more <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-music"/></svg></span>
+          <h3>Worship &amp; choir</h3>
+          <p>Singers, musicians and the sound and media team. Auditions every January.</p>
+          <a href="#visit" class="link-arrow" data-plan="worship team" data-plan-word="" data-plan-option="Join a ministry">Learn more <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card service reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-utensils"/></svg></span>
+          <h3>Community outreach</h3>
+          <p>Our Saturday feeding programme, hospital visits and school fees support for needy students.</p>
+          <a href="#visit" class="link-arrow" data-plan="community outreach" data-plan-word="team" data-plan-option="Join a ministry">Volunteer <svg class="i"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= EVENTS ======================= -->
+  <section class="section section-alt" id="events">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">What's on</p>
+        <h2>Upcoming events</h2>
+      </header>
+      <div class="split">
+        <ul class="event-list reveal">
+          <li><span class="event-date"><strong>20</strong><small>Dec</small></span><div><h4>Carols by candlelight</h4><p>Choir, nativity play by the children, 4pm</p></div></li>
+          <li><span class="event-date"><strong>24</strong><small>Dec</small></span><div><h4>Christmas Eve service</h4><p>A family service with candles, 7pm</p></div></li>
+          <li><span class="event-date"><strong>31</strong><small>Dec</small></span><div><h4>Crossover night</h4><p>Worship and prayer into the New Year, 9pm</p></div></li>
+        </ul>
+        <ul class="event-list reveal">
+          <li><span class="event-date"><strong>10</strong><small>Jan</small></span><div><h4>Baptism Sunday</h4><p>Sign up by 3 January with a pastor</p></div></li>
+          <li><span class="event-date"><strong>17</strong><small>Jan</small></span><div><h4>Newcomers' lunch</h4><p>Meet the pastors after the second service</p></div></li>
+          <li><span class="event-date"><strong>06</strong><small>Feb</small></span><div><h4>Marriage enrichment retreat</h4><p>A weekend for couples at a lodge in Iten</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= GIVING ======================= -->
+  <!-- Replace the paybill, account and bank numbers with your church's real details.
+       data-copy is the exact text copied when the visitor taps "Copy". -->
+  <section class="section" id="give">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Giving</p>
+        <h2>Give with a cheerful heart</h2>
+        <p>Thank you for your generosity. Every gift supports the ministry here and our work in the community.</p>
+      </header>
+
+      <div class="give-grid">
+        <article class="card give-card reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-phone-pay"/></svg></span>
+          <h3>M-Pesa</h3>
+          <p>Lipa na M-Pesa, Pay Bill. Use the account name for what you're giving towards.</p>
+          <div class="pay-row"><div><small>Paybill number</small><strong>000000</strong></div><button type="button" class="copy-btn" data-copy="000000"><svg class="i"><use href="#i-copy"/></svg> Copy</button></div>
+          <div class="pay-row"><div><small>Tithes &amp; offerings</small><strong>TITHE</strong></div><button type="button" class="copy-btn" data-copy="TITHE"><svg class="i"><use href="#i-copy"/></svg> Copy</button></div>
+          <div class="pay-row"><div><small>Building fund</small><strong>BUILDING</strong></div><button type="button" class="copy-btn" data-copy="BUILDING"><svg class="i"><use href="#i-copy"/></svg> Copy</button></div>
+          <div class="pay-row"><div><small>Outreach &amp; feeding</small><strong>OUTREACH</strong></div><button type="button" class="copy-btn" data-copy="OUTREACH"><svg class="i"><use href="#i-copy"/></svg> Copy</button></div>
+        </article>
+        <article class="card give-card reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-bank"/></svg></span>
+          <h3>Bank transfer</h3>
+          <p>For standing orders and larger gifts. Add your name as the reference.</p>
+          <div class="pay-row"><div><small>Account name</small><strong>Neema Community Church</strong></div></div>
+          <div class="pay-row"><div><small>Bank &amp; branch</small><strong>Example Bank, Eldoret</strong></div></div>
+          <div class="pay-row"><div><small>Account number</small><strong>0000000000000</strong></div><button type="button" class="copy-btn" data-copy="0000000000000"><svg class="i"><use href="#i-copy"/></svg> Copy</button></div>
+        </article>
+        <article class="card give-card reveal">
+          <span class="card-icon"><svg class="i"><use href="#i-give"/></svg></span>
+          <h3>In person &amp; in kind</h3>
+          <p>Give during any service, or drop off food and clothing for the outreach store at the church office on weekdays.</p>
+          <div class="pay-row"><div><small>Church office</small><strong>Mon – Fri, 9am – 5pm</strong></div></div>
+          <div class="pay-row"><div><small>Questions about giving?</small><strong><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></strong></div></div>
+        </article>
+      </div>
+      <p class="rate-note">Always check that you're paying to the official paybill above. Our pastors will never ask you to send money to a personal number. Our accounts are audited every year and presented at the members' meeting.</p>
+    </div>
+  </section>
+
+  <!-- ======================= CTA BAND ======================= -->
+  <section class="cta-band" style="padding-top:4rem">
+    <div class="container cta-inner reveal">
+      <div>
+        <h2>Need someone to pray with you?</h2>
+        <p>Our prayer team prays over every request in confidence, every week.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#visit" class="btn btn-light btn-lg" data-plan="prayer" data-plan-option="Prayer request" data-plan-message="Please pray with me about: "><svg class="i"><use href="#i-heart"/></svg> Send a prayer request</a>
+        <a href="https://wa.me/254700000000?text=Hi%20Neema%20Church%2C%20I%27d%20like%20to%20talk%20to%20a%20pastor" class="btn btn-outline-light btn-lg" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg> Talk to a pastor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= TEAM ======================= -->
+  <section class="section" id="team">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Our pastors</p>
+        <h2>Meet the team</h2>
+      </header>
+      <!-- To use photos instead of initials, replace a
+           <span class="avatar" ...>SK</span> with
+           <img class="avatar" src="../assets/img/team/samuel.jpg" alt="Rev. Samuel Kiprono" width="112" height="112"> -->
+
+      <div class="team-grid">
+        <article class="member reveal">
+          <span class="avatar" style="--hue:25" aria-hidden="true">SK</span>
+          <h3>Rev. Samuel Kiprono</h3>
+          <p class="role">Senior Pastor</p>
+          <p class="availability"><svg class="i"><use href="#i-book"/></svg> Teaching &amp; leadership</p>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:330" aria-hidden="true">MC</span>
+          <h3>Pst. Mercy Chebet</h3>
+          <p class="role">Associate Pastor</p>
+          <p class="availability"><svg class="i"><use href="#i-heart"/></svg> Care &amp; counselling</p>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:200" aria-hidden="true">BO</span>
+          <h3>Pst. Brian Otieno</h3>
+          <p class="role">Youth Pastor</p>
+          <p class="availability"><svg class="i"><use href="#i-sparkles"/></svg> Youth &amp; young adults</p>
+        </article>
+        <article class="member reveal">
+          <span class="avatar" style="--hue:140" aria-hidden="true">GJ</span>
+          <h3>Grace Jepkosgei</h3>
+          <p class="role">Children's Ministry Lead</p>
+          <p class="availability"><svg class="i"><use href="#i-baby"/></svg> Kids church</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= STORIES ======================= -->
+  <section class="section section-alt" id="stories">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="eyebrow">Stories</p>
+        <h2>Lives being changed</h2>
+      </header>
+
+      <div class="cards-grid cards-3">
+        <figure class="card quote reveal">
+          <blockquote>“I moved to Eldoret for university knowing no one. The youth ministry became my family, and I found my faith again.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:200" aria-hidden="true">KC</span><span><strong>Kevin C.</strong><small>Student, Moi University</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <blockquote>“When my husband was in hospital, our home fellowship brought meals every day for a month. That's what church should be.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:330" aria-hidden="true">RJ</span><span><strong>Rose J.</strong><small>Member since 2009</small></span></figcaption>
+        </figure>
+        <figure class="card quote reveal">
+          <blockquote>“Our kids beg us to come on Sundays because of kids church. We came for them and stayed for ourselves.”</blockquote>
+          <figcaption><span class="avatar avatar-sm" style="--hue:25" aria-hidden="true">PW</span><span><strong>Philip &amp; Wanjiku</strong><small>Joined in 2024</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= FAQ ======================= -->
+  <section class="section" id="faq">
+    <div class="container faq-wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">New here?</p>
+        <h2>Your first visit</h2>
+      </header>
+
+      <div class="faq reveal">
+        <details open>
+          <summary>What should I wear?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Whatever you're comfortable in. You'll see suits, jeans and everything in between. God looks at the heart!</p>
+        </details>
+        <details>
+          <summary>What happens with my children?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Children aged 3 – 12 go to kids church after the opening worship. Check them in at the welcome desk; you'll get a tag to collect them. Babies and toddlers are welcome in the crèche or with you in the service.</p>
+        </details>
+        <details>
+          <summary>Where do I park and where do I go?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Free parking is inside the compound, with attendants to guide you. Look for the welcome team in yellow lanyards at the main entrance; they'll help you find a seat.</p>
+        </details>
+        <details>
+          <summary>How can I get baptised or become a member?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Join our four-week Discover Neema class, held every quarter after the second service. It covers what we believe, baptism and how to get involved. Send us a message below to sign up.</p>
+        </details>
+        <details>
+          <summary>Can I book the church for a wedding, dedication or funeral?<svg class="i"><use href="#i-plus"/></svg></summary>
+          <p>Yes. Please contact the church office at least three months before a wedding. Our pastors also offer pre-marriage counselling.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CONTACT / PLAN A VISIT ======================= -->
+  <section class="section section-alt" id="visit">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <p class="eyebrow">Plan your visit</p>
+        <h2>We'd love to meet you</h2>
+        <p>Let us know you're coming and someone will meet you at the entrance. Or send a prayer request or a question; a pastor will get back to you.</p>
+
+        <ul class="info-list">
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-pin"/></svg></span><div><strong>Find us</strong><span>Example Road, Elgon View, Eldoret</span></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-phone"/></svg></span><div><strong>Church office (call or WhatsApp)</strong><a href="tel:+254700000000">+254 700 000 000</a></div></li>
+          <li><span class="card-icon sm"><svg class="i"><use href="#i-mail"/></svg></span><div><strong>Email</strong><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></div></li>
+        </ul>
+
+        <!-- data-day lists the weekdays each row covers (0 = Sunday … 6 = Saturday); today's row is highlighted automatically. -->
+        <dl class="hours" data-hours>
+          <div data-day="0"><dt>Sunday</dt><dd>Services 8:00 &amp; 10:30am</dd></div>
+          <div data-day="3"><dt>Wednesday</dt><dd>Prayer 6:00pm</dd></div>
+          <div data-day="5"><dt>Friday</dt><dd>Youth 5:30pm</dd></div>
+          <div data-day="1,2,4"><dt>Church office</dt><dd>Mon – Fri, 9am – 5pm</dd></div>
+        </dl>
+      </div>
+
+      <!--
+        CONTACT FORM
+        Option A: create a free form at https://formspree.io and replace
+        YOUR_FORM_ID below. Messages arrive in your email.
+        Option B: leave it as is — the form opens WhatsApp with the message
+        pre-filled, sent to the number in data-whatsapp.
+      -->
+      <form class="contact-form card reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-contact-form data-whatsapp="254700000000" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="07XX XXX XXX" pattern="[0-9+\s]{9,15}">
+          </div>
+        </div>
+        <div class="field">
+          <label for="email">Email <span class="optional">(optional)</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="service">I'd like to</label>
+            <select id="service" name="reason">
+              <option>Plan a visit</option>
+              <option>Prayer request</option>
+              <option>Talk to a pastor</option>
+              <option>Join a ministry</option>
+              <option>Baptism or membership</option>
+              <option>Wedding, dedication or funeral</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="attend">Service <span class="optional">(optional)</span></label>
+            <select id="attend" name="attend">
+              <option value="">Not sure yet</option>
+              <option>Sunday 8:00am (English)</option>
+              <option>Sunday 10:30am (Kiswahili)</option>
+              <option>Wednesday prayer</option>
+              <option>Friday youth night</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Tell us a little about yourself, or how we can pray for you…"></textarea>
+        </div>
+        <p class="form-note">Prayer requests are kept confidential and shared only with our pastoral prayer team.</p>
+        <div class="field field-check">
+          <input id="consent" name="consent" type="checkbox" required>
+          <label for="consent">I agree to be contacted by the church by phone, SMS or WhatsApp.</label>
+        </div>
+        <!-- Spam honeypot: keep hidden -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Send message <svg class="i"><use href="#i-arrow"/></svg></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#top" class="brand">
+        <img src="../assets/img/church/logo.svg" alt="" width="38" height="38">
+        <span>Neema <strong>Church</strong></span>
+      </a>
+      <p>A family of believers in Eldoret. Come as you are.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg class="i"><use href="#i-facebook"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="i"><use href="#i-instagram"/></svg></a>
+        <a href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener"><svg class="i"><use href="#i-youtube"/></svg></a>
+        <a href="#" aria-label="X"><svg class="i"><use href="#i-x-social"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Sundays</h4>
+      <ul>
+        <li><a href="#services">Service times</a></li>
+        <li><a href="#sermons">Sermons</a></li>
+        <li><a href="#faq">Your first visit</a></li>
+        <li><a href="#visit">Plan a visit</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Get involved</h4>
+      <ul>
+        <li><a href="#ministries">Ministries</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#give">Give</a></li>
+        <li><a href="#team">Our pastors</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+254700000000">+254 700 000 000</a></li>
+        <li><a href="mailto:hello@example.co.ke">hello@example.co.ke</a></li>
+        <li>Elgon View, Eldoret</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span data-year>2026</span> Neema Community Church. All rights reserved.</p>
+    <p>Template by <a href="https://paulchai.co.ke" target="_blank" rel="noopener">Paul Chai</a></p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button — change the number (country code, no +) -->
+<a class="whatsapp-fab" href="https://wa.me/254700000000?text=Hi%20Neema%20Church%2C%20I%27d%20like%20to%20ask%20something" target="_blank" rel="noopener" aria-label="WhatsApp the church office">
+  <svg class="i"><use href="#i-chat"/></svg>
+</a>
+
+<button class="to-top" type="button" aria-label="Back to top" data-to-top>
+  <svg class="i"><use href="#i-up"/></svg>
+</button>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -480,6 +480,67 @@
     update();
   });
 
+  /* ---------- Next service / opening countdown ----------
+     <div data-next-service data-tz-offset="180"
+          data-services='[{"day":0,"time":"08:00","name":"English service","mins":90}]'>
+     day: 0 = Sunday … 6 = Saturday, times in the venue's local time
+     (data-tz-offset is the venue's UTC offset in minutes; 180 = Kenya).
+     Fills [data-ns-name], [data-ns-when] and [data-ns-countdown], and adds
+     the class "is-live" while a service is running. */
+  document.querySelectorAll('[data-next-service]').forEach(function (box) {
+    var list;
+    try { list = JSON.parse(box.getAttribute('data-services')); } catch (e) { return; }
+    var offset = parseInt(box.getAttribute('data-tz-offset') || '180', 10);
+    var days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+    var set = function (sel, t) { var el = box.querySelector(sel); if (el) el.textContent = t; };
+    function update() {
+      var now = new Date(Date.now() + offset * 60000);          // venue time, read with getUTC*
+      var nowMin = now.getUTCDay() * 1440 + now.getUTCHours() * 60 + now.getUTCMinutes();
+      var best = null;
+      list.forEach(function (s) {
+        var hm = s.time.split(':');
+        var start = s.day * 1440 + (+hm[0]) * 60 + (+hm[1]);
+        var end = start + (s.mins || 90);
+        var live = nowMin >= start && nowMin < end;
+        var wait = live ? 0 : (start - nowMin + 10080) % 10080;
+        if (!best || wait < best.wait) best = { s: s, wait: wait, live: live };
+      });
+      if (!best) return;
+      box.classList.toggle('is-live', best.live);
+      set('[data-ns-name]', best.s.name);
+      var ahead = Math.floor((nowMin % 1440 + best.wait) / 1440); // days from today
+      set('[data-ns-when]', (ahead === 0 ? 'Today' : ahead === 1 ? 'Tomorrow' : days[best.s.day]) + ' at ' + best.s.time);
+      var d = Math.floor(best.wait / 1440), h = Math.floor(best.wait % 1440 / 60), m = best.wait % 60;
+      set('[data-ns-countdown]', best.live ? 'Happening now' :
+        ('Starts in ' + (d ? d + (d > 1 ? ' days ' : ' day ') : '') + (h ? h + ' hr ' : '') + (d ? '' : m + ' min')).trim());
+    }
+    update();
+    setInterval(update, 30000);
+  });
+
+  /* ---------- Copy buttons (e.g. M-Pesa paybill numbers) ----------
+     <button data-copy="123456">Copy</button> */
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    var label = btn.innerHTML;
+    btn.addEventListener('click', function () {
+      var text = btn.getAttribute('data-copy');
+      var done = function () {
+        btn.textContent = 'Copied';
+        btn.classList.add('copied');
+        setTimeout(function () { btn.innerHTML = label; btn.classList.remove('copied'); }, 1800);
+      };
+      var fallback = function () {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'absolute'; ta.style.left = '-9999px';
+        document.body.appendChild(ta); ta.select();
+        try { if (document.execCommand('copy')) done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback);
+      else fallback();
+    });
+  });
+
   /* ---------- Footer year ---------- */
   document.querySelectorAll('[data-year]').forEach(function (el) {
     el.textContent = new Date().getFullYear();

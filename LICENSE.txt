@@ -8,7 +8,7 @@ By purchasing, downloading or using this template you agree to these terms.
    You may:
    - Use the edition you bought to build ONE website, for yourself or for
      one client. Each edition (Business, Salon, Restaurant, Clinic, Real
-     Estate, Hotel, School) is licensed separately: buying two editions
+     Estate, Hotel, School, Church) is licensed separately: buying two editions
      lets you build one website with each.
    - Modify the code, text, colours and graphics in any way.
    - Use the finished website for commercial purposes.
@@ -30,8 +30,8 @@ By purchasing, downloading or using this template you agree to these terms.
 5. THIRD-PARTY ASSETS
    - Icons are adapted from Lucide (https://lucide.dev), ISC Licence.
    - The Plus Jakarta Sans, Playfair Display, DM Serif Display, Lexend,
-     Outfit, Fraunces and Nunito fonts are served by Google Fonts under the
-     SIL Open Font Licence.
+     Outfit, Fraunces, Nunito and Lora fonts are served by Google Fonts under
+     the SIL Open Font Licence.
    - All illustrations, the demo logo and all demo text are original to
      this template. Demo names, reviews, numbers and contact details are
      fictional placeholders and must be replaced with your own before

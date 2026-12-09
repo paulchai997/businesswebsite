@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.7.0 — 2026-12
+- New **Church edition**: announcement bar, live "next service" card,
+  service times, sermon library filtered by series and speaker, story,
+  ministries, events, giving (M-Pesa, bank, in person), prayer request
+  banner, pastors, stories, first-visit FAQ, plan-a-visit and prayer form,
+  church theme and illustrations
+- New reusable components: next-service countdown (data-next-service) that
+  works in the venue's time zone and shows "Happening now" during a
+  service, copy buttons (data-copy), giving cards
+
 ## 2.6.0 — 2026-12
 - New **School edition**: announcement bar, programme cards with level
   tags, school life gallery and clubs, fee estimator, four-step admissions,

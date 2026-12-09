@@ -7,12 +7,13 @@
 #   dist/biashara-realestate-v<version>.zip   Real estate edition
 #   dist/biashara-hotel-v<version>.zip        Hotel & lodge edition
 #   dist/biashara-school-v<version>.zip       School edition
+#   dist/biashara-church-v<version>.zip       Church edition
 # Each edition is sold separately; there is no bundle.
-# Usage: scripts/package.sh [version]   (default 2.6.0)
+# Usage: scripts/package.sh [version]   (default 2.7.0)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-VERSION="${1:-2.6.0}"
+VERSION="${1:-2.7.0}"
 DOCS=(docs README.md LICENSE.txt CHANGELOG.md)
 mkdir -p dist
 
@@ -49,3 +50,4 @@ themed clinic
 themed realestate
 themed hotel
 themed school
+themed church
