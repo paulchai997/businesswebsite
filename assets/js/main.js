@@ -138,10 +138,12 @@
      data-plan="Business"           name of the plan, package or property
      data-plan-word="package"       word after the name ("" for none; default "plan")
      data-plan-option="Buy"         option to pick in the #service select
-                                    (default: the first option mentioning plan/package) */
+                                    (default: the first option mentioning plan/package)
+     data-plan-select="#grade"      pick the option in another select instead
+     data-plan-message="…"          use this exact message instead */
   document.querySelectorAll('[data-plan]').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var select = document.getElementById('service');
+      var select = document.querySelector(btn.getAttribute('data-plan-select') || '#service');
       var msg = document.getElementById('message');
       var wanted = btn.getAttribute('data-plan-option');
       if (select) {
@@ -155,7 +157,8 @@
       // Fill the message if it's empty or still holds an earlier pre-filled text
       if (msg && (!msg.value || msg.value === msg.getAttribute('data-prefilled'))) {
         var word = btn.hasAttribute('data-plan-word') ? btn.getAttribute('data-plan-word') : 'plan';
-        msg.value = "Hi, I'm interested in the " + btn.getAttribute('data-plan') + (word ? ' ' + word : '') + '.';
+        msg.value = btn.getAttribute('data-plan-message') ||
+          "Hi, I'm interested in the " + btn.getAttribute('data-plan') + (word ? ' ' + word : '') + '.';
         msg.setAttribute('data-prefilled', msg.value);
       }
     });
@@ -424,6 +427,56 @@
     box.addEventListener('input', update);
     document.addEventListener('billingchange', function (e) { period = e.detail; update(); });
     box.addEventListener('reset', function () { setTimeout(update, 0); });
+    update();
+  });
+
+  /* ---------- Price estimator (e.g. school fees) ----------
+     Inside [data-estimate], every selected <option> and every ticked
+     checkbox with data-price adds to the total; data-factor multiplies it
+     (e.g. siblings: 2 children = data-factor="1.9"). The total goes to
+     [data-estimate-total], one line per item to [data-estimate-lines]
+     (named by data-line, else the field's label), and
+     a one-line summary to the field named in data-estimate-to. */
+  document.querySelectorAll('[data-estimate]').forEach(function (box) {
+    var cur = box.getAttribute('data-currency') || 'KES';
+    var per = box.getAttribute('data-per') || '';
+    var fmt = function (n) { return cur + ' ' + Math.round(n).toLocaleString('en-US'); };
+    var totalEl = box.querySelector('[data-estimate-total]');
+    var linesEl = box.querySelector('[data-estimate-lines]');
+    var touched = false;
+    function labelFor(el) {
+      var l = el.id && box.querySelector('label[for="' + el.id + '"]');
+      return l ? l.childNodes[0].textContent.trim() : el.name;
+    }
+    function update() {
+      var total = 0, factor = 1, lines = [], summary = [];
+      box.querySelectorAll('select, input').forEach(function (el) {
+        var src = el.tagName === 'SELECT' ? el.options[el.selectedIndex]
+          : ((el.type === 'checkbox' || el.type === 'radio') && el.checked ? el : null);
+        if (!src) return;
+        var label = labelFor(el);
+        var name = src.getAttribute('data-name') || (el.tagName === 'SELECT' ? src.text : label);
+        var price = parseFloat(src.getAttribute('data-price'));
+        var f = parseFloat(src.getAttribute('data-factor'));
+        if (!isNaN(price) && price > 0) { total += price; lines.push([src.getAttribute('data-line') || (el.tagName === 'SELECT' ? label : name), price]); }
+        if (!isNaN(f)) factor *= f;
+        if (el.tagName === 'SELECT' || !isNaN(price)) summary.push(el.tagName === 'SELECT' ? label + ': ' + name : name);
+      });
+      var grand = total * factor;
+      if (totalEl) totalEl.textContent = fmt(grand);
+      if (linesEl) {
+        linesEl.innerHTML = '';
+        var add = function (k, v) {
+          var row = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
+          dt.textContent = k; dd.textContent = v; row.appendChild(dt); row.appendChild(dd); linesEl.appendChild(row);
+        };
+        lines.forEach(function (l) { add(l[0], fmt(l[1])); });
+        if (factor !== 1) add(box.getAttribute('data-factor-label') || 'Adjustment', '× ' + factor);
+      }
+      var target = touched && document.querySelector(box.getAttribute('data-estimate-to'));
+      if (target) target.value = summary.join(', ') + ' = ' + fmt(grand) + (per ? ' ' + per : '');
+    }
+    box.addEventListener('change', function () { touched = true; update(); });
     update();
   });
 

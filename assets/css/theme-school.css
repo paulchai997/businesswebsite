@@ -1,0 +1,53 @@
+/* ==========================================================================
+   BIASHARA — School edition theme
+   Loaded after style.css. It only changes colours and fonts. Tweak these
+   values to restyle the school site; everything else comes from style.css.
+   ========================================================================== */
+:root {
+  --brand: #3b2a86;          /* school indigo */
+  --brand-2: #6d55d9;        /* violet */
+  --accent: #f4b223;         /* sunshine yellow */
+  --brand-light: #b3a5ff;    /* brand shades used in dark mode */
+  --brand-2-light: #ffd36b;
+
+  --bg-alt: #f6f5fb;
+  --border: #e4e1f0;
+  --muted: #5d5a70;
+  --text: #17142a;
+
+  --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --head-weight: 800;
+  --head-spacing: -.015em;
+  --radius: 20px;
+}
+
+[data-theme="dark"] {
+  --bg: #0e0c18;
+  --bg-alt: #131021;
+  --surface: #1b172c;
+  --text: #eeecf8;
+  --muted: #a6a2bd;
+  --border: #2a2542;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e0c18;
+    --bg-alt: #131021;
+    --surface: #1b172c;
+    --text: #eeecf8;
+    --muted: #a6a2bd;
+    --border: #2a2542;
+  }
+}
+
+/* Yellow accent for the second word of the logo */
+.brand { font-family: var(--font-head); font-weight: 700; }
+.brand strong { font-weight: 900; color: var(--accent) !important; }
+.text-gradient { background-image: linear-gradient(90deg, var(--brand-2), #e0569b); }
+[data-theme="dark"] .text-gradient { background-image: linear-gradient(90deg, var(--brand-light), var(--brand-2-light)); }
+.stats dd, .price .amount, .badge-card strong, .step-num, .dish-price, .calc-result .big { font-family: var(--font-head); font-weight: 900; }
+.badge-card { background: var(--accent); color: #2a1d00; }
+.site-footer { background: #0b0914; }
+.footer-bottom { border-top-color: #221d36; }
+.site-footer .socials a { border-color: #2a2542; }

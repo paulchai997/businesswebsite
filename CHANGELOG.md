@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.6.0 — 2026-12
+- New **School edition**: announcement bar, programme cards with level
+  tags, school life gallery and clubs, fee estimator, four-step admissions,
+  term dates and events, leadership, parent reviews, FAQ, admissions form
+  with consent, school theme and illustrations
+- New reusable components: price estimator (data-estimate) with
+  per-item breakdown and multipliers, four-column cards and steps,
+  event list
+- Pre-fill buttons can target any select (data-plan-select) and set an
+  exact message (data-plan-message)
+- Licence: each edition is now licensed for one website, and the bundle
+  ZIP has been removed; the packaging script builds one ZIP per edition
+- Fixed the hotel availability box overflowing on small phones
+- Long business names stay on one line in the header on small phones
+
 ## 2.5.0 — 2026-12
 - New **Hotel & Lodge edition**: offer bar, availability search, room cards
   with resident / non-resident rates, amenities, gallery, tabbed

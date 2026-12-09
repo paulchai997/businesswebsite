@@ -174,6 +174,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .site-header.scrolled { border-bottom-color: var(--border); box-shadow: 0 4px 20px rgb(15 23 42 / .05); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 100%; gap: 1rem; }
+.brand > span { white-space: nowrap; }
+@media (max-width: 420px) { .brand { font-size: 1.12rem; gap: .5rem; } .brand img { width: 34px; height: 34px; } }
 .brand { display: inline-flex; align-items: center; gap: .6rem; font-size: 1.3rem; font-weight: 600; color: var(--text) !important; letter-spacing: -.02em; }
 .brand:hover { text-decoration: none; }
 .brand strong { font-weight: 800; color: var(--brand); }
@@ -668,13 +670,15 @@ a.gallery-item:focus-visible { outline-offset: 4px; }
 }
 .search-card .seg { margin-bottom: 1rem; }
 .search-fields { display: grid; grid-template-columns: 1fr 1fr auto; gap: .75rem; align-items: end; }
-.search-fields .field { margin: 0; }
+.search-fields .field { margin: 0; min-width: 0; }
+.search-fields input, .search-fields select { min-width: 0; width: 100%; }
+.hero-copy { min-width: 0; }
 .search-fields .btn { height: 50px; }
 @media (max-width: 620px) { .search-fields { grid-template-columns: 1fr; } }
 /* Hotel: availability card (2 columns, button on its own row) and stay estimate */
 .search-fields.stay-fields { grid-template-columns: 1fr 1fr; }
 .search-fields.stay-fields .btn { grid-column: 1 / -1; }
-@media (max-width: 340px) { .search-fields.stay-fields { grid-template-columns: 1fr; } }
+@media (max-width: 440px) { .search-fields.stay-fields .field:has(input[type="date"]) { grid-column: 1 / -1; } }
 .stay-summary {
   display: flex; gap: .85rem; align-items: flex-start; margin: 0 0 1.1rem; padding: .9rem 1rem;
   border-radius: calc(var(--radius) - 4px); border: 1px solid color-mix(in srgb, var(--brand) 25%, transparent);
@@ -685,6 +689,36 @@ a.gallery-item:focus-visible { outline-offset: 4px; }
 [data-theme="dark"] .stay-summary .i { color: var(--brand-light); }
 .stay-summary strong { display: block; font-size: 1.05rem; }
 .stay-summary small { color: var(--muted); }
+/* School: four-column grids, event list */
+.cards-grid.cols-4, .steps.cols-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1080px) {
+  .cards-grid.cols-4, .steps.cols-4 { grid-template-columns: repeat(2, 1fr); }
+  .steps.cols-4 .step::after { display: none; }
+}
+@media (max-width: 620px) { .cards-grid.cols-4, .steps.cols-4 { grid-template-columns: 1fr; } }
+.level-tag {
+  display: block; width: fit-content; margin-bottom: .6rem; padding: .2rem .65rem; border-radius: 999px;
+  font-size: .78rem; font-weight: 700; color: var(--brand); background: var(--brand-soft);
+}
+[data-theme="dark"] .level-tag { color: var(--brand-light); }
+.calc-inputs .field-check { margin-bottom: .9rem; }
+.calc-result .btn { align-self: flex-start; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; }
+@media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
+.split h3 { margin-bottom: 1rem; }
+.event-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .85rem; }
+.event-list li {
+  display: flex; gap: 1rem; align-items: center; padding: .9rem 1rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.event-date {
+  flex: none; width: 58px; text-align: center; border-radius: calc(var(--radius) - 6px);
+  background: var(--brand); color: #fff; padding: .4rem 0; line-height: 1.1;
+}
+.event-date strong { display: block; font-size: 1.35rem; font-family: var(--font-head); }
+.event-date small { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+.event-list h4 { margin: 0 0 .15rem; font-size: 1rem; }
+.event-list p { margin: 0; color: var(--muted); font-size: .9rem; }
 .rate-note { text-align: center; color: var(--muted); font-size: .88rem; margin: 2rem 0 0; }
 
 /* Listing filter bar + empty state */
